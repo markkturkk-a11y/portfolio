@@ -1,0 +1,75 @@
+{
+ "note": "Walk-forward test of one XGBoost configuration from the April 2026 research archive. Strategy parameters removed for publication.",
+ "n_windows_requested": 4,
+ "folds": [
+  {
+   "window": 1,
+   "train_start": "2023-05-03",
+   "train_end": "2024-05-03",
+   "test_start": "2024-05-03",
+   "test_end": "2024-11-03",
+   "n_train_samples": 6131,
+   "n_test_bars": 3103,
+   "total_trades": 47,
+   "win_rate": 0.3404255319148936,
+   "sharpe": null,
+   "max_drawdown_pct": 23.927823572940223,
+   "profit_factor": 0.8674428629972747,
+   "net_pnl": -7245.097914668266
+  },
+  {
+   "window": 2,
+   "train_start": "2023-05-03",
+   "train_end": "2024-11-03",
+   "test_start": "2024-11-03",
+   "test_end": "2025-05-03",
+   "n_train_samples": 9234,
+   "n_test_bars": 3060,
+   "total_trades": 59,
+   "win_rate": 0.2711864406779661,
+   "sharpe": -1.2742236391307569,
+   "max_drawdown_pct": 45.64477831024623,
+   "profit_factor": 0.5473938285400142,
+   "net_pnl": -37913.01530511642
+  },
+  {
+   "window": 3,
+   "train_start": "2023-05-03",
+   "train_end": "2025-05-03",
+   "test_start": "2025-05-03",
+   "test_end": "2025-11-03",
+   "n_train_samples": 12294,
+   "n_test_bars": 3105,
+   "total_trades": 69,
+   "win_rate": 0.2898550724637681,
+   "sharpe": null,
+   "max_drawdown_pct": 45.54745839363199,
+   "profit_factor": 0.6278905366081082,
+   "net_pnl": -34574.9655662317
+  },
+  {
+   "window": 4,
+   "train_start": "2023-05-03",
+   "train_end": "2025-11-03",
+   "test_start": "2025-11-03",
+   "test_end": "2026-02-17",
+   "n_train_samples": 15399,
+   "n_test_bars": 1780,
+   "total_trades": 12,
+   "win_rate": 0.16666666666666666,
+   "sharpe": -3.1204264646538986,
+   "max_drawdown_pct": 16.359144856212843,
+   "profit_factor": 0.27155956876954923,
+   "net_pnl": -14902.4684170908
+  }
+ ],
+ "aggregate": {
+  "mean_sharpe": -2.197,
+  "mean_win_rate": 0.2189,
+  "mean_drawdown_pct": 31.0,
+  "total_pnl": -94635.55,
+  "total_trades": 187,
+  "n_windows": 2,
+  "all_positive": false
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "note": "Walk-forward test of one XGBoost configuration from the April 2026 research archive. Strategy parameters removed for publication.",
+ "n_windows_requested": 4,
+ "folds": [
+  {
+   "window": 1,
+   "train_start": "2023-05-03",
+   "train_end": "2024-05-03",
+   "test_start": "2024-05-03",
+   "test_end": "2024-11-03",
+   "n_train_samples": 6131,
+   "n_test_bars": 3103,
+   "total_trades": 101,
+   "win_rate": 0.25742574257425743,
+   "sharpe": null,
+   "max_drawdown_pct": 60.697161902151855,
+   "profit_factor": 0.5836414855565678,
+   "net_pnl": -58943.01153143167
+  },
+  {
+   "window": 2,
+   "train_start": "2023-05-03",
+   "train_end": "2024-11-03",
+   "test_start": "2024-11-03",
+   "test_end": "2025-05-03",
+   "n_train_samples": 9234,
+   "n_test_bars": 3060,
+   "total_trades": 138,
+   "win_rate": 0.2318840579710145,
+   "sharpe": -1.3574357328069422,
+   "max_drawdown_pct": 76.21699716816616,
+   "profit_factor": 0.5160440952535664,
+   "net_pnl": -72493.84372532675
+  },
+  {
+   "window": 3,
+   "train_start": "2023-05-03",
+   "train_end": "2025-05-03",
+   "test_start": "2025-05-03",
+   "test_end": "2025-11-03",
+   "n_train_samples": 12294,
+   "n_test_bars": 3105,
+   "total_trades": 139,
+   "win_rate": 0.3381294964028777,
+   "sharpe": null,
+   "max_drawdown_pct": 47.52526317650523,
+   "profit_factor": 0.8378508256193312,
+   "net_pnl": -25123.050219421668
+  },
+  {
+   "window": 4,
+   "train_start": "2023-05-03",
+   "train_end": "2025-11-03",
+   "test_start": "2025-11-03",
+   "test_end": "2026-02-17",
+   "n_train_samples": 15399,
+   "n_test_bars": 1780,
+   "total_trades": 27,
+   "win_rate": 0.2962962962962963,
+   "sharpe": -2.8247898930371997,
+   "max_drawdown_pct": 24.126061859763855,
+   "profit_factor": 0.5811004472742575,
+   "net_pnl": -18824.059918159634
+  }
+ ],
+ "aggregate": {
+  "mean_sharpe": -2.091,
+  "mean_win_rate": 0.2641,
+  "mean_drawdown_pct": 50.17,
+  "total_pnl": -175383.97,
+  "total_trades": 405,
+  "n_windows": 2,
+  "all_positive": false
+ }
+}

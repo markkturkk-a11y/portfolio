@@ -1,0 +1,8 @@
+pandas>=2.0,<4
+numpy>=1.24
+requests>=2.31
+mplfinance>=0.12.10b0
+six>=1.16
+matplotlib>=3.7
+pytest>=8.0
+# MetaTrader5>=5.0.40  (Windows only; the tests replace it with a fake)

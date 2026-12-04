@@ -1,0 +1,75 @@
+{
+ "note": "Walk-forward test of one XGBoost configuration from the April 2026 research archive. Strategy parameters removed for publication.",
+ "n_windows_requested": 4,
+ "folds": [
+  {
+   "window": 1,
+   "train_start": "2023-05-03",
+   "train_end": "2024-05-03",
+   "test_start": "2024-05-03",
+   "test_end": "2024-11-03",
+   "n_train_samples": 6131,
+   "n_test_bars": 3103,
+   "total_trades": 47,
+   "win_rate": 0.3404255319148936,
+   "sharpe": null,
+   "max_drawdown_pct": 12.825260285377599,
+   "profit_factor": 0.8773166895667265,
+   "net_pnl": -3354.0476490778383
+  },
+  {
+   "window": 2,
+   "train_start": "2023-05-03",
+   "train_end": "2024-11-03",
+   "test_start": "2024-11-03",
+   "test_end": "2025-05-03",
+   "n_train_samples": 9234,
+   "n_test_bars": 3060,
+   "total_trades": 59,
+   "win_rate": 0.2711864406779661,
+   "sharpe": -1.2473920308038107,
+   "max_drawdown_pct": 37.42264592844327,
+   "profit_factor": 0.5774030145984089,
+   "net_pnl": -30576.423094809652
+  },
+  {
+   "window": 3,
+   "train_start": "2023-05-03",
+   "train_end": "2025-05-03",
+   "test_start": "2025-05-03",
+   "test_end": "2025-11-03",
+   "n_train_samples": 12294,
+   "n_test_bars": 3105,
+   "total_trades": 69,
+   "win_rate": 0.2898550724637681,
+   "sharpe": null,
+   "max_drawdown_pct": 31.29892474151795,
+   "profit_factor": 0.6658168666564943,
+   "net_pnl": -22212.113125851203
+  },
+  {
+   "window": 4,
+   "train_start": "2023-05-03",
+   "train_end": "2025-11-03",
+   "test_start": "2025-11-03",
+   "test_end": "2026-02-17",
+   "n_train_samples": 15399,
+   "n_test_bars": 1780,
+   "total_trades": 12,
+   "win_rate": 0.16666666666666666,
+   "sharpe": -2.9171462159294013,
+   "max_drawdown_pct": 9.65254030931692,
+   "profit_factor": 0.23856808951421074,
+   "net_pnl": -8865.80148628779
+  }
+ ],
+ "aggregate": {
+  "mean_sharpe": -2.082,
+  "mean_win_rate": 0.2189,
+  "mean_drawdown_pct": 23.54,
+  "total_pnl": -65008.39,
+  "total_trades": 187,
+  "n_windows": 2,
+  "all_positive": false
+ }
+}

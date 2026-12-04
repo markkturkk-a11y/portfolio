@@ -1,0 +1,19 @@
+S05 iFVG Strategy — FINAL PRODUCTION RESULTS (v30)
+====================================================
+Date: 2026-06-01
+Data: EURUSD H1, 2023-05-03 to 2026-02-17 (~3 years)
+Grid Search: 1728 configurations tested
+
+================================================================================
+FINAL BEST CONFIGURATION
+================================================================================
+
+  Sharpe Ratio  : 1.54 (+202% vs v12 baseline)
+  Net PnL       : $66,160 (+66% return on $100k)
+  Max Drawdown  : 5.7% (best ever)
+  Total Trades  : 61
+  Win Rate      : 39.3%
+  Profit Factor : 2.41
+
+
+[The optimal parameters and the rest of the file are private: they are strategy settings.]

@@ -1,0 +1,21 @@
+S05 iFVG v31 — PRODUCTION VERSION (100+ TRADES)
+================================================
+Best configuration with 100+ trades for statistical significance
+
+Results:
+  Sharpe:   1.30
+  PnL:      $74,377
+  Trades:   150 (~50/year)
+  Win Rate: 36.0%
+  Max DD:   7.6%
+  PF:       1.52
+
+vs v30 (61 trades):
+  v30: Sharpe 1.54, 61 trades, PnL $66k
+  v31: Sharpe 1.30, 150 trades, PnL $74k
+  → Trade-off: -0.24 Sharpe for +89 trades (+146%)
+
+
+[The header of strategies/02_ifvg/s05_ifvg_v31_production.py in the private research repository. The script runs
+on the same EUR/USD hourly file as v30 (2 May 2023 to 17 February 2026). Its parameters and the rest of the file
+are private: they are strategy settings.]
