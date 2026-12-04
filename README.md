@@ -187,7 +187,8 @@ MQL5 and notebook code. Each pattern stands for a known look-ahead or selection 
 maximum taken over test data. The patterns come from a Claude Code skill in my private research repository,
 committed with the AI assistant as co-author on 19 October 2026; its checklist lists seven errors found in an audit
 of that repository the day before. I packaged the patterns as a tool and evaluated them on the benchmark's injected
-bugs ([`EVAL.md`](packages/leakcheck/EVAL.md)). A hit is a line for a person to read, not a verdict.
+bugs ([`EVAL.md`](packages/leakcheck/EVAL.md)): it flagged 4 of the 8 planted cases (seven errors and one consistency
+check). The misses need the meaning of the code, not its text. A hit is a line for a person to read, not a verdict.
 
 ### The pre-registered benchmark
 
