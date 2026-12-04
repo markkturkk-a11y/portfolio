@@ -97,7 +97,7 @@ Caveats for the clean-code figure:
 
 - It shows that the checklist-derived rules catch the bugs that leave a token-level trace (future shift, idxmax
   on test data, the TP/SL comparison), and that the rules are noisy enough on clean code that every hit still needs reading.
-- It does not show a precision or recall estimate. Eight bugs and one code base are too few; the 2.32 figure is
+- It does not show a precision or recall estimate. Eight planted cases and one code base are too few; the 2.32 figure is
   a density on one repository.
 - Next step: a held-out set of real audited code, labelled before any rule is changed. Any new rule (for example
   for `shift(-h)`, or for a positional join after `dropna()`) should be judged on that set, not on these files.

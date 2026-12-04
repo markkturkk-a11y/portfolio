@@ -28,17 +28,17 @@ history* come from commit times in the private research repository, which are av
 | 14 Nov 2026 | Publishing the biased reversal statistic and rewriting the overclaiming first draft of the run 2 record, with the frozen verdicts kept | [deviation S1](../bench/DEVIATIONS.md), [`bench/RUN2.md`](../bench/RUN2.md) |
 | 29 Nov 2026, 21:49 UTC (*private history*) | Running the instruments, unchanged, on two non-market datasets with thresholds fixed in advance | [`generalize/PREREG_2026-11-30.md`](../generalize/PREREG_2026-11-30.md) |
 
-## What I caught or decided myself
+## What Mark caught or decided himself
 
 Most catches in the [mistakes log](mistakes-log.md) were made by an AI review, an audit or a
-test built to catch them, or the files do not record who made them, so I do not claim them here. These are the
-cases the files record as mine.
+test built to catch them, or the files do not record who made them, so they are not claimed for him here. These are the
+cases the files record as his.
 
-| Date | What I did | What came of it | Where it is recorded |
+| Date | What Mark did | What came of it | Where it is recorded |
 |---|---|---|---|
-| 17 Jul 2026 (*private history*) | On the first day of the new research repository, retracted two of my own numbers: a Sharpe of 1.83 that came from an unfixed random seed, and a 3.34 that no report supported | not recorded | [`timeline.md`](timeline.md) |
-| 22 Jul 2026 | Gave my own 71% model to an AI assistant as if it were someone else's work and asked for an audit | tested walk-forward, the win rate fell to 29.8% and the strategy lost money; the report also found the row-position join bug | [trading branch](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/ml-audit), [mistakes log](mistakes-log.md) row 2 |
-| 31 Oct 2026, before run 1 | Added a causal displacement flag next to the pre-registered one and had both scored. The look-ahead itself was spotted in code review; who spotted it is not recorded | with the causal flag, ×5.18 became ×1.49 and I retracted the Dealing Range finding | [deviation D4](../bench/DEVIATIONS.md), [main page](../README.md#dealing-range-a-finding-i-retracted) |
+| 17 Jul 2026 (*private history*) | On the first day of the new research repository, retracted two of his own numbers: a Sharpe of 1.83 that came from an unfixed random seed, and a 3.34 that no report supported | not recorded | [`timeline.md`](timeline.md) |
+| 22 Jul 2026 | Gave his own 71% model to an AI assistant as if it were someone else's work and asked for an audit | tested walk-forward, the win rate fell to 29.8% and the strategy lost money; the report also found the row-position join bug | [trading branch](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/ml-audit), [mistakes log](mistakes-log.md) row 2 |
+| 31 Oct 2026, before run 1 | Added a causal displacement flag next to the pre-registered one and had both scored. The look-ahead itself was spotted in code review; who spotted it is not recorded | with the causal flag, ×5.18 became ×1.49 and he retracted the Dealing Range finding | [deviation D4](../bench/DEVIATIONS.md), [main page](../README.md#dealing-range-a-finding-i-retracted) |
 | 13 Nov 2026, 22:26 UTC (*private history*; also a GitHub Actions timestamp) | Chose to repeat the benchmark on markets never used in development: the Nikkei 225, DAX and FTSE 100 | the prediction for error I1 failed there: on DAX the error destroyed a real signal instead of faking one | [`PROTOCOL_run2.md`](../bench/PROTOCOL_run2.md) ("owner decision"), [`RUN2.md`](../bench/RUN2.md) |
 | 14 Nov 2026 | Published the biased reversal statistic that the AI review found, and rewrote the overclaiming first draft of the run 2 record with the AI assistant, keeping the frozen verdicts | reversal now reads as holding on FTSE, marginal on DAX and not established on the Nikkei | [deviation S1](../bench/DEVIATIONS.md), [`RUN2.md`](../bench/RUN2.md) |
 
