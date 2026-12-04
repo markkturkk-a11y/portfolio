@@ -99,7 +99,7 @@ Some parts of the design, and the reasons for them:
   kept them awake.
 
 A shared core also spreads bugs. An audit of the health self-check (#2) found a bug in the core that made a form
-submit itself; the bug sat in code that every other app shared. A second example came from the education app (#4): for a
+submit itself; the bug sat in code that the other apps on the core shared. A second example came from the education app (#4): for a
 visitor with a saved login, the home page hung when the database did not answer. Public pages now skip the login
 session entirely, and on private pages the session refresh gives up after a short timeout.
 
