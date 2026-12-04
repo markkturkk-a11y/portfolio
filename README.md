@@ -12,8 +12,8 @@ Automated trading bots on demo accounts, the software that tested them, and the 
 ## At a glance
 
 This branch holds trading bots I built, the software I built to test them on past prices, and the checks that
-caught their mistakes. No real money was traded: the bots ran on demo accounts, and the last gold bots had not
-traded yet. The branch exists because a trading idea can look profitable for many wrong reasons, and I wanted each
+caught their mistakes. No real money was traded: the bots ran on demo accounts, and the gold bots WinBot6 to
+WinBot8 had not traded live. The branch exists because a trading idea can look profitable for many wrong reasons, and I wanted each
 result to survive trading costs, data the strategy had never seen, and a real trading terminal before I believed it.
 
 The most interesting result: a gold bot's own code and my research simulator made exactly the same trades over
@@ -299,7 +299,7 @@ committed and the figures are drawn from them.
 ## Limitations and threats to validity
 
 - **Demo, not real money.** The bots that traded did so on demo accounts, so nothing here says anything about real
-  fills or real costs. The MetaTrader 5 trade files were not kept, and the gold bots had not traded live.
+  fills or real costs. The MetaTrader 5 trade files were not kept, and the gold bots WinBot6 to WinBot8 had not traded live.
 - **The sweep's hold-out was not protected by the run.** `core.py` states that validation should cull survivors
   before the hold-out is looked at, but `gauntlet.py` reported all three periods for all 102 systems at once.
 - **Outputs without inputs.** The sweep's price data and the 71% audit's harness stay private, and the audit's printed
