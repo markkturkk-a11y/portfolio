@@ -12,8 +12,8 @@ Twelve web apps for early-stage student teams, eleven of them built on one reusa
 
 ## At a glance
 
-I built twelve web apps for early-stage student teams, in health, finance, education, careers, sport and
-engineering. Most of them stand on one shared foundation that I reused, so each new app needed only its own
+I built twelve web apps for early-stage student teams, in health, marketing, finance, education, careers,
+sport, the workplace, engineering and equipment reliability. Most of them stand on one shared foundation that I reused, so each new app needed only its own
 part: its questions, its calculations, its reports and its look. Whenever an app gives a score about a person's
 health or a company's money, fixed and tested rules calculate it, and the AI language model inside the app only
 writes text. I set the specifications (AI agents helped draft them), chose the designs and set the checks; AI coding
