@@ -1,0 +1,85 @@
+{
+ "run": "run1",
+ "model_id": "amazon/chronos-2",
+ "chronos_version": "2.3.2",
+ "device": "NVIDIA GeForce RTX 2070 SUPER",
+ "rows": 55731,
+ "runtime_s": 32.16,
+ "inference_s": 29.93,
+ "sec_per_test_row": 0.0016,
+ "gpu_peak_mb": 552.2,
+ "gpu_limit_mb": 4096,
+ "gpu_limit_ok": true,
+ "ctx": 512,
+ "min_ctx": 64,
+ "pred_len": 20,
+ "batch": 64,
+ "quantile_levels": [
+  0.1,
+  0.5,
+  0.9
+ ],
+ "horizons": [
+  1,
+  5,
+  20
+ ],
+ "release_date": "2025-11-01",
+ "assets": {
+  "SPY": {
+   "first_test_year": 2000,
+   "test_rows": 6748,
+   "scored_rows": 6748,
+   "skipped_rows": 0,
+   "pred_rows": 20244,
+   "post_release_dates": 250,
+   "inference_s": 11.008,
+   "sec_per_test_row": 0.0016,
+   "selfcheck_max_abs_diff": 1.0738513910685964e-07,
+   "selfcheck_t": [
+    "2017-01-31",
+    "2013-09-18",
+    "2007-04-02",
+    "2008-04-09",
+    "2022-10-19"
+   ]
+  },
+  "QQQ": {
+   "first_test_year": 2003,
+   "test_rows": 5996,
+   "scored_rows": 5996,
+   "skipped_rows": 0,
+   "pred_rows": 17988,
+   "post_release_dates": 250,
+   "inference_s": 9.564,
+   "sec_per_test_row": 0.0016,
+   "selfcheck_max_abs_diff": 1.509362310247849e-07,
+   "selfcheck_t": [
+    "2018-03-02",
+    "2015-03-05",
+    "2009-06-05",
+    "2010-05-03",
+    "2023-03-31"
+   ]
+  },
+  "GSPC62": {
+   "first_test_year": 1970,
+   "test_rows": 5833,
+   "scored_rows": 5833,
+   "skipped_rows": 0,
+   "pred_rows": 17499,
+   "post_release_dates": 0,
+   "inference_s": 9.363,
+   "sec_per_test_row": 0.0016,
+   "selfcheck_max_abs_diff": 9.293184123409395e-08,
+   "selfcheck_t": [
+    "1984-09-11",
+    "1981-10-19",
+    "1976-03-24",
+    "1977-02-08",
+    "1989-08-15"
+   ]
+  }
+ },
+ "dev_max_test_rows": null
+}

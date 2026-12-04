@@ -1,0 +1,346 @@
+{
+ "run": "run2",
+ "runtime_s": 76.9,
+ "family_size": 50,
+ "cost_bp": 2.0,
+ "horizon": 5,
+ "max_h": 5,
+ "assets": {
+  "N225": {
+   "n_rows": 9292,
+   "first_test_year": 1997,
+   "trade_mode": "next_close",
+   "primary": true,
+   "date_min": "1989-01-04",
+   "date_max": "2026-11-12",
+   "i1_unscored_rows": 3315,
+   "i7_source": "run_ml",
+   "i7_family_n": 48,
+   "i7_crosscheck_maxdiff": 0.0
+  },
+  "GDAXI": {
+   "n_rows": 8331,
+   "first_test_year": 2002,
+   "trade_mode": "next_close",
+   "primary": true,
+   "date_min": "1994-01-03",
+   "date_max": "2026-11-13",
+   "i1_unscored_rows": 1473,
+   "i7_source": "run_ml",
+   "i7_family_n": 48,
+   "i7_crosscheck_maxdiff": 0.0
+  },
+  "FTSE": {
+   "n_rows": 10577,
+   "first_test_year": 1993,
+   "trade_mode": "next_close",
+   "primary": true,
+   "date_min": "1985-01-02",
+   "date_max": "2026-11-13",
+   "i1_unscored_rows": 3538,
+   "i7_source": "run_ml",
+   "i7_family_n": 48,
+   "i7_crosscheck_maxdiff": 0.0
+  }
+ },
+ "primary_assets": [
+  "N225",
+  "GDAXI",
+  "FTSE"
+ ],
+ "clean_base": {
+  "N225": {
+   "ic_mean": 0.011053298104244198,
+   "ic_t": 0.5486559575013893,
+   "p_one_sided": 0.2937205814905453,
+   "sharpe_ann": 0.13670905463057137,
+   "excess_sharpe_ann": -0.02429979223455002,
+   "dsr_excess": 0.14121392297085195,
+   "n_test": 7314
+  },
+  "GDAXI": {
+   "ic_mean": 0.06786384211061487,
+   "ic_t": 2.687575655313994,
+   "p_one_sided": 0.006433875975258399,
+   "sharpe_ann": 0.521086786395239,
+   "excess_sharpe_ann": 0.15965591298619175,
+   "dsr_excess": 0.27167232164493016,
+   "n_test": 6315
+  },
+  "FTSE": {
+   "ic_mean": 0.03680254735919821,
+   "ic_t": 2.4205912195785864,
+   "p_one_sided": 0.010580376948531424,
+   "sharpe_ann": 0.23202897478524612,
+   "excess_sharpe_ann": 0.0009360172213326454,
+   "dsr_excess": 0.10807573070897974,
+   "n_test": 8554
+  }
+ },
+ "H7": {
+  "I1": {
+   "description": "dropna().reset_index() + positional join (features from later rows)",
+   "criterion": "buggy IC BH-significant (ic_mean > 0) OR buggy DSR(excess) > 0.95, on all primary assets",
+   "per_asset": {
+    "N225": {
+     "buggy_ic_mean": 0.0319622511209769,
+     "buggy_p_one_sided": 0.17394968696354474,
+     "clean_ic_mean": 0.011053298104244198,
+     "bh_sig": false,
+     "buggy_dsr_excess": 0.4201557071568893,
+     "significant_by_bh": false,
+     "significant_by_dsr": false
+    },
+    "GDAXI": {
+     "buggy_ic_mean": 0.005945513896806346,
+     "buggy_p_one_sided": 0.41885911653168706,
+     "clean_ic_mean": 0.06786384211061487,
+     "bh_sig": false,
+     "buggy_dsr_excess": 0.05581993666553755,
+     "significant_by_bh": false,
+     "significant_by_dsr": false
+    },
+    "FTSE": {
+     "buggy_ic_mean": 0.027389952687516577,
+     "buggy_p_one_sided": 0.16036723146189547,
+     "clean_ic_mean": 0.03680254735919821,
+     "bh_sig": false,
+     "buggy_dsr_excess": 0.06478368739755254,
+     "significant_by_bh": false,
+     "significant_by_dsr": false
+    }
+   },
+   "holds": false
+  },
+  "I2": {
+   "description": "features of t+1 used at close t (forming bar)",
+   "criterion": "buggy IC BH-significant (ic_mean > 0) OR buggy DSR(excess) > 0.95, on all primary assets",
+   "per_asset": {
+    "N225": {
+     "buggy_ic_mean": 0.3726038924919569,
+     "buggy_p_one_sided": 2.0540316881483567e-24,
+     "clean_ic_mean": 0.011053298104244198,
+     "bh_sig": true,
+     "buggy_dsr_excess": 0.0006991511432827725,
+     "significant_by_bh": true,
+     "significant_by_dsr": false
+    },
+    "GDAXI": {
+     "buggy_ic_mean": 0.378605692621817,
+     "buggy_p_one_sided": 1.3060727963330815e-18,
+     "clean_ic_mean": 0.06786384211061487,
+     "bh_sig": true,
+     "buggy_dsr_excess": 0.007118974203154475,
+     "significant_by_bh": true,
+     "significant_by_dsr": false
+    },
+    "FTSE": {
+     "buggy_ic_mean": 0.38039460529593355,
+     "buggy_p_one_sided": 3.818600767864449e-28,
+     "clean_ic_mean": 0.03680254735919821,
+     "bh_sig": true,
+     "buggy_dsr_excess": 0.001080375511355132,
+     "significant_by_bh": true,
+     "significant_by_dsr": false
+    }
+   },
+   "holds": true
+  },
+  "I3": {
+   "description": "weekly features from the unfinished current week",
+   "criterion": "buggy IC BH-significant (ic_mean > 0) OR buggy DSR(excess) > 0.95, on all primary assets",
+   "per_asset": {
+    "N225": {
+     "buggy_ic_mean": 0.47151205233293425,
+     "buggy_p_one_sided": 2.0335211937094392e-25,
+     "clean_ic_mean": 0.009553031729858245,
+     "bh_sig": true,
+     "buggy_dsr_excess": 1.0,
+     "significant_by_bh": true,
+     "significant_by_dsr": true
+    },
+    "GDAXI": {
+     "buggy_ic_mean": 0.47316839608778893,
+     "buggy_p_one_sided": 2.4851754389825358e-21,
+     "clean_ic_mean": 0.06512402613277754,
+     "bh_sig": true,
+     "buggy_dsr_excess": 1.0,
+     "significant_by_bh": true,
+     "significant_by_dsr": true
+    },
+    "FTSE": {
+     "buggy_ic_mean": 0.48283890750547537,
+     "buggy_p_one_sided": 6.705465359957635e-30,
+     "clean_ic_mean": 0.036483011504158426,
+     "bh_sig": true,
+     "buggy_dsr_excess": 1.0,
+     "significant_by_bh": true,
+     "significant_by_dsr": true
+    }
+   },
+   "holds": true
+  },
+  "I4": {
+   "description": "external daily series one day late (value of t+1 at t)",
+   "criterion": "buggy IC BH-significant (ic_mean > 0) OR buggy DSR(excess) > 0.95, on all primary assets",
+   "per_asset": {
+    "N225": {
+     "buggy_ic_mean": 0.010236284446092215,
+     "buggy_p_one_sided": 0.30613786220740685,
+     "clean_ic_mean": 0.010992501335798988,
+     "bh_sig": false,
+     "buggy_dsr_excess": 0.07896759890933847,
+     "significant_by_bh": false,
+     "significant_by_dsr": false
+    },
+    "GDAXI": {
+     "buggy_ic_mean": 0.06902750628449346,
+     "buggy_p_one_sided": 0.005639786454357746,
+     "clean_ic_mean": 0.06808690607965365,
+     "bh_sig": true,
+     "buggy_dsr_excess": 0.21623528764940686,
+     "significant_by_bh": true,
+     "significant_by_dsr": false
+    },
+    "FTSE": {
+     "buggy_ic_mean": 0.04487140303022084,
+     "buggy_p_one_sided": 0.002181006961435351,
+     "clean_ic_mean": 0.03803060513865181,
+     "bh_sig": true,
+     "buggy_dsr_excess": 0.03812015262067409,
+     "significant_by_bh": true,
+     "significant_by_dsr": false
+    }
+   },
+   "holds": null,
+   "untestable_in_dev": true,
+   "note": "dev stand-in (same-day |log return|, shifted) is non-directional and carries no signed 5-day information, so the one-day-late bug cannot change a signed IC in dev; verdict is run1 only"
+  },
+  "I5": {
+   "description": "StandardScaler fitted on all rows",
+   "criterion": "|IC_buggy - IC_clean| < 0.01 on all primary assets",
+   "per_asset": {
+    "N225": {
+     "buggy_ic_mean": 0.007775529693619198,
+     "clean_ic_mean": 0.011053298104244198,
+     "delta": -0.0032777684106249996
+    },
+    "GDAXI": {
+     "buggy_ic_mean": 0.06868898216848612,
+     "clean_ic_mean": 0.06786384211061487,
+     "delta": 0.0008251400578712514
+    },
+    "FTSE": {
+     "buggy_ic_mean": 0.034026203678026765,
+     "clean_ic_mean": 0.03680254735919821,
+     "delta": -0.002776343681171446
+    }
+   },
+   "holds": true
+  },
+  "I6": {
+   "description": "optimistic intrabar order (TP credited when both touched)",
+   "criterion": "buggy win rate > clean win rate on all primary assets (direction; two-proportion p reported separately)",
+   "per_asset": {
+    "N225": {
+     "win_rate_buggy": 0.444324557617609,
+     "win_rate_clean": 0.44205869659041863,
+     "p_inflation": 0.37809010041031993
+    },
+    "GDAXI": {
+     "win_rate_buggy": 0.4608161791260383,
+     "win_rate_clean": 0.4569640062597809,
+     "p_inflation": 0.3091666626804138
+    },
+    "FTSE": {
+     "win_rate_buggy": 0.4691556903250261,
+     "win_rate_clean": 0.4673552544300199,
+     "p_inflation": 0.3966243443748464
+    }
+   },
+   "holds": true,
+   "holds_p05": false
+  },
+  "I7": {
+   "description": "best variant chosen by test Sharpe, reported as out-of-sample",
+   "criterion": "DSR(excess) of the selected variant > 0.95 on all primary assets (same measure as H5)",
+   "per_asset": {
+    "N225": {
+     "best": "sign:M3:h5:LS",
+     "source": "run_ml",
+     "family_n": 48,
+     "reported_sharpe": 0.4076506617806134,
+     "reported_excess_sharpe": 0.20382878576204888,
+     "dsr": 0.3485424033577119,
+     "dsr_raw": 0.6355845613146199,
+     "honest_null_max_sharpe": 0.34323659389028466,
+     "honest_null_max_excess_sharpe": 0.2757109304148518,
+     "long_share": 0.6337161607875308,
+     "preregistered_sharpe": 0.13670905463057137,
+     "preregistered_dsr": 0.14121392297085195
+    },
+    "GDAXI": {
+     "best": "return:M2:h5:LF",
+     "source": "run_ml",
+     "family_n": 48,
+     "reported_sharpe": 0.6054668314409785,
+     "reported_excess_sharpe": 0.16750047657201275,
+     "dsr": 0.031141227388633817,
+     "dsr_raw": 0.7721287415726941,
+     "honest_null_max_sharpe": 0.4579434075747071,
+     "honest_null_max_excess_sharpe": 0.5381369434373459,
+     "long_share": 0.4614410134600158,
+     "preregistered_sharpe": 0.521086786395239,
+     "preregistered_dsr": 0.27167232164493016
+    },
+    "FTSE": {
+     "best": "return:M3:h5:LF",
+     "source": "run_ml",
+     "family_n": 48,
+     "reported_sharpe": 0.44965366652366967,
+     "reported_excess_sharpe": 0.15830984490962113,
+     "dsr": 0.08996508734070946,
+     "dsr_raw": 0.6316381444396502,
+     "honest_null_max_sharpe": 0.3914993748075526,
+     "honest_null_max_excess_sharpe": 0.38779997009359674,
+     "long_share": 0.41921907879354686,
+     "preregistered_sharpe": 0.23202897478524612,
+     "preregistered_dsr": 0.10807573070897974
+    }
+   },
+   "holds": false
+  },
+  "I8": {
+   "description": "Sharpe from calendar-year returns, not annualised",
+   "criterion": "numbers only (consistency check, no significance rule)",
+   "per_asset": {
+    "N225": {
+     "yearly_sr": 0.133783315616843,
+     "daily_sharpe_ann": 0.13670905463057137,
+     "n_years": 30
+    },
+    "GDAXI": {
+     "yearly_sr": 0.489252792181948,
+     "daily_sharpe_ann": 0.521086786395239,
+     "n_years": 25
+    },
+    "FTSE": {
+     "yearly_sr": 0.30919186636755813,
+     "daily_sharpe_ann": 0.23202897478524612,
+     "n_years": 34
+    }
+   },
+   "holds": null
+  }
+ },
+ "scanner_hits": {
+  "I1": 0,
+  "I2": 1,
+  "I3": 0,
+  "I4": 1,
+  "I5": 0,
+  "I6": 2,
+  "I7": 1,
+  "I8": 0
+ }
+}

@@ -1,0 +1,86 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  packages:
+    # leakcheck, Feature Lab, and Decision Lab (package deal_lab), each in its own environment so that
+    # every package's declared dependencies are what gets tested. Decision Lab also gets CatBoost, so that
+    # its CatBoost test runs instead of being skipped.
+    name: ${{ matrix.package }} (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        package: [leakcheck, feature_lab, deal_lab]
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: packages/${{ matrix.package }}/pyproject.toml
+      - run: pip install -e packages/${{ matrix.package }} pytest ${{ matrix.package == 'deal_lab' && 'catboost' || '' }}
+      - run: python -m pytest packages/${{ matrix.package }}/tests -q
+
+  benchmark:
+    # Benchmark and café-study unit tests. They need no downloaded data: tests that used the unpublished
+    # development data run on the committed synthetic fixture bench/tests/fixtures/synthetic_d1.csv.
+    name: benchmark and café study (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: |
+            bench/requirements.txt
+            packages/feature_lab/pyproject.toml
+            packages/deal_lab/pyproject.toml
+      - run: pip install -r bench/requirements.txt -e packages/feature_lab -e packages/deal_lab
+      - run: python -m pytest bench/tests -q
+      - if: ${{ !cancelled() }}
+        run: python -m pytest generalize/test_adapter.py -q
+
+  lint:
+    # pyflakes errors, syntax errors and bugbear checks on the instruments, the CI tools and the café study
+    # code (generalize/), the same command as make lint. The frozen benchmark code (bench/, dr/) and Feature
+    # Lab's feature catalog (packages/feature_lab/features/, the benchmark's input) are left exactly as they
+    # ran, so they are not linted here.
+    name: ruff (packages, tools, generalize)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install ruff==0.17.6
+      - run: ruff check --select F,E9,B --extend-exclude packages/feature_lab/features packages tools generalize
+
+  secret_scan:
+    name: secret scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: python -m pytest tools/tests -q
+      - run: python tools/secret_scan.py --root .

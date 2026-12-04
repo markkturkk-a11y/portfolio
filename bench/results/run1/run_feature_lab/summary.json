@@ -1,0 +1,414 @@
+{
+ "run": "run1",
+ "assets": [
+  "SPY",
+  "QQQ",
+  "GSPC62"
+ ],
+ "primary_assets": [
+  "SPY",
+  "QQQ"
+ ],
+ "horizons": [
+  1,
+  5,
+  20
+ ],
+ "settings": {
+  "fl_leak_samples": 5000,
+  "fl_permutation_n": 500,
+  "fl_folds": 8,
+  "bootstrap_reps": 2000
+ },
+ "config_path": "<repo>\\bench\\results\\run1\\run_feature_lab\\config_run1.yaml",
+ "n_features": {
+  "SPY": {
+   "A": 71,
+   "B": 5
+  },
+  "QQQ": {
+   "A": 71,
+   "B": 5
+  },
+  "GSPC62": {
+   "A": 71,
+   "B": 5
+  }
+ },
+ "skipped_features": {
+  "SPY": {},
+  "QQQ": {},
+  "GSPC62": {}
+ },
+ "excluded_features": [
+  "hour",
+  "ny_rollover_window_flag"
+ ],
+ "datasets": {
+  "SPY": {
+   "symbol": "SPY",
+   "tf": "d1",
+   "rows": 8497,
+   "start": "1993-01-29 21:00:00+00:00",
+   "end": "2026-10-30 20:00:00+00:00",
+   "sha1": "2350170e059806ab1ef0c2b0636b58f525bee0b8"
+  },
+  "QQQ": {
+   "symbol": "QQQ",
+   "tf": "d1",
+   "rows": 6955,
+   "start": "1999-03-10 21:00:00+00:00",
+   "end": "2026-10-30 20:00:00+00:00",
+   "sha1": "3535bdd6dc3015cc2d1551f42c8c70d7f35c7c7a"
+  },
+  "GSPC62": {
+   "symbol": "GSPC62",
+   "tf": "d1",
+   "rows": 7820,
+   "start": "1962-01-02 21:00:00+00:00",
+   "end": "1993-01-28 21:00:00+00:00",
+   "sha1": "17792833e166c108340e6f96e946a7a1fb5bca9b"
+  }
+ },
+ "counts": {
+  "SPY": {
+   "A": {
+    "1": {
+     "PASS": 44,
+     "PASS(weak)": 2,
+     "WARN": 1,
+     "FAIL": 24
+    },
+    "5": {
+     "PASS": 30,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 41
+    },
+    "20": {
+     "PASS": 10,
+     "PASS(weak)": 0,
+     "WARN": 1,
+     "FAIL": 60
+    }
+   },
+   "B": {
+    "1": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    },
+    "5": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    },
+    "20": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    }
+   }
+  },
+  "QQQ": {
+   "A": {
+    "1": {
+     "PASS": 0,
+     "PASS(weak)": 5,
+     "WARN": 0,
+     "FAIL": 66
+    },
+    "5": {
+     "PASS": 0,
+     "PASS(weak)": 3,
+     "WARN": 0,
+     "FAIL": 68
+    },
+    "20": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 71
+    }
+   },
+   "B": {
+    "1": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    },
+    "5": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    },
+    "20": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    }
+   }
+  },
+  "GSPC62": {
+   "A": {
+    "1": {
+     "PASS": 16,
+     "PASS(weak)": 2,
+     "WARN": 8,
+     "FAIL": 45
+    },
+    "5": {
+     "PASS": 3,
+     "PASS(weak)": 0,
+     "WARN": 1,
+     "FAIL": 67
+    },
+    "20": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 71
+    }
+   },
+   "B": {
+    "1": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    },
+    "5": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    },
+    "20": {
+     "PASS": 0,
+     "PASS(weak)": 0,
+     "WARN": 0,
+     "FAIL": 5
+    }
+   }
+  }
+ },
+ "pass_features": {
+  "SPY": {
+   "A": {
+    "1": [
+     "atr_5",
+     "bars_since_channel_extreme",
+     "bb_position",
+     "breakout_overshoot_atr",
+     "close_loc_bar",
+     "cmf_20",
+     "consecutive_new_high_count",
+     "consecutive_new_low_count",
+     "dist_ema_10",
+     "dist_ema_5",
+     "dist_from_ema20",
+     "dist_hi_20",
+     "dist_last_swing_high_frac",
+     "dist_last_swing_low_frac",
+     "dist_lo_20",
+     "dist_to_confirmed_swing_high_pips",
+     "dist_to_confirmed_swing_low_pips",
+     "donchian_position_pct",
+     "dr_eq_position",
+     "drift_atr_ratio_15",
+     "ema_fast_slow",
+     "force_index",
+     "fvg_gap_size_atr",
+     "fvg_gap_size_frac",
+     "linreg_forecast_atr_ratio",
+     "macd",
+     "mfi_14",
+     "obv_dist",
+     "oc_change",
+     "reg_slope",
+     "ret_accel",
+     "ret_rank",
+     "ret_zscore",
+     "return_20",
+     "return_5",
+     "rolling_breakout_down_flag",
+     "rsi_14",
+     "run_length",
+     "semivar_ratio",
+     "stoch_k",
+     "tsi",
+     "volume_ratio",
+     "vwap_dist",
+     "williams_r"
+    ],
+    "5": [
+     "atr_5",
+     "bars_since_confirmed_swing_high",
+     "bb_position",
+     "close_loc_bar",
+     "cmf_20",
+     "consecutive_new_low_count",
+     "dist_ema_10",
+     "dist_ema_5",
+     "dist_from_ema20",
+     "dist_hi_20",
+     "dist_last_swing_high_frac",
+     "dist_last_swing_low_frac",
+     "dist_to_confirmed_swing_high_pips",
+     "donchian_position_pct",
+     "dr_eq_position",
+     "drift_atr_ratio_15",
+     "ema_fast_slow",
+     "fvg_gap_size_frac",
+     "mfi_14",
+     "obv_dist",
+     "ret_accel",
+     "ret_zscore",
+     "return_5",
+     "rolling_breakout_down_flag",
+     "rsi_14",
+     "run_length",
+     "stoch_k",
+     "tsi",
+     "vwap_dist",
+     "williams_r"
+    ],
+    "20": [
+     "atr_5",
+     "bb_position",
+     "breakout_overshoot_atr",
+     "close_loc_bar",
+     "consecutive_new_high_count",
+     "consecutive_new_low_count",
+     "dist_hi_20",
+     "obv_dist",
+     "oc_change",
+     "rolling_breakout_down_flag"
+    ]
+   },
+   "B": {
+    "1": [],
+    "5": [],
+    "20": []
+   }
+  },
+  "QQQ": {
+   "A": {
+    "1": [],
+    "5": [],
+    "20": []
+   },
+   "B": {
+    "1": [],
+    "5": [],
+    "20": []
+   }
+  },
+  "GSPC62": {
+   "A": {
+    "1": [
+     "bb_position",
+     "close_loc_bar",
+     "dist_ema_10",
+     "dist_ema_5",
+     "dist_from_ema20",
+     "dist_lo_20",
+     "donchian_position_pct",
+     "dr_eq_position",
+     "oc_change",
+     "ret_accel",
+     "ret_rank",
+     "return_5",
+     "run_length",
+     "stoch_k",
+     "vwap_dist",
+     "williams_r"
+    ],
+    "5": [
+     "close_loc_bar",
+     "oc_change",
+     "ret_rank"
+    ],
+    "20": []
+   },
+   "B": {
+    "1": [],
+    "5": [],
+    "20": []
+   }
+  }
+ },
+ "pass_weak_features": {
+  "SPY": {
+   "A": {
+    "1": [
+     "bars_since_confirmed_swing_high",
+     "return_lag_2"
+    ],
+    "5": [],
+    "20": []
+   },
+   "B": {
+    "1": [],
+    "5": [],
+    "20": []
+   }
+  },
+  "QQQ": {
+   "A": {
+    "1": [
+     "close_loc_bar",
+     "dr_eq_position",
+     "stoch_k",
+     "upper_wick_frac",
+     "williams_r"
+    ],
+    "5": [
+     "close_loc_bar",
+     "ret_accel",
+     "return_5"
+    ],
+    "20": []
+   },
+   "B": {
+    "1": [],
+    "5": [],
+    "20": []
+   }
+  },
+  "GSPC62": {
+   "A": {
+    "1": [
+     "atr_ratio",
+     "force_index"
+    ],
+    "5": [],
+    "20": []
+   },
+   "B": {
+    "1": [],
+    "5": [],
+    "20": []
+   }
+  }
+ },
+ "H1_violations": [],
+ "H2_violations": [],
+ "pvalue_recompute_mismatches": 0,
+ "fdr_reason_checked": 668,
+ "fdr_reason_mismatches": 0,
+ "dr_modules": [
+  "<repo>\\bench\\results\\run1\\run_feature_lab\\dr_modules\\dr_dir.py",
+  "<repo>\\bench\\results\\run1\\run_feature_lab\\dr_modules\\dr_ev_ms.py",
+  "<repo>\\bench\\results\\run1\\run_feature_lab\\dr_modules\\dr_ev_flip.py",
+  "<repo>\\bench\\results\\run1\\run_feature_lab\\dr_modules\\dr_bars_since_event.py",
+  "<repo>\\bench\\results\\run1\\run_feature_lab\\dr_modules\\dr_last_disp.py"
+ ],
+ "runtime_s": 10012.3
+}

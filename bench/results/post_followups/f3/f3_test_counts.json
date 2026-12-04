@@ -1,0 +1,22 @@
+{
+  "prereg": "bench/post/PREREG_followups_2026-11-30.md (commit 5c54a9ea5a2b3c55f749d974cf7fe4b750d77fa9)",
+  "tested_tree": "F3 snapshot 6e2808d (local test commit on top of 144a001; same F3 files as the pushed commit)",
+  "fixture": {"path": "bench/tests/fixtures/synthetic_d1.csv", "rows": 1578, "seed": 20261130,
+              "sha256": "65e8d60f11cb1a51d18bfa8815a02aa00fd999124f467e432184a08fdcf2279c",
+              "rebuild_check": {"server": "matches", "pc": "matches"}},
+  "server": {
+    "machine": "Linux server, Python 3.12.3, numpy 2.5.2, pandas 3.0.5, scipy 1.18.1, pytest 9.1.1 (<home>/research-venv)",
+    "before": {"rev": "5c54a9e", "mode": "whole suite, one process", "passed": 131, "failed": 0, "errors": 7, "skipped": 0,
+               "seconds": 276.86, "errors_list": ["test_features.py: 7 tests using dev_gold/fl_gold, FileNotFoundError dev_xauusd_D1.parquet"]},
+    "after": {"rev": "6e2808d", "mode": "one pytest process per test file under heavyq NEED=0.5G (a whole-suite run was killed by the 0.5 GB cap after 35 passing tests; server had 3.5 GB free)",
+              "passed": 142, "failed": 0, "errors": 0, "skipped": 0, "seconds_wall_total": 398, "max_rss_kb_per_file_max": 492232}
+  },
+  "pc": {
+    "machine": "home PC Windows, Python 3.12.14 (uv), numpy 2.5.4, pandas 3.1.0, scipy 1.18.1; fresh clone in D:\\worker\\uni\\fresh, no bench/data, no parquet",
+    "before": {"rev": "144a001", "passed": 129, "failed": 0, "errors": 7, "skipped": 1, "seconds": 128.16},
+    "after": {"rev": "6e2808d", "passed": 140, "failed": 0, "errors": 0, "skipped": 1, "seconds": 137.93},
+    "skip_reason": "bench/tests/test_run_chronos.py: could not import 'torch' (torch not installed in the PC venv); skipped before and after",
+    "real_dev_parquet_check": {"how": "BENCH_DEV_GOLD pointed at the PC's dev_xauusd_D1.parquet (read in place)", "file": "bench/tests/test_features.py", "passed": 13, "failed": 0}
+  },
+  "verifier": {"checks": 77, "ok": 77, "mismatches": 0, "exit": 0, "runtime_s_server": 0.19}
+}

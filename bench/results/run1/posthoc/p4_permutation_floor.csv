@@ -1,0 +1,4 @@
+asset,tests_m,p_floor,tests_at_floor,bh_rank_needed_for_floor,floor_survives_bh,bh_all_rejections,bh_recomputed
+GSPC62,228,0.001996007984031936,25,10,True,28,28
+QQQ,228,0.001996007984031936,7,10,False,0,0
+SPY,228,0.001996007984031936,68,10,True,105,105

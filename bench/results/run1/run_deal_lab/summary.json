@@ -1,0 +1,363 @@
+{
+ "run": "run1",
+ "settings": {
+  "train": 520,
+  "test": 130,
+  "purge_embargo_entries": 48,
+  "holdout_months": 12,
+  "arms": [
+   "price",
+   "dr",
+   "price+dr"
+  ],
+  "calibrate": "deal_lab defaults",
+  "deviations": [
+   "train/test scaled to weekly entries (deal_lab defaults give no fold): 520/130 weeks, rolling folds with purge=embargo=48 weeks; first test week per arm in assets.*.*.first_test_ts (PROTOCOL section 3 does not cover this; needs a DEVIATIONS.md entry before run1)",
+   "arm 'price+dr' added: PROTOCOL section 6 reads as built-in features + F2 in one set",
+   "dev only: calibrate n_null=6, seeds=(0,1)",
+   "run1 workdir guard: an existing run1 workdir stops the run"
+  ],
+  "library_issues": [
+   "sub_per_entry = 7 for weekly entries over daily paths (measured about 4.9-5.0): exit_bars spans, uniqueness weights",
+   "Study.verdict() cannot be PASS with one dataset per Study (effective_directions 1 < 3)",
+   "GSPC62 daily open is not a real price (DEVIATIONS D2): fill_unreliable",
+   "Dataset.alignment() shifts by calendar days for weekly-over-daily: best_shift is a tie; use reported_shift / shift0_match_rate"
+  ]
+ },
+ "primary_assets": [
+  "SPY",
+  "QQQ"
+ ],
+ "assets": {
+  "SPY": {
+   "price": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 13,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 13,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 1
+    },
+    "weeks_research": 1709,
+    "weeks_holdout": 53,
+    "folds": 8,
+    "first_test_ts": "2004-11-15 14:30:00+00:00",
+    "max_test_rows": 1040,
+    "min_resolve_rate_for_pass": 0.481,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.822,
+    "runtime_s": 137.5,
+    "fill_unreliable": false,
+    "cells_csv": "cells_SPY_price.csv",
+    "verdict_json": "verdict_SPY_price.json"
+   },
+   "dr": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 13,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 13,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 1
+    },
+    "weeks_research": 1709,
+    "weeks_holdout": 53,
+    "folds": 8,
+    "first_test_ts": "2004-11-15 14:30:00+00:00",
+    "max_test_rows": 1040,
+    "min_resolve_rate_for_pass": 0.481,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.822,
+    "runtime_s": 114.3,
+    "fill_unreliable": false,
+    "cells_csv": "cells_SPY_dr.csv",
+    "verdict_json": "verdict_SPY_dr.json"
+   },
+   "price+dr": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 13,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 13,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 1
+    },
+    "weeks_research": 1709,
+    "weeks_holdout": 53,
+    "folds": 8,
+    "first_test_ts": "2004-11-15 14:30:00+00:00",
+    "max_test_rows": 1040,
+    "min_resolve_rate_for_pass": 0.481,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.822,
+    "runtime_s": 153.7,
+    "fill_unreliable": false,
+    "cells_csv": "cells_SPY_price_dr.csv",
+    "verdict_json": "verdict_SPY_price_dr.json"
+   }
+  },
+  "QQQ": {
+   "price": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 12,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 12,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 2
+    },
+    "weeks_research": 1390,
+    "weeks_holdout": 53,
+    "folds": 5,
+    "first_test_ts": "2010-12-27 14:30:00+00:00",
+    "max_test_rows": 650,
+    "min_resolve_rate_for_pass": 0.769,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.82,
+    "runtime_s": 104.8,
+    "fill_unreliable": false,
+    "cells_csv": "cells_QQQ_price.csv",
+    "verdict_json": "verdict_QQQ_price.json"
+   },
+   "dr": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 12,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 12,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 2
+    },
+    "weeks_research": 1390,
+    "weeks_holdout": 53,
+    "folds": 5,
+    "first_test_ts": "2010-12-27 14:30:00+00:00",
+    "max_test_rows": 650,
+    "min_resolve_rate_for_pass": 0.769,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.82,
+    "runtime_s": 89.9,
+    "fill_unreliable": false,
+    "cells_csv": "cells_QQQ_dr.csv",
+    "verdict_json": "verdict_QQQ_dr.json"
+   },
+   "price+dr": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 12,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 12,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 2
+    },
+    "weeks_research": 1390,
+    "weeks_holdout": 53,
+    "folds": 5,
+    "first_test_ts": "2010-12-27 14:30:00+00:00",
+    "max_test_rows": 650,
+    "min_resolve_rate_for_pass": 0.769,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.82,
+    "runtime_s": 114.2,
+    "fill_unreliable": false,
+    "cells_csv": "cells_QQQ_price_dr.csv",
+    "verdict_json": "verdict_QQQ_price_dr.json"
+   }
+  },
+  "GSPC62": {
+   "price": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 11,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 11,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 3
+    },
+    "weeks_research": 1569,
+    "weeks_holdout": 53,
+    "folds": 7,
+    "first_test_ts": "1973-10-22 13:30:00+00:00",
+    "max_test_rows": 910,
+    "min_resolve_rate_for_pass": 0.549,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.821,
+    "runtime_s": 123.3,
+    "fill_unreliable": true,
+    "cells_csv": "cells_GSPC62_price.csv",
+    "verdict_json": "verdict_GSPC62_price.json"
+   },
+   "dr": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 11,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 11,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 3
+    },
+    "weeks_research": 1569,
+    "weeks_holdout": 53,
+    "folds": 7,
+    "first_test_ts": "1973-10-22 13:30:00+00:00",
+    "max_test_rows": 910,
+    "min_resolve_rate_for_pass": 0.549,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.821,
+    "runtime_s": 103.2,
+    "fill_unreliable": true,
+    "cells_csv": "cells_GSPC62_dr.csv",
+    "verdict_json": "verdict_GSPC62_dr.json"
+   },
+   "price+dr": {
+    "status": "OK",
+    "verdict": "UNDERPOWERED",
+    "cells_ok": 11,
+    "cells_passing": 0,
+    "cells_ci_excludes_zero": 0,
+    "status_counts": {
+     "OK": 11,
+     "NO_FOLDS": 6,
+     "INSUFFICIENT": 3
+    },
+    "weeks_research": 1569,
+    "weeks_holdout": 53,
+    "folds": 7,
+    "first_test_ts": "1973-10-22 13:30:00+00:00",
+    "max_test_rows": 910,
+    "min_resolve_rate_for_pass": 0.549,
+    "sub_per_entry": 7,
+    "path_bars_per_entry_measured": 4.821,
+    "runtime_s": 138.9,
+    "fill_unreliable": true,
+    "cells_csv": "cells_GSPC62_price_dr.csv",
+    "verdict_json": "verdict_GSPC62_price_dr.json"
+   }
+  }
+ },
+ "leakage_checks": {
+  "SPY": {
+   "dr_truncation_mismatches": [],
+   "deal_lab_leakage_check_passed": true
+  },
+  "QQQ": {
+   "dr_truncation_mismatches": [],
+   "deal_lab_leakage_check_passed": true
+  },
+  "GSPC62": {
+   "dr_truncation_mismatches": [],
+   "deal_lab_leakage_check_passed": true
+  }
+ },
+ "alignment": {
+  "SPY": {
+   "best_shift": -1,
+   "tied_best_shifts": [
+    -1,
+    0
+   ],
+   "reported_shift": 0,
+   "shift0_match_rate": 1.0,
+   "match_rate": {
+    "-1": 1.0,
+    "0": 1.0,
+    "1": 0.236
+   },
+   "path_step_seconds": 86400
+  },
+  "QQQ": {
+   "best_shift": -1,
+   "tied_best_shifts": [
+    -1,
+    0
+   ],
+   "reported_shift": 0,
+   "shift0_match_rate": 1.0,
+   "match_rate": {
+    "-1": 1.0,
+    "0": 1.0,
+    "1": 0.23
+   },
+   "path_step_seconds": 86400
+  },
+  "GSPC62": {
+   "best_shift": -1,
+   "tied_best_shifts": [
+    -1,
+    0
+   ],
+   "reported_shift": 0,
+   "shift0_match_rate": 1.0,
+   "match_rate": {
+    "-1": 1.0,
+    "0": 1.0,
+    "1": 0.162
+   },
+   "path_step_seconds": 86400
+  }
+ },
+ "H2_dr_cells_pass_by_asset": {
+  "SPY": {
+   "dr": 0,
+   "price+dr": 0
+  },
+  "QQQ": {
+   "dr": 0,
+   "price+dr": 0
+  }
+ },
+ "H2_dr_cells_measured_by_asset": {
+  "SPY": {
+   "dr": 13,
+   "price+dr": 13
+  },
+  "QQQ": {
+   "dr": 12,
+   "price+dr": 12
+  }
+ },
+ "H2_dr_cells_pass": false,
+ "H2_dr_cells_pass_on_both_primary": false,
+ "H2_reading": "NOT_FALSIFIED",
+ "H9": {
+  "SPY": {
+   "n_cells": 20,
+   "cells_sign_positive": 9,
+   "cells_sign_negative": 11,
+   "cells_positive_bh_significant": 0,
+   "cells_negative_bh_significant": 0,
+   "median_diff": -0.006061912014113158,
+   "reading": "above EMA -> up barrier first LESS often"
+  },
+  "QQQ": {
+   "n_cells": 20,
+   "cells_sign_positive": 12,
+   "cells_sign_negative": 8,
+   "cells_positive_bh_significant": 0,
+   "cells_negative_bh_significant": 2,
+   "median_diff": 0.006957847520914273,
+   "reading": "above EMA -> up barrier first MORE often"
+  }
+ },
+ "H9_positive_on_both_primary": false,
+ "H9_positive_bh_significant_on_both_primary": false,
+ "not_run": [],
+ "runtime_s": 1082.9
+}

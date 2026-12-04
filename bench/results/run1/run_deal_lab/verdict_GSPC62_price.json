@@ -1,0 +1,61 @@
+{
+ "asset": "GSPC62",
+ "arm": "price",
+ "primary": false,
+ "fill_unreliable": true,
+ "weeks_total": 1622,
+ "path_bars_total": 7820,
+ "train": 520,
+ "test": 130,
+ "calibrate": {},
+ "entry_warnings": [],
+ "alignment": {
+  "match_rate": {
+   "-1": 1.0,
+   "0": 1.0,
+   "1": 0.162
+  },
+  "best_shift": -1,
+  "bar_seconds": 604800,
+  "path_step_seconds": 86400
+ },
+ "sub_per_entry": 7,
+ "path_bars_per_entry_measured": 4.821,
+ "bar_seconds": 604800,
+ "weeks_holdout": 53,
+ "weeks_research": 1569,
+ "folds": 7,
+ "first_test_index": 616,
+ "first_test_ts": "1973-10-22 13:30:00+00:00",
+ "max_test_rows": 910,
+ "min_resolve_rate_for_pass": 0.549,
+ "correlation": {
+  "effective_directions": 1.0,
+  "n": 1
+ },
+ "status": "OK",
+ "status_counts": {
+  "OK": 11,
+  "NO_FOLDS": 6,
+  "INSUFFICIENT": 3
+ },
+ "verdict": "UNDERPOWERED",
+ "cells_ok": 11,
+ "cells_passing": 0,
+ "cells_ci_excludes_zero": 0,
+ "mean_dLL": 0.003716769912840018,
+ "effective_directions": 1.0,
+ "note": "only 1.0 effective directions available (rule needs 3.0): a cross-instrument PASS is unreachable here. Read the per-cell CIs instead.",
+ "passing_cells": [],
+ "cells_csv": "cells_GSPC62_price.csv",
+ "runtime_s": 123.3,
+ "h9": {
+  "n_cells": 20,
+  "cells_sign_positive": 19,
+  "cells_sign_negative": 1,
+  "cells_positive_bh_significant": 11,
+  "cells_negative_bh_significant": 0,
+  "median_diff": 0.060457635761166056,
+  "reading": "above EMA -> up barrier first MORE often"
+ }
+}

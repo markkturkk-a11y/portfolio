@@ -1,0 +1,55 @@
+{
+ "source": "Yahoo Finance chart API v8",
+ "end": "2026-10-30",
+ "fetched_utc": "2026-10-30T23:14:00.849169+00:00",
+ "files": {
+  "SPY": {
+   "symbol": "SPY",
+   "rows": 8497,
+   "first": "1993-01-29",
+   "last": "2026-10-30",
+   "dup_dates": 0,
+   "nan_rows_dropped": 0,
+   "ohlc_inconsistent": 0,
+   "high_eq_low": 0,
+   "gaps_gt5d": 1,
+   "sha256_csv": "d341f5745f922b5f6adb824c4fc9635de120cdd3f68bb6dc75bbb600bb98d122"
+  },
+  "QQQ": {
+   "symbol": "QQQ",
+   "rows": 6955,
+   "first": "1999-03-10",
+   "last": "2026-10-30",
+   "dup_dates": 0,
+   "nan_rows_dropped": 0,
+   "ohlc_inconsistent": 0,
+   "high_eq_low": 0,
+   "gaps_gt5d": 1,
+   "sha256_csv": "e2225772324953f2b87e02707cf4d6584fde076cb74e86242d3148df708161b1"
+  },
+  "GSPC62": {
+   "symbol": "^GSPC",
+   "rows": 7820,
+   "first": "1962-01-02",
+   "last": "1993-01-28",
+   "dup_dates": 0,
+   "nan_rows_dropped": 0,
+   "ohlc_inconsistent": 0,
+   "high_eq_low": 38,
+   "gaps_gt5d": 0,
+   "sha256_csv": "5840add39f8098ac45ea4d78078415f174740153ef6937f6c2e4c5c329a4f52b"
+  },
+  "VIX": {
+   "symbol": "^VIX",
+   "rows": 9278,
+   "first": "1990-01-02",
+   "last": "2026-10-30",
+   "dup_dates": 0,
+   "nan_rows_dropped": 331,
+   "ohlc_inconsistent": 0,
+   "high_eq_low": 508,
+   "gaps_gt5d": 1,
+   "sha256_csv": "1e6f3257af9dfa51a6f04dbf03f369043562715212cfa91076bae76edb592aef"
+  }
+ }
+}

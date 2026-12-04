@@ -1,0 +1,118 @@
+2026-11-30 00:05:53 block 20: start (permutation_n 5000, per_kind 50, kinds ['iid', 'ar09', 'ar099', 'rw'])
+2026-11-30 00:05:53 precomputing permutation p-values: 200 features, 11 workers
+2026-11-30 00:07:04   p-values 10/200 features, 71 s
+2026-11-30 00:08:11   p-values 20/200 features, 138 s
+2026-11-30 00:09:17   p-values 30/200 features, 204 s
+2026-11-30 00:10:23   p-values 40/200 features, 270 s
+2026-11-30 00:11:33   p-values 50/200 features, 340 s
+2026-11-30 00:12:50   p-values 60/200 features, 417 s
+2026-11-30 00:14:05   p-values 70/200 features, 492 s
+2026-11-30 00:15:20   p-values 80/200 features, 566 s
+2026-11-30 00:16:22   p-values 90/200 features, 629 s
+2026-11-30 00:17:25   p-values 100/200 features, 692 s
+2026-11-30 00:17:43   p-values 110/200 features, 710 s
+2026-11-30 00:18:48   p-values 120/200 features, 775 s
+2026-11-30 00:19:51   p-values 130/200 features, 838 s
+2026-11-30 00:20:54   p-values 140/200 features, 901 s
+2026-11-30 00:21:59   p-values 150/200 features, 966 s
+2026-11-30 00:23:05   p-values 160/200 features, 1032 s
+2026-11-30 00:24:07   p-values 170/200 features, 1093 s
+2026-11-30 00:25:07   p-values 180/200 features, 1154 s
+2026-11-30 00:26:11   p-values 190/200 features, 1218 s
+2026-11-30 00:26:45   p-values 200/200 features, 1252 s
+2026-11-30 00:50:54 run_check done in 1447.9 s
+2026-11-30 00:50:57 block 20: done in 2703.7 s, memo hits 1800 misses 0
+2026-11-30 00:50:57   SPY kind=iid h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=iid h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=iid h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ar09 h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ar09 h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ar09 h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ar099 h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ar099 h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ar099 h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=rw h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=rw h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=rw h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ALL h=1: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ALL h=5: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57   SPY kind=ALL h=20: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 00:50:57 block 60: start (permutation_n 5000, per_kind 50, kinds ['iid', 'ar09', 'ar099', 'rw'])
+2026-11-30 00:50:57 precomputing permutation p-values: 200 features, 11 workers
+2026-11-30 00:52:00   p-values 10/200 features, 63 s
+2026-11-30 00:52:59   p-values 20/200 features, 122 s
+2026-11-30 00:53:59   p-values 30/200 features, 182 s
+2026-11-30 00:54:59   p-values 40/200 features, 242 s
+2026-11-30 00:55:57   p-values 50/200 features, 300 s
+2026-11-30 00:56:55   p-values 60/200 features, 358 s
+2026-11-30 00:57:53   p-values 70/200 features, 416 s
+2026-11-30 00:58:52   p-values 80/200 features, 475 s
+2026-11-30 00:59:51   p-values 90/200 features, 534 s
+2026-11-30 01:00:52   p-values 100/200 features, 595 s
+2026-11-30 01:00:54   p-values 110/200 features, 597 s
+2026-11-30 01:02:04   p-values 120/200 features, 667 s
+2026-11-30 01:03:11   p-values 130/200 features, 734 s
+2026-11-30 01:04:18   p-values 140/200 features, 801 s
+2026-11-30 01:05:28   p-values 150/200 features, 871 s
+2026-11-30 01:06:31   p-values 160/200 features, 934 s
+2026-11-30 01:07:31   p-values 170/200 features, 994 s
+2026-11-30 01:08:36   p-values 180/200 features, 1059 s
+2026-11-30 01:09:47   p-values 190/200 features, 1130 s
+2026-11-30 01:10:25   p-values 200/200 features, 1168 s
+2026-11-30 01:34:49 run_check done in 1462.7 s
+2026-11-30 01:34:52 block 60: done in 2634.9 s, memo hits 1800 misses 0
+2026-11-30 01:34:52   SPY kind=iid h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=iid h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=iid h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ar09 h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ar09 h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ar09 h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ar099 h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ar099 h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ar099 h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=rw h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=rw h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=rw h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ALL h=1: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ALL h=5: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52   SPY kind=ALL h=20: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 01:34:52 block 120: start (permutation_n 5000, per_kind 50, kinds ['iid', 'ar09', 'ar099', 'rw'])
+2026-11-30 01:34:52 precomputing permutation p-values: 200 features, 11 workers
+2026-11-30 01:35:54   p-values 10/200 features, 62 s
+2026-11-30 01:36:52   p-values 20/200 features, 120 s
+2026-11-30 01:37:50   p-values 30/200 features, 178 s
+2026-11-30 01:38:48   p-values 40/200 features, 236 s
+2026-11-30 01:39:47   p-values 50/200 features, 295 s
+2026-11-30 01:40:45   p-values 60/200 features, 353 s
+2026-11-30 01:41:42   p-values 70/200 features, 410 s
+2026-11-30 01:42:40   p-values 80/200 features, 468 s
+2026-11-30 01:43:38   p-values 90/200 features, 526 s
+2026-11-30 01:44:34   p-values 100/200 features, 582 s
+2026-11-30 01:44:38   p-values 110/200 features, 586 s
+2026-11-30 01:45:34   p-values 120/200 features, 642 s
+2026-11-30 01:46:31   p-values 130/200 features, 699 s
+2026-11-30 01:47:27   p-values 140/200 features, 755 s
+2026-11-30 01:48:23   p-values 150/200 features, 811 s
+2026-11-30 01:49:19   p-values 160/200 features, 867 s
+2026-11-30 01:50:14   p-values 170/200 features, 922 s
+2026-11-30 01:51:10   p-values 180/200 features, 978 s
+2026-11-30 01:52:06   p-values 190/200 features, 1034 s
+2026-11-30 01:52:36   p-values 200/200 features, 1064 s
+2026-11-30 02:16:39 run_check done in 1442.3 s
+2026-11-30 02:16:42 block 120: done in 2510.2 s, memo hits 1800 misses 0
+2026-11-30 02:16:42   SPY kind=iid h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=iid h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=iid h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ar09 h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ar09 h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ar09 h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ar099 h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ar099 h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ar099 h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=rw h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=rw h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=rw h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ALL h=1: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ALL h=5: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42   SPY kind=ALL h=20: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration
+2026-11-30 02:16:42 all requested blocks done

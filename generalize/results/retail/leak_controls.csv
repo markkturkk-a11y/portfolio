@@ -1,0 +1,7 @@
+feature,h,ic,p,folds,verdict,reasons,assessable,leak_ok,overall,n_checked,n_mismatch
+L1_next_value,1,0.8209,0.002,8,FAIL,leakage proof failed (feature uses future data),True,False,FAIL,603,602
+L1_next_value,6,0.1064,0.0419,0,FAIL,leakage proof failed (feature uses future data),False,False,FAIL,603,602
+L2_centred_n_customers,1,0.2163,0.002,8,FAIL,leakage proof failed (feature uses future data),True,False,FAIL,603,598
+L2_centred_n_customers,6,0.1232,0.0419,0,FAIL,leakage proof failed (feature uses future data),False,False,FAIL,603,598
+L3_outcome_column,1,1.0,0.002,8,PASS,,True,True,PASS,603,0
+L3_outcome_column,6,0.1635,0.002,0,FAIL,IC sign not consistent across folds (0.00),False,True,PASS,603,0

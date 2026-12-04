@@ -1,0 +1,12 @@
+{
+  "overlap_rows_dropped": 22523,
+  "rows_raw": 1044848,
+  "cancellation_rows": 19165,
+  "nonpositive_rows": 6029,
+  "nonproduct_rows": 4709,
+  "rows_kept": 1014945,
+  "trading_days": 604,
+  "first": "2009-12-01 00:00:00+00:00",
+  "last": "2011-12-09 00:00:00+00:00",
+  "min_revenue": 3457.1099999999997
+}

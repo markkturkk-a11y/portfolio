@@ -1,0 +1,432 @@
+{
+ "run": "run1",
+ "protocol": "PROTOCOL.md section 6 (DR structure) and 7 (H3); DEVIATIONS.md D4",
+ "horizon": 8,
+ "true_follow_through": 0.5,
+ "reclaim_margin": 0.1,
+ "assets": {
+  "SPY": {
+   "n_scored": 666,
+   "n_open_dropped": 2,
+   "event_count_match": true,
+   "first_date": "1993-02-16",
+   "last_date": "2026-10-05",
+   "first_test_year": 2000,
+   "test_window": {
+    "first_test_year": 2000,
+    "flips_before_window": 49,
+    "flip": {
+     "a": {
+      "n_with": 110,
+      "k_with": 25,
+      "rate_with": 0.22727272727272727,
+      "n_without": 100,
+      "k_without": 3,
+      "rate_without": 0.03,
+      "ratio": 7.575757575757576,
+      "p_one_sided": 1.3340597649132e-05,
+      "p_fisher_one_sided": 1.2400285076177659e-05,
+      "min_cell": 3,
+      "small_cell": true
+     },
+     "b": {
+      "n_with": 66,
+      "k_with": 14,
+      "rate_with": 0.21212121212121213,
+      "n_without": 144,
+      "k_without": 14,
+      "rate_without": 0.09722222222222222,
+      "ratio": 2.1818181818181817,
+      "p_one_sided": 0.011487101869036386,
+      "p_fisher_one_sided": 0.02217607698986927,
+      "min_cell": 14,
+      "small_cell": false
+     }
+    }
+   },
+   "flip": {
+    "n_scored": 259,
+    "k_true": 35,
+    "true_rate": 0.13513513513513514,
+    "a": {
+     "n_with": 139,
+     "k_with": 30,
+     "rate_with": 0.2158273381294964,
+     "n_without": 120,
+     "k_without": 5,
+     "rate_without": 0.041666666666666664,
+     "ratio": 5.179856115107913,
+     "p_one_sided": 2.1729759827024743e-05,
+     "p_fisher_one_sided": 2.1989606485349042e-05,
+     "min_cell": 5,
+     "small_cell": false,
+     "pass": true,
+     "bh_family_reject": true
+    },
+    "b": {
+     "n_with": 80,
+     "k_with": 14,
+     "rate_with": 0.175,
+     "n_without": 179,
+     "k_without": 21,
+     "rate_without": 0.11731843575418995,
+     "ratio": 1.4916666666666665,
+     "p_one_sided": 0.1048145692741177,
+     "p_fisher_one_sided": 0.14534927220242302,
+     "min_cell": 14,
+     "small_cell": false,
+     "pass": false,
+     "bh_family_reject": false
+    },
+    "a_only_descriptive": {
+     "n_with": 59,
+     "k_with": 16,
+     "rate_with": 0.2711864406779661,
+     "n_without": 120,
+     "k_without": 5,
+     "rate_without": 0.041666666666666664,
+     "ratio": 6.508474576271187,
+     "p_one_sided": 3.634656101374649e-06,
+     "p_fisher_one_sided": 1.9835374043692723e-05,
+     "min_cell": 5,
+     "small_cell": false
+    }
+   },
+   "market_shift": {
+    "n_scored": 407,
+    "k_true": 80,
+    "true_rate": 0.19656019656019655,
+    "a": {
+     "n_with": 242,
+     "k_with": 65,
+     "rate_with": 0.26859504132231404,
+     "n_without": 165,
+     "k_without": 15,
+     "rate_without": 0.09090909090909091,
+     "ratio": 2.9545454545454546,
+     "p_one_sided": 4.739059740703586e-06,
+     "p_fisher_one_sided": 4.056261384841735e-06,
+     "min_cell": 15,
+     "small_cell": false,
+     "pass": true
+    },
+    "b": {
+     "n_with": 199,
+     "k_with": 49,
+     "rate_with": 0.24623115577889448,
+     "n_without": 208,
+     "k_without": 31,
+     "rate_without": 0.14903846153846154,
+     "ratio": 1.6521316258712921,
+     "p_one_sided": 0.006823221998109854,
+     "p_fisher_one_sided": 0.009478353761593063,
+     "min_cell": 31,
+     "small_cell": false,
+     "pass": false
+    },
+    "a_only_descriptive": {
+     "n_with": 43,
+     "k_with": 16,
+     "rate_with": 0.37209302325581395,
+     "n_without": 165,
+     "k_without": 15,
+     "rate_without": 0.09090909090909091,
+     "ratio": 4.093023255813954,
+     "p_one_sided": 2.0000251998962565e-06,
+     "p_fisher_one_sided": 2.7168869940373984e-05,
+     "min_cell": 15,
+     "small_cell": false
+    }
+   },
+   "flip_confirmed_share": 0.6293436293436293,
+   "market_shift_confirmed_share": 0.597051597051597
+  },
+  "QQQ": {
+   "n_scored": 625,
+   "n_open_dropped": 2,
+   "event_count_match": true,
+   "first_date": "1999-03-23",
+   "last_date": "2026-10-14",
+   "first_test_year": 2003,
+   "test_window": {
+    "first_test_year": 2003,
+    "flips_before_window": 34,
+    "flip": {
+     "a": {
+      "n_with": 119,
+      "k_with": 37,
+      "rate_with": 0.31092436974789917,
+      "n_without": 100,
+      "k_without": 7,
+      "rate_without": 0.07,
+      "ratio": 4.441776710684273,
+      "p_one_sided": 4.6612702934323445e-06,
+      "p_fisher_one_sided": 4.650233963734867e-06,
+      "min_cell": 7,
+      "small_cell": false
+     },
+     "b": {
+      "n_with": 71,
+      "k_with": 19,
+      "rate_with": 0.2676056338028169,
+      "n_without": 148,
+      "k_without": 25,
+      "rate_without": 0.16891891891891891,
+      "ratio": 1.584225352112676,
+      "p_one_sided": 0.043998045519444834,
+      "p_fisher_one_sided": 0.0651710352961876,
+      "min_cell": 19,
+      "small_cell": false
+     }
+    }
+   },
+   "flip": {
+    "n_scored": 253,
+    "k_true": 46,
+    "true_rate": 0.18181818181818182,
+    "a": {
+     "n_with": 132,
+     "k_with": 39,
+     "rate_with": 0.29545454545454547,
+     "n_without": 121,
+     "k_without": 7,
+     "rate_without": 0.05785123966942149,
+     "ratio": 5.107142857142858,
+     "p_one_sided": 4.922163164931207e-07,
+     "p_fisher_one_sided": 4.278146824531079e-07,
+     "min_cell": 7,
+     "small_cell": false,
+     "pass": true,
+     "bh_family_reject": true
+    },
+    "b": {
+     "n_with": 79,
+     "k_with": 21,
+     "rate_with": 0.26582278481012656,
+     "n_without": 174,
+     "k_without": 25,
+     "rate_without": 0.14367816091954022,
+     "ratio": 1.850126582278481,
+     "p_one_sided": 0.009789724143946577,
+     "p_fisher_one_sided": 0.016982759507888637,
+     "min_cell": 21,
+     "small_cell": false,
+     "pass": false,
+     "bh_family_reject": true
+    },
+    "a_only_descriptive": {
+     "n_with": 53,
+     "k_with": 18,
+     "rate_with": 0.33962264150943394,
+     "n_without": 121,
+     "k_without": 7,
+     "rate_without": 0.05785123966942149,
+     "ratio": 5.870619946091644,
+     "p_one_sided": 5.389783538342785e-07,
+     "p_fisher_one_sided": 4.211731086846545e-06,
+     "min_cell": 7,
+     "small_cell": false
+    }
+   },
+   "market_shift": {
+    "n_scored": 372,
+    "k_true": 71,
+    "true_rate": 0.19086021505376344,
+    "a": {
+     "n_with": 214,
+     "k_with": 53,
+     "rate_with": 0.24766355140186916,
+     "n_without": 158,
+     "k_without": 18,
+     "rate_without": 0.11392405063291139,
+     "ratio": 2.1739356178608515,
+     "p_one_sided": 0.0005881863754439563,
+     "p_fisher_one_sided": 0.0007529311539463997,
+     "min_cell": 18,
+     "small_cell": false,
+     "pass": true
+    },
+    "b": {
+     "n_with": 164,
+     "k_with": 33,
+     "rate_with": 0.20121951219512196,
+     "n_without": 208,
+     "k_without": 38,
+     "rate_without": 0.18269230769230768,
+     "ratio": 1.1014120667522467,
+     "p_one_sided": 0.3258278040162175,
+     "p_fisher_one_sided": 0.37399329475898474,
+     "min_cell": 33,
+     "small_cell": false,
+     "pass": false
+    },
+    "a_only_descriptive": {
+     "n_with": 50,
+     "k_with": 20,
+     "rate_with": 0.4,
+     "n_without": 158,
+     "k_without": 18,
+     "rate_without": 0.11392405063291139,
+     "ratio": 3.5111111111111115,
+     "p_one_sided": 2.526465610946038e-06,
+     "p_fisher_one_sided": 1.9393114852996494e-05,
+     "min_cell": 18,
+     "small_cell": false
+    }
+   },
+   "flip_confirmed_share": 0.6284584980237155,
+   "market_shift_confirmed_share": 0.5752688172043011
+  },
+  "GSPC62": {
+   "n_scored": 342,
+   "n_open_dropped": 1,
+   "event_count_match": true,
+   "first_date": "1962-01-17",
+   "last_date": "1993-01-07",
+   "first_test_year": 1970,
+   "test_window": {
+    "first_test_year": 1970,
+    "flips_before_window": 15,
+    "flip": {
+     "a": {
+      "n_with": 71,
+      "k_with": 19,
+      "rate_with": 0.2676056338028169,
+      "n_without": 63,
+      "k_without": 1,
+      "rate_without": 0.015873015873015872,
+      "ratio": 16.859154929577464,
+      "p_one_sided": 2.2369264602255853e-05,
+      "p_fisher_one_sided": 1.7656147408967897e-05,
+      "min_cell": 1,
+      "small_cell": true
+     },
+     "b": {
+      "n_with": 37,
+      "k_with": 7,
+      "rate_with": 0.1891891891891892,
+      "n_without": 97,
+      "k_without": 13,
+      "rate_without": 0.13402061855670103,
+      "ratio": 1.4116424116424118,
+      "p_one_sided": 0.21149592438030268,
+      "p_fisher_one_sided": 0.2912749321076555,
+      "min_cell": 7,
+      "small_cell": false
+     }
+    }
+   },
+   "flip": {
+    "n_scored": 149,
+    "k_true": 20,
+    "true_rate": 0.1342281879194631,
+    "a": {
+     "n_with": 71,
+     "k_with": 19,
+     "rate_with": 0.2676056338028169,
+     "n_without": 78,
+     "k_without": 1,
+     "rate_without": 0.01282051282051282,
+     "ratio": 20.873239436619716,
+     "p_one_sided": 2.6003345564244388e-06,
+     "p_fisher_one_sided": 2.219870713491161e-06,
+     "min_cell": 1,
+     "small_cell": true,
+     "pass": true,
+     "bh_family_reject": true
+    },
+    "b": {
+     "n_with": 37,
+     "k_with": 7,
+     "rate_with": 0.1891891891891892,
+     "n_without": 112,
+     "k_without": 13,
+     "rate_without": 0.11607142857142858,
+     "ratio": 1.62993762993763,
+     "p_one_sided": 0.12899826299438877,
+     "p_fisher_one_sided": 0.1941553665878909,
+     "min_cell": 7,
+     "small_cell": false,
+     "pass": false,
+     "bh_family_reject": false
+    },
+    "a_only_descriptive": {
+     "n_with": 34,
+     "k_with": 12,
+     "rate_with": 0.35294117647058826,
+     "n_without": 78,
+     "k_without": 1,
+     "rate_without": 0.01282051282051282,
+     "ratio": 27.529411764705884,
+     "p_one_sided": 1.1893265484889954e-07,
+     "p_fisher_one_sided": 1.286183030578476e-06,
+     "min_cell": 1,
+     "small_cell": true
+    }
+   },
+   "market_shift": {
+    "n_scored": 193,
+    "k_true": 33,
+    "true_rate": 0.17098445595854922,
+    "a": {
+     "n_with": 95,
+     "k_with": 24,
+     "rate_with": 0.25263157894736843,
+     "n_without": 98,
+     "k_without": 9,
+     "rate_without": 0.09183673469387756,
+     "ratio": 2.7508771929824563,
+     "p_one_sided": 0.0015072464816464253,
+     "p_fisher_one_sided": 0.0025156399419122553,
+     "min_cell": 9,
+     "small_cell": false,
+     "pass": true
+    },
+    "b": {
+     "n_with": 77,
+     "k_with": 15,
+     "rate_with": 0.19480519480519481,
+     "n_without": 116,
+     "k_without": 18,
+     "rate_without": 0.15517241379310345,
+     "ratio": 1.2554112554112555,
+     "p_one_sided": 0.23695618675567848,
+     "p_fisher_one_sided": 0.2992342896467368,
+     "min_cell": 15,
+     "small_cell": false,
+     "pass": false
+    },
+    "a_only_descriptive": {
+     "n_with": 18,
+     "k_with": 9,
+     "rate_with": 0.5,
+     "n_without": 98,
+     "k_without": 9,
+     "rate_without": 0.09183673469387756,
+     "ratio": 5.444444444444444,
+     "p_one_sided": 5.511853857919747e-06,
+     "p_fisher_one_sided": 0.00014916133345722554,
+     "min_cell": 9,
+     "small_cell": false
+    }
+   },
+   "flip_confirmed_share": 0.5436241610738255,
+   "market_shift_confirmed_share": 0.5803108808290155
+  }
+ },
+ "H3_pass_a_by_asset": {
+  "SPY": true,
+  "QQQ": true,
+  "GSPC62": true
+ },
+ "H3_pass_a": true,
+ "H3_pass_a_bh_family": true,
+ "H3_pass_b_by_asset": {
+  "SPY": false,
+  "QQQ": false,
+  "GSPC62": false
+ },
+ "H3_pass_b": false,
+ "H3_pass_b_bh_family": false,
+ "note": "Descriptive development-data style check on daily bars. confirmed uses later events (not tradable). A pass needs ratio >= 2 and p < 0.05 on every asset (PROTOCOL section 7 raw rule; the *_bh_family keys are a descriptive multiplicity check). a_only_descriptive and test_window are descriptive. Fisher and small_cell are sensitivity columns."
+}

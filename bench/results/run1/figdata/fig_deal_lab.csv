@@ -1,0 +1,10 @@
+asset,arm,status,verdict,n_cells,n_pass,n_ok_not_pass,n_insufficient,n_no_folds,n_not_measured
+SPY,price,OK,UNDERPOWERED,20,0,13,1,6,7
+SPY,dr,OK,UNDERPOWERED,20,0,13,1,6,7
+SPY,price+dr,OK,UNDERPOWERED,20,0,13,1,6,7
+QQQ,price,OK,UNDERPOWERED,20,0,12,2,6,8
+QQQ,dr,OK,UNDERPOWERED,20,0,12,2,6,8
+QQQ,price+dr,OK,UNDERPOWERED,20,0,12,2,6,8
+GSPC62,price,OK,UNDERPOWERED,20,0,11,3,6,9
+GSPC62,dr,OK,UNDERPOWERED,20,0,11,3,6,9
+GSPC62,price+dr,OK,UNDERPOWERED,20,0,11,3,6,9

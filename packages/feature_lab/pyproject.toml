@@ -1,0 +1,40 @@
+# feature_lab/pyproject.toml
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feature_lab"
+version = "0.1.0"
+requires-python = ">=3.11"
+description = "Feature Lab: tests whether a candidate input carries real, non-leaked information about what comes next"
+authors = [{ name = "Mark Klementev" }]
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scipy>=1.10",
+    "scikit-learn>=1.3",
+    "pyarrow>=14",
+    "matplotlib>=3.7",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+featurecheck = "feature_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["feature_lab*"]
+
+[tool.setuptools.package-data]
+feature_lab = ["configs/*.yaml", "demo/features/*.py", "demo/*.csv"]
+
+[tool.pytest.ini_options]
+# features/ is kept exactly as it ran in the benchmark (frozen input), so its code is not changed.
+# first_breakout_bar_flag.py applies `~` to Python bools in an object Series; Python 3.12+ warns about that,
+# and pytest records one warning per element (about 55,000). Only this message is silenced; the values are unchanged.
+filterwarnings = ["ignore:Bitwise inversion '~' on bool:DeprecationWarning"]

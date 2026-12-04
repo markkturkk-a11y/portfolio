@@ -1,0 +1,448 @@
+{
+ "assets": [
+  "N225",
+  "GDAXI",
+  "FTSE"
+ ],
+ "R2-H6": {
+  "per_asset": {
+   "N225": {
+    "har_ic_h5": 0.45059547612545975,
+    "har_ic_h20": 0.33573062588652897,
+    "ridge_ic_h5": 0.45135993987859746,
+    "ridge_ic_h20": 0.3391592247201625,
+    "diff_h5": 0.0007644637531377119,
+    "diff_h20": 0.003428598833633556,
+    "pass": true
+   },
+   "GDAXI": {
+    "har_ic_h5": 0.5251823853369111,
+    "har_ic_h20": 0.3885446065483694,
+    "ridge_ic_h5": 0.5250150115747788,
+    "ridge_ic_h20": 0.38856301866960075,
+    "diff_h5": -0.0001673737621322724,
+    "diff_h20": 1.8412121231325962e-05,
+    "pass": true
+   },
+   "FTSE": {
+    "har_ic_h5": 0.46424572422308513,
+    "har_ic_h20": 0.3609087109310675,
+    "ridge_ic_h5": 0.4640998144372136,
+    "ridge_ic_h20": 0.360838347548651,
+    "diff_h5": -0.00014590978587153414,
+    "diff_h20": -7.036338241650508e-05,
+    "pass": true
+   }
+  },
+  "holds": true
+ },
+ "R2-H3": {
+  "per_asset": {
+   "N225": {
+    "n_with": 126,
+    "k_with": 31,
+    "n_without": 150,
+    "k_without": 25,
+    "ratio": 1.4761904761904763,
+    "p_one_sided": 0.05122526222462842
+   },
+   "GDAXI": {
+    "n_with": 93,
+    "k_with": 17,
+    "n_without": 193,
+    "k_without": 33,
+    "ratio": 1.0690778755294885,
+    "p_one_sided": 0.40270451707943333
+   },
+   "FTSE": {
+    "n_with": 124,
+    "k_with": 29,
+    "n_without": 169,
+    "k_without": 28,
+    "ratio": 1.4115783410138247,
+    "p_one_sided": 0.07257723902838248
+   }
+  },
+  "holds": false,
+  "flag_a_for_reference": {
+   "N225": 6.713333333333334,
+   "GDAXI": 6.413173652694611,
+   "FTSE": 29.905759162303664
+  }
+ },
+ "R2-H10": {
+  "per_asset": {
+   "N225": {
+    "ic_mean": 0.06141001331464614,
+    "p_one_sided": 3.8105532775709755e-05,
+    "bh_sig": true,
+    "ic_pooled": 0.034006286119933234,
+    "ci": [
+     -0.0005125400441673541,
+     0.06957201437986091
+    ]
+   },
+   "GDAXI": {
+    "ic_mean": 0.06196878660092705,
+    "p_one_sided": 0.0008221755624624222,
+    "bh_sig": true,
+    "ic_pooled": 0.04656165073849622,
+    "ci": [
+     0.006135390632695704,
+     0.08733423399012841
+    ]
+   },
+   "FTSE": {
+    "ic_mean": 0.08370237696453679,
+    "p_one_sided": 7.199139746614453e-05,
+    "bh_sig": true,
+    "ic_pooled": 0.06795294400839366,
+    "ci": [
+     0.03328516885191115,
+     0.10393964127794961
+    ]
+   }
+  },
+  "holds": true,
+  "other_horizons": [
+   {
+    "asset": "N225",
+    "h": 1,
+    "ic_mean": 0.03473658770910822,
+    "p_one_sided": 0.0004163855808170181,
+    "bh_sig_ic": true
+   },
+   {
+    "asset": "N225",
+    "h": 5,
+    "ic_mean": 0.06141001331464614,
+    "p_one_sided": 3.8105532775709755e-05,
+    "bh_sig_ic": true
+   },
+   {
+    "asset": "N225",
+    "h": 20,
+    "ic_mean": 0.09398896046896692,
+    "p_one_sided": 2.0721078302863597e-05,
+    "bh_sig_ic": true
+   },
+   {
+    "asset": "GDAXI",
+    "h": 1,
+    "ic_mean": 0.044289228468618866,
+    "p_one_sided": 0.00025681670444028696,
+    "bh_sig_ic": true
+   },
+   {
+    "asset": "GDAXI",
+    "h": 5,
+    "ic_mean": 0.06196878660092705,
+    "p_one_sided": 0.0008221755624624222,
+    "bh_sig_ic": true
+   },
+   {
+    "asset": "GDAXI",
+    "h": 20,
+    "ic_mean": 0.08438483616692405,
+    "p_one_sided": 7.38961193096655e-05,
+    "bh_sig_ic": true
+   },
+   {
+    "asset": "FTSE",
+    "h": 1,
+    "ic_mean": 0.04107637683360706,
+    "p_one_sided": 5.858850377962948e-05,
+    "bh_sig_ic": true
+   },
+   {
+    "asset": "FTSE",
+    "h": 5,
+    "ic_mean": 0.08370237696453679,
+    "p_one_sided": 7.199139746614453e-05,
+    "bh_sig_ic": true
+   },
+   {
+    "asset": "FTSE",
+    "h": 20,
+    "ic_mean": 0.13434526375736233,
+    "p_one_sided": 2.1364486309494244e-10,
+    "bh_sig_ic": true
+   }
+  ]
+ },
+ "R2-H7": {
+  "per_bug": {
+   "I1": {
+    "holds": false,
+    "per_asset": {
+     "N225": {
+      "buggy_ic_mean": 0.0319622511209769,
+      "buggy_p_one_sided": 0.17394968696354474,
+      "clean_ic_mean": 0.011053298104244198,
+      "bh_sig": false,
+      "buggy_dsr_excess": 0.4201557071568893,
+      "significant_by_bh": false,
+      "significant_by_dsr": false
+     },
+     "GDAXI": {
+      "buggy_ic_mean": 0.005945513896806346,
+      "buggy_p_one_sided": 0.41885911653168706,
+      "clean_ic_mean": 0.06786384211061487,
+      "bh_sig": false,
+      "buggy_dsr_excess": 0.05581993666553755,
+      "significant_by_bh": false,
+      "significant_by_dsr": false
+     },
+     "FTSE": {
+      "buggy_ic_mean": 0.027389952687516577,
+      "buggy_p_one_sided": 0.16036723146189547,
+      "clean_ic_mean": 0.03680254735919821,
+      "bh_sig": false,
+      "buggy_dsr_excess": 0.06478368739755254,
+      "significant_by_bh": false,
+      "significant_by_dsr": false
+     }
+    }
+   },
+   "I2": {
+    "holds": true,
+    "per_asset": {
+     "N225": {
+      "buggy_ic_mean": 0.3726038924919569,
+      "buggy_p_one_sided": 2.0540316881483567e-24,
+      "clean_ic_mean": 0.011053298104244198,
+      "bh_sig": true,
+      "buggy_dsr_excess": 0.0006991511432827725,
+      "significant_by_bh": true,
+      "significant_by_dsr": false
+     },
+     "GDAXI": {
+      "buggy_ic_mean": 0.378605692621817,
+      "buggy_p_one_sided": 1.3060727963330815e-18,
+      "clean_ic_mean": 0.06786384211061487,
+      "bh_sig": true,
+      "buggy_dsr_excess": 0.007118974203154475,
+      "significant_by_bh": true,
+      "significant_by_dsr": false
+     },
+     "FTSE": {
+      "buggy_ic_mean": 0.38039460529593355,
+      "buggy_p_one_sided": 3.818600767864449e-28,
+      "clean_ic_mean": 0.03680254735919821,
+      "bh_sig": true,
+      "buggy_dsr_excess": 0.001080375511355132,
+      "significant_by_bh": true,
+      "significant_by_dsr": false
+     }
+    }
+   },
+   "I3": {
+    "holds": true,
+    "per_asset": {
+     "N225": {
+      "buggy_ic_mean": 0.47151205233293425,
+      "buggy_p_one_sided": 2.0335211937094392e-25,
+      "clean_ic_mean": 0.009553031729858245,
+      "bh_sig": true,
+      "buggy_dsr_excess": 1.0,
+      "significant_by_bh": true,
+      "significant_by_dsr": true
+     },
+     "GDAXI": {
+      "buggy_ic_mean": 0.47316839608778893,
+      "buggy_p_one_sided": 2.4851754389825358e-21,
+      "clean_ic_mean": 0.06512402613277754,
+      "bh_sig": true,
+      "buggy_dsr_excess": 1.0,
+      "significant_by_bh": true,
+      "significant_by_dsr": true
+     },
+     "FTSE": {
+      "buggy_ic_mean": 0.48283890750547537,
+      "buggy_p_one_sided": 6.705465359957635e-30,
+      "clean_ic_mean": 0.036483011504158426,
+      "bh_sig": true,
+      "buggy_dsr_excess": 1.0,
+      "significant_by_bh": true,
+      "significant_by_dsr": true
+     }
+    }
+   },
+   "I5": {
+    "holds": true,
+    "per_asset": {
+     "N225": {
+      "buggy_ic_mean": 0.007775529693619198,
+      "clean_ic_mean": 0.011053298104244198,
+      "delta": -0.0032777684106249996
+     },
+     "GDAXI": {
+      "buggy_ic_mean": 0.06868898216848612,
+      "clean_ic_mean": 0.06786384211061487,
+      "delta": 0.0008251400578712514
+     },
+     "FTSE": {
+      "buggy_ic_mean": 0.034026203678026765,
+      "clean_ic_mean": 0.03680254735919821,
+      "delta": -0.002776343681171446
+     }
+    }
+   },
+   "I6": {
+    "holds": true,
+    "per_asset": {
+     "N225": {
+      "win_rate_buggy": 0.444324557617609,
+      "win_rate_clean": 0.44205869659041863,
+      "p_inflation": 0.37809010041031993
+     },
+     "GDAXI": {
+      "win_rate_buggy": 0.4608161791260383,
+      "win_rate_clean": 0.4569640062597809,
+      "p_inflation": 0.3091666626804138
+     },
+     "FTSE": {
+      "win_rate_buggy": 0.4691556903250261,
+      "win_rate_clean": 0.4673552544300199,
+      "p_inflation": 0.3966243443748464
+     }
+    }
+   },
+   "I7": {
+    "per_asset": {
+     "N225": {
+      "best": "sign:M3:h5:LS",
+      "reported_sharpe": 0.4076506617806134,
+      "n_test_rows": 7316,
+      "naive_psr": 0.9859653733453223,
+      "dsr": 0.3485424033577119
+     },
+     "GDAXI": {
+      "best": "return:M2:h5:LF",
+      "reported_sharpe": 0.6054668314409785,
+      "n_test_rows": 6317,
+      "naive_psr": 0.9987819837772942,
+      "dsr": 0.031141227388633817
+     },
+     "FTSE": {
+      "best": "return:M3:h5:LF",
+      "reported_sharpe": 0.44965366652366967,
+      "n_test_rows": 8556,
+      "naive_psr": 0.9956024681457528,
+      "dsr": 0.08996508734070946
+     }
+    },
+    "holds": true
+   },
+   "I4": {
+    "holds": null,
+    "note": "not judged in run2 (PROTOCOL_run2.md section 5)"
+   }
+  },
+  "holds": false
+ },
+ "secondary": {
+  "H4": {
+   "ic_bh_significant": {
+    "N225": [
+     "return:M1b:h1",
+     "return:M1b:h5",
+     "return:M1b:h20",
+     "sign:M3:h1"
+    ],
+    "GDAXI": [
+     "return:M1b:h1",
+     "return:M1b:h5",
+     "return:M1b:h20",
+     "sign:M2:h1",
+     "return:M2:h5",
+     "sign:M2:h5",
+     "sign:M3:h5",
+     "return:M3:h20"
+    ],
+    "FTSE": [
+     "return:M1b:h1",
+     "return:M1b:h5",
+     "return:M1b:h20",
+     "return:M2:h1",
+     "sign:M2:h1",
+     "sign:M3:h1",
+     "return:M2:h5",
+     "sign:M2:h5",
+     "return:M3:h5",
+     "sign:M3:h5",
+     "return:M2:h20",
+     "sign:M2:h20",
+     "return:M3:h20",
+     "sign:M3:h20"
+    ]
+   },
+   "dm_bh_significant": {
+    "N225": [],
+    "GDAXI": [],
+    "FTSE": []
+   },
+   "violations": [
+    {
+     "family": "IC",
+     "task": "return",
+     "model": "M1b",
+     "h": 1,
+     "assets": [
+      "N225",
+      "GDAXI",
+      "FTSE"
+     ]
+    },
+    {
+     "family": "IC",
+     "task": "return",
+     "model": "M1b",
+     "h": 20,
+     "assets": [
+      "N225",
+      "GDAXI",
+      "FTSE"
+     ]
+    },
+    {
+     "family": "IC",
+     "task": "return",
+     "model": "M1b",
+     "h": 5,
+     "assets": [
+      "N225",
+      "GDAXI",
+      "FTSE"
+     ]
+    }
+   ],
+   "pass": false,
+   "primary_evaluated": [
+    "N225",
+    "GDAXI",
+    "FTSE"
+   ]
+  },
+  "H5": {
+   "bh_sharpe": {
+    "N225": 0.1698662320160969,
+    "GDAXI": 0.2954124830343743,
+    "FTSE": 0.23074655983425493
+   },
+   "dsr_gt_095_2bp": {
+    "N225": [],
+    "GDAXI": [],
+    "FTSE": []
+   },
+   "violations": [],
+   "pass": true,
+   "primary_evaluated": [
+    "N225",
+    "GDAXI",
+    "FTSE"
+   ]
+  }
+ },
+ "void": false
+}

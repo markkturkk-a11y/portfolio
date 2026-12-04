@@ -1,0 +1,12 @@
+{
+  "1": {
+    "rows_per_fold_after_thinning": 63,
+    "assessable": true,
+    "min_rows_needed": 336
+  },
+  "6": {
+    "rows_per_fold_after_thinning": 10,
+    "assessable": false,
+    "min_rows_needed": 1536
+  }
+}

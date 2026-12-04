@@ -1,0 +1,13 @@
+strength,detection,mean_ic,n,length,rows,rows_per_fold_after_thinning_nominal,mde_strength
+0.0,0.0,0.0018400000000000007,20,604 trading days,604,63,0.1
+0.05,0.4,0.077435,20,604 trading days,604,63,0.1
+0.1,1.0,0.151755,20,604 trading days,604,63,0.1
+0.2,1.0,0.28905000000000003,20,604 trading days,604,63,0.1
+0.3,1.0,0.405315,20,604 trading days,604,63,0.1
+0.5,1.0,0.575555,20,604 trading days,604,63,0.1
+0.0,0.0,-0.009015,20,60 trading days,60,7,
+0.05,0.0,0.06443499999999999,20,60 trading days,60,7,
+0.1,0.0,0.13863000000000003,20,60 trading days,60,7,
+0.2,0.0,0.28352999999999995,20,60 trading days,60,7,
+0.3,0.0,0.41957000000000005,20,60 trading days,60,7,
+0.5,0.0,0.61195,20,60 trading days,60,7,
