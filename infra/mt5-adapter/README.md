@@ -32,7 +32,7 @@ python infra/mt5-adapter/mt5_adapter/test_mt5_adapter.py   # exit code 0 = all c
 ```
 
 NautilusTrader 1.231.0 publishes Linux wheels for Python 3.12; CI runs the checks there. The 22 checks pass in CI on
-Linux (Python 3.12). Check 10 failed twice on 4 Dec 2026 because of a race in the test itself, now removed (see below).
+Linux (Python 3.12). Check 10 failed twice on 4 Dec 2026, in CI runs from before publication that are no longer shown, because of a race in the test itself, now removed (see below).
 
 ## What changed for this public copy
 

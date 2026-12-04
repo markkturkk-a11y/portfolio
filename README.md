@@ -260,7 +260,7 @@ that overstated a basket's profit by up to 496.76 in account currency (up to 399
 | [`infra/desk/tests`](infra/desk/tests) | the kill switch: fires at a 45% drawdown from the peak and not at 44%, the peak survives a restart, an API outage keeps the peak; only trading bots are stopped; deflated Sharpe; volume bars | 18 passed |
 | [`market-data/moex/tests`](market-data/moex/tests) | the two offline check scripts: an empty page that is not the end of a day, a traded day stored as empty, the task runner's lock and outage handling | 2 passed |
 | [`tools/tests`](tools/tests) | the secret scanner's rules | 35 passed |
-| [`test_mt5_adapter.py`](infra/mt5-adapter/mt5_adapter/test_mt5_adapter.py) | 22 behaviours of the MetaTrader 5 adapter against the fake terminal | 22 of 22 OK in CI (Linux, Python 3.12); check 10 failed twice on 4 Dec 2026 from a race in the test, now removed |
+| [`test_mt5_adapter.py`](infra/mt5-adapter/mt5_adapter/test_mt5_adapter.py) | 22 behaviours of the MetaTrader 5 adapter against the fake terminal | 22 of 22 OK in CI (Linux, Python 3.12); see the [adapter README](infra/mt5-adapter/README.md#what-changed-for-this-public-copy) for one test fix |
 
 [CI](.github/workflows/ci.yml) runs all of these on every push, plus [`tools/secret_scan.py`](tools/secret_scan.py)
 over the tracked files. The operations layer runs on Ubuntu and Windows with Python 3.11 and 3.12.
@@ -290,7 +290,7 @@ pip install pandas matplotlib && python evidence/figures/make_figures.py
 ```
 
 The adapter checks need NautilusTrader 1.231.0, which publishes Linux wheels for Python 3.12. In CI there they give
-22 of 22 OK; check 10 failed twice on 4 Dec 2026 because of a race in the test itself, now removed
+22 of 22 OK
 ([adapter README](infra/mt5-adapter/README.md#what-changed-for-this-public-copy)):
 `pip install -r infra/mt5-adapter/requirements.txt && python infra/mt5-adapter/mt5_adapter/test_mt5_adapter.py`.
 The sweep itself cannot be rerun from this branch, because its price data is not redistributed; its outputs are
