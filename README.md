@@ -58,7 +58,7 @@ flowchart LR
 ## The problem
 
 From August to November 2026, over 14 weeks, I built web products for early-stage student teams: 12 apps, 316
-commits and about 2,600 automated tests. The subjects had little in common: clinical questionnaires, audio
+commits and about 2,600 automated test definitions. The subjects had little in common: clinical questionnaires, audio
 recordings, company spreadsheets, staff surveys, engineering calculations. The products had a lot in common:
 accounts, forms, a database and PDF reports.
 
@@ -217,9 +217,9 @@ This page is written to show the engineering without revealing any of them. The 
 
 | When | What |
 |---|---|
+| August to November 2026 | 12 apps in 14 weeks, 316 commits, eleven deployed |
 | August 2026 | first app (#1) and the first version of the shared core |
 | October 2026 | four process rules (reference designs, design directions, four screen widths, agreed first screen) |
-| August to November 2026 | 12 apps in 14 weeks, 316 commits, eleven deployed |
 | December 2026 | this case-study page |
 
 ## Credits and AI
