@@ -23,7 +23,7 @@ research. It does not prove that a strategy makes money. That question belongs t
 were written down before it ran: there, no strategy was shown to beat simply holding the index after costs.
 
 My older brother, a trader, described the trading strategies. I turned their rules into algorithms and features
-for the machine-learning models, chose the questions, the tests and the pass/fail rules, and built the bots with an
+for the machine-learning models, chose the questions, the statistical tests and the pass/fail rules, and built the bots with an
 AI coding assistant (Claude Code), which wrote much of the code, tests and documentation.
 
 ![Histogram of 9,328 backtests: 4,763 made money before trading costs, 3,068 after](evidence/figures/costs_shift.png)
@@ -260,7 +260,7 @@ that overstated a basket's profit by up to 496.76 in account currency (up to 399
 | [`infra/desk/tests`](infra/desk/tests) | the kill switch: fires at a 45% drawdown from the peak and not at 44%, the peak survives a restart, an API outage keeps the peak; only trading bots are stopped; deflated Sharpe; volume bars | 18 passed |
 | [`market-data/moex/tests`](market-data/moex/tests) | the two offline check scripts: an empty page that is not the end of a day, a traded day stored as empty, the task runner's lock and outage handling | 2 passed |
 | [`tools/tests`](tools/tests) | the secret scanner's rules | 35 passed |
-| [`test_mt5_adapter.py`](infra/mt5-adapter/mt5_adapter/test_mt5_adapter.py) | 22 behaviours of the MetaTrader 5 adapter against the fake terminal | 22 of 22 OK in CI (Linux, Python 3.12); one earlier CI failure of check 10, cause not confirmed |
+| [`test_mt5_adapter.py`](infra/mt5-adapter/mt5_adapter/test_mt5_adapter.py) | 22 behaviours of the MetaTrader 5 adapter against the fake terminal | 22 of 22 OK in CI (Linux, Python 3.12); check 10 failed twice on 4 Dec 2026 from a race in the test, now removed |
 
 [CI](.github/workflows/ci.yml) runs all of these on every push, plus [`tools/secret_scan.py`](tools/secret_scan.py)
 over the tracked files. The operations layer runs on Ubuntu and Windows with Python 3.11 and 3.12.
@@ -289,8 +289,8 @@ pip install pandas matplotlib && python evidence/figures/make_figures.py
 # sweep: 9328 backtests, 4763 positive before costs, 3068 after, median after costs -0.196
 ```
 
-The adapter checks need NautilusTrader 1.231.0, which publishes Linux wheels for Python 3.12. In CI there they gave
-22 of 22 OK; one earlier CI run failed check 10, and the cause was not confirmed
+The adapter checks need NautilusTrader 1.231.0, which publishes Linux wheels for Python 3.12. In CI there they give
+22 of 22 OK; check 10 failed twice on 4 Dec 2026 because of a race in the test itself, now removed
 ([adapter README](infra/mt5-adapter/README.md#what-changed-for-this-public-copy)):
 `pip install -r infra/mt5-adapter/requirements.txt && python infra/mt5-adapter/mt5_adapter/test_mt5_adapter.py`.
 The sweep itself cannot be rerun from this branch, because its price data is not redistributed; its outputs are
@@ -374,7 +374,7 @@ is unchanged except for what each folder's README lists: translated comments and
 placeholder account numbers, labels and local paths, synthetic test fixtures, test helpers that let the suites run
 outside Windows, one module (`infra/ops/features.py`) cut down to the two indicators the charts draw, the
 kill-switch fix described under [Validation](#validation), and one adapter check (check 10) changed in December
-2026 after a CI failure.
+2026 to remove a race in the test.
 
 ## License and how to cite
 

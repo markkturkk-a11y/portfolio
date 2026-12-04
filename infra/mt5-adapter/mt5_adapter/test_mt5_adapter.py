@@ -249,18 +249,18 @@ async def phase1(node, strat, term: FakeTerminal):
     ok = await until(lambda: all(st(node, o) == OrderStatus.REJECTED for o in (e, sl, tp)))
     check("invalid SL -> entry, SL, TP REJECTED", ok, f"{[st(node, o) for o in (e, sl, tp)]}")
 
-    # 10. terminal link lost -> re-initialized, the order still goes through.
-    # The gateway re-initializes at most once per _RECONNECT_EVERY_SECS. This check failed once in CI
-    # (order rejected); a reconnect still inside that window is one cause that would do it, so the step
-    # starts outside the window. The cause of that one failure was not confirmed; the count is logged.
-    print(f"[diag] reconnects before step 10: {gw.reconnects}")
-    gw._last_reconnect = 0.0
+    # 10. terminal link lost -> the gateway re-initializes, then a new order goes through.
+    # order_send is never retried after a reconnect (a resend could double an order), so an order that
+    # is the first call to meet the dead link is rejected by design. Whether the order or a background
+    # poll met the link first was a race, and it made this check fail in CI twice on 4 Dec 2026.
+    # The check now lets the background poll trigger the reconnect, then sends the order.
     term.ipc_down = True
-    inits = term.init_calls
+    inits, rc = term.init_calls, gw.reconnects
+    relinked = await until(lambda: gw.reconnects > rc and not term.ipc_down, 15)
     o = strat.market(OrderSide.BUY)
-    ok = await until(lambda: st(node, o) == OrderStatus.FILLED)
+    ok = relinked and await until(lambda: st(node, o) == OrderStatus.FILLED)
     check("IPC link lost -> gateway re-initializes and the order fills",
-          ok and term.init_calls == inits + 1 and gw.reconnects >= 1, f"{st(node, o)} inits {term.init_calls}")
+          ok and term.init_calls == inits + 1 and gw.reconnects == rc + 1, f"{st(node, o)} inits {term.init_calls}")
     # ... and a reduce-only market order without a position id finds its MT5 position
     c = strat.market(OrderSide.SELL, reduce_only=True)
     ok = await until(lambda: st(node, c) == OrderStatus.FILLED and not term.positions)

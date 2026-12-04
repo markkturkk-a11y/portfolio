@@ -31,8 +31,8 @@ pip install -r infra/mt5-adapter/requirements.txt     # NautilusTrader 1.231.0 n
 python infra/mt5-adapter/mt5_adapter/test_mt5_adapter.py   # exit code 0 = all checks passed
 ```
 
-NautilusTrader 1.231.0 publishes Linux wheels for Python 3.12; CI runs the checks there. The latest CI run (Linux,
-Python 3.12) passed 22 of 22. One earlier CI run failed check 10, and the cause was not confirmed (see below).
+NautilusTrader 1.231.0 publishes Linux wheels for Python 3.12; CI runs the checks there. The 22 checks pass in CI on
+Linux (Python 3.12). Check 10 failed twice on 4 Dec 2026 because of a race in the test itself, now removed (see below).
 
 ## What changed for this public copy
 
@@ -41,7 +41,9 @@ Python 3.12) passed 22 of 22. One earlier CI run failed check 10, and the cause 
 - `requirements.txt` no longer installs the `MetaTrader5` package, which is Windows-only and needed only to trade a
   real terminal (the line is kept as a comment), or `backtrader`, which only the private London Breakout strategy
   used.
-- December 2026, `test_mt5_adapter.py`: check 10 (lost terminal link) failed once in CI with a rejected order. The
-  gateway re-initialises the link at most once every 5 seconds, and a reconnect still inside that window is one
-  thing that would cause the failure. The check now starts outside the 5-second window and prints the number of
-  reconnects before the step. The cause of the one failure was not confirmed.
+- December 2026, `test_mt5_adapter.py`: check 10 (lost terminal link) failed twice in CI with a rejected order.
+  The cause is in the test, not the adapter. After a reconnect the gateway deliberately does not resend
+  `order_send` (a resend could double an order), so an order that is the first call to meet the dead link is
+  rejected. Whether the order or a background poll met the link first was a race. The check now lets the poll
+  trigger the reconnect and then sends the order. A first guess (the 5-second reconnect throttle) was ruled out:
+  the logged reconnect count before the step was 0.
