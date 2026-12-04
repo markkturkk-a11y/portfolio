@@ -22,7 +22,7 @@ so; the commit hashes and timestamps behind those dates are available on request
 | 17 to 27 Oct 2026 | Dealing Range research campaign: 14 pre-registered hypotheses, all null after costs | |
 | 30 to 31 Oct 2026 | Benchmark run 1: protocol frozen, data downloaded, one run. Feature Lab, Decision Lab 1.1 and leakcheck 0.1 packaged | A flag known to look ahead had been pre-registered anyway (deviation R11) |
 | 1 Nov 2026 | Calibration of the tests on noise and on planted signals (after the run) | Persistent noise passes raw p < 0.05 too often |
-| 13 to 14 Nov 2026 | Benchmark run 2 on Japan, Germany and the UK: frozen, downloaded, one run | My first write-up overclaimed; an AI review found a biased statistic, and I rewrote the record about an hour later |
+| 13 to 14 Nov 2026 | Benchmark run 2 on Japan, Germany and the UK: frozen, downloaded, one run | My first write-up overclaimed; an AI review after run 2 found the biased statistic and the overclaim, and I then rewrote the record, keeping the frozen verdicts |
 | 29 Nov 2026 | Café and online-shop study: pre-registered (the bike data had already been seen in a smoke run; the shop data had not), then run on each dataset; the shop run was resumed once after a crash (deviation 3 in [`RESULTS.md`](../generalize/RESULTS.md)) | One of four pre-set checks failed on the bike data, and the report says so |
 | Dec 2026 | This public repository assembled from the private one; then one-command reproduction (`make verify`), a Colab notebook and leakcheck 0.2 were added | |
 

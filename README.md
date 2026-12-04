@@ -20,7 +20,7 @@ interesting result came from a café question: a staffing rule looked like a cle
 the tool said "not enough data yet", and with the full record its average gain could not be told apart from zero.
 
 Before each benchmark run I wrote down what I expected, the result each test had to reach to count, and when the
-run would be thrown out, and committed it before any data was downloaded; after the first run I added a second
+run would be thrown out, and committed it before the study's data was downloaded; after the first run I added a second
 one on Japanese, German and British stock indices that I had not used in development. When a model of mine showed
 a 71% win rate, I gave it to an AI assistant as if it were someone else's work and asked for an audit; tested only
 on data it had not seen, the model lost money. An AI coding
@@ -38,7 +38,7 @@ customers; the payoff is made up: 2 money units per extra customer, minus 300 fo
 
 - The café rule looked like a clear win at first, but with two years of records the tool still could not tell
   whether it makes or loses money ([table](#beyond-markets-the-café-question), [all numbers](generalize/RESULTS.md)).
-- In a test whose rules were written down before the data was downloaded, no trading strategy was shown to do
+- In a test whose rules were written down before the study's data was downloaded, no trading strategy was shown to do
   better than simply holding the index, once trading costs and the number of strategies tried were counted
   ([run 1](bench/RUN.md)). Run 2 repeated the design on three other countries' markets, where the comparison with
   holding the index was only a side check, not a test ([run 2](bench/RUN2.md)).
@@ -131,7 +131,7 @@ flowchart LR
 | 3 | **Decision Lab** | Does this decision rule pay after costs, and is there enough data to say so? | early luck; an "edge" that is really selection or drift | [`packages/deal_lab`](packages/deal_lab) |
 | 4 | leakcheck | Does this code read data from the future? | look-ahead patterns in source code (a first pass for a human, not a verdict) | [`packages/leakcheck`](packages/leakcheck) |
 | 5 | Backtesting platforms | What would the rule have done, with realistic costs? | engine defaults that flip a verdict | [engine defaults](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/engine-defaults) in the trading branch |
-| 6 | Pre-registered benchmark | Does the result survive rules written before the data was downloaded? | tuning after seeing results | [`bench/`](bench) |
+| 6 | Pre-registered benchmark | Does the result survive rules written before the study's data was downloaded? | tuning after seeing results | [`bench/`](bench) |
 | 7 | Dealing Range case | Does a trader's chart idea survive parts 2 to 6? | my own look-ahead | [`dr/`](dr) |
 | 8 | Demo bots and monitoring | Does live behaviour match the backtest? | logs that lie; live bugs no backtest shows | [operations layer](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/infra/ops) and [tick-parity check](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/evidence/tick-parity) in the trading branch |
 
@@ -323,8 +323,9 @@ it did to the numbers:
 - Model selection on the test period: the best of 48 variants on QQQ was trained on random numbers.
 - A test statistic in my pipeline that leaned toward finding reversal: found by an AI review after run 2 and logged
   as [deviation S1](bench/DEVIATIONS.md), without changing any frozen verdict.
-- My first run 2 write-up overclaimed that reversal "replicates outside the US". An AI review about an hour later
-  found the bias above, and I rewrote the record (with the AI assistant) while keeping the frozen verdicts.
+- My first run 2 write-up overclaimed that reversal "replicates outside the US". An AI review after run 2 found
+  the biased statistic and the overclaim, and I then rewrote the record (with the AI assistant), keeping the frozen
+  verdicts.
 
 ### What the results do not mean
 
@@ -419,7 +420,8 @@ The data files are not redistributed; compare the hashes the fetchers print with
 ## Limitations and threats to validity
 
 - **Pre-registration rests on private commit times.** Only run 2 also has an outside timestamp, from GitHub
-  Actions. The order of events is in [`docs/evidence.md`](docs/evidence.md).
+  Actions. Four minutes before the run 1 freeze, a probe checked that the Yahoo API answered (five days of SPY, no
+  statistics). The order of events is in [`docs/evidence.md`](docs/evidence.md).
 - **Not fully unseen data.** Development used an S&P 500 CFD covering 2020 to 2026, so recent SPY data was not
   fully unseen. The H3, H4 and H6 conclusions also hold on SPY before 2020 (post-hoc check P6,
   [deviation R9](bench/DEVIATIONS.md)).

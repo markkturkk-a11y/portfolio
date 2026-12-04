@@ -1,7 +1,7 @@
 # Pre-registered benchmark
 
-Two benchmark runs whose hypotheses, data, tests and pass lines were committed before the data was downloaded,
-and which then ran exactly once. Run 1: SPY, QQQ and the S&P 500 from 1962 to 1993. Run 2: the Nikkei 225, DAX
+Two benchmark runs whose hypotheses, data, tests and pass lines were committed before the study's data was
+downloaded, and which then ran exactly once. Run 1: SPY, QQQ and the S&P 500 from 1962 to 1993. Run 2: the Nikkei 225, DAX
 and FTSE 100, markets never used in development. In CI, 138 unit tests pass without any downloaded data and 3 are
 skipped: 2 need the unpublished leakcheck hit list and 1 needs PyTorch for Chronos-2.
 
