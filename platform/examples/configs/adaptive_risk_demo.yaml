@@ -1,0 +1,26 @@
+strategy:
+  name: examples.strategies.adaptive_risk:AdaptiveRisk
+  git_sha: dev
+
+ml:
+  enabled: false
+
+params:
+  sl_pips: 15
+  tp_pips: 25
+  risk_pct: 1.0
+  # cron-style recalc hook: re-tune risk every simulated hour during the backtest
+  recalc_interval_secs: 3600
+
+data:
+  symbol: EUR/USD
+  timeframes: [M5]
+  start: 2024-07-01
+  end: 2024-07-31
+
+venue:
+  leverage: 30
+  starting_balance: 100000
+  fill_model:
+    prob_slippage: 0.3
+  spread_markup_pips: 0.2

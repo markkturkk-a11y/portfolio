@@ -1,0 +1,20 @@
+{
+  "initial_cash": 10000.0,
+  "final_value": 7791.805133052767,
+  "net_pnl": -2208.194866947233,
+  "sharpe": -0.9612258818037649,
+  "max_drawdown_pct": 27.106895884631914,
+  "total_trades": 24,
+  "won": 6,
+  "lost": 18,
+  "win_rate": 0.25,
+  "avg_win": 379.23671685989643,
+  "avg_loss": -249.0897315614788,
+  "profit_factor": 0.5074967890520952,
+  "avg_drawdown_pct": 14.442552348027812,
+  "total_bars": 17254,
+  "win_streak_max": 1,
+  "loss_streak_max": 4,
+  "best_trade": 548.5935307177116,
+  "worst_trade": -537.1855343580246
+}

@@ -1,0 +1,8 @@
+[Unit]
+Description=ALPHA_DESK risk audit (kill-switch, naked spot, orphans)
+
+[Service]
+Type=oneshot
+User=alpha
+WorkingDirectory=/opt/alpha_desk
+ExecStart=/opt/alpha_desk/venv/bin/python /opt/alpha_desk/watchdog.py --audit-once

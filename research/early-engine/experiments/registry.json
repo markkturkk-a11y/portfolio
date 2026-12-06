@@ -1,0 +1,64 @@
+[
+  {
+    "id": "exp_001",
+    "date": "2026-03-09T14:27:31",
+    "hypothesis": "Baseline: multi-TF Chronos-2 strategy with default parameters",
+    "status": "done",
+    "config": {
+      "data": {
+        "base_path": "data/",
+        "assets": [
+          {
+            "symbol": "EURUSD",
+            "timeframes": {
+              "h1": "EURUSD_H1_from 2023.05.02 to 2026.02.17.csv",
+              "d1": "EURUSD_D1_from 2003.12.01 to 2026.02.17.csv",
+              "w1": "EURUSD_W1_from 2003.12.01 to 2026.02.16.csv"
+            }
+          }
+        ]
+      },
+      "model": {
+        "name": "chronos",
+        "params": {
+          "model_name": "amazon/chronos-2",
+          "cache_size": 2000
+        }
+      },
+      "strategy": {
+        "name": "multi_tf",
+        "params": "withheld in the public copy"
+      },
+      "backtest": {
+        "initial_cash": 10000.0,
+        "commission": 7e-05,
+        "leverage": 50.0
+      }
+    },
+    "config_hash": "8c13dc1f3b77",
+    "git_commit": "f9decd4",
+    "data_hash": null,
+    "parent": null,
+    "metrics": {
+      "initial_cash": 10000.0,
+      "final_value": 7791.805133052767,
+      "net_pnl": -2208.194866947233,
+      "sharpe": -0.9612258818037649,
+      "max_drawdown_pct": 27.106895884631914,
+      "total_trades": 24,
+      "won": 6,
+      "lost": 18,
+      "win_rate": 0.25,
+      "avg_win": 379.23671685989643,
+      "avg_loss": -249.0897315614788,
+      "profit_factor": 0.5074967890520952,
+      "avg_drawdown_pct": 14.442552348027812,
+      "total_bars": 17254,
+      "win_streak_max": 1,
+      "loss_streak_max": 4,
+      "best_trade": 548.5935307177116,
+      "worst_trade": -537.1855343580246
+    },
+    "conclusion": ""
+  }
+]

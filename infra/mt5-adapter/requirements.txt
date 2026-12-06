@@ -1,0 +1,8 @@
+# NautilusTrader adapter for MetaTrader 5.
+# The MetaTrader5 package is Windows-only; the checks in mt5_adapter/test_mt5_adapter.py inject a fake terminal
+# and run anywhere NautilusTrader installs.
+nautilus_trader==1.231.0
+pandas>=2.0
+numpy>=1.24
+pytz
+# MetaTrader5>=5.0.45  (Windows only, needed to trade a real terminal)

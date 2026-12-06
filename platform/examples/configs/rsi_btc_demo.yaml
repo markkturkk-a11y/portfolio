@@ -1,0 +1,33 @@
+strategy:
+  name: examples.strategies.rsi_reversal:RSIReversal
+  git_sha: dev
+
+ml:
+  enabled: false
+
+params:
+  rsi_period: 14
+  oversold: 0.30
+  overbought: 0.70
+  # Crypto sizing: pip_size=1.0 means sl/tp are expressed directly in USD of
+  # price. SL ~ $1200 (≈2% of a ~$60k BTC), TP ~ $2000. With risk_pct=1.0 the
+  # position = $1000 risk / $1200 stop ≈ 0.83 BTC — sane leverage.
+  sl_pips: 1200
+  tp_pips: 2000
+  risk_pct: 1.0
+  pip_size: 1.0
+  # exercise the cron recalc hook during the run too
+  recalc_interval_secs: 3600
+
+data:
+  symbol: BTCUSDT
+  timeframes: [M5]
+  start: 2024-07-01
+  end: 2024-07-31
+
+venue:
+  leverage: 10
+  starting_balance: 100000
+  fill_model:
+    prob_slippage: 0.0
+  spread_markup_pips: 0.0

@@ -1,0 +1,97 @@
+# Public copy: the port and password policy below is the one from the 1 May 2026 commit
+# ("Lock RPyC to loopback, give each VNC instance its own password"). The last private
+# version (10 May) published the RPyC bridge on all interfaces and dropped the VNC
+# passwords; see README.md, "What changed for this public copy".
+#
+# Port mapping policy:
+#   - RPyC bridge (8001) is bound to 127.0.0.1 only. It has no authentication and
+#     runs arbitrary Python inside the container, so it must never face the internet.
+#     Trading scripts run on the same host and dial localhost:800N.
+#   - KasmVNC web UI (3000) is also bound to 127.0.0.1 (a further change in the public
+#     copy; the 1 May version published it on all interfaces). Reach it through an SSH
+#     tunnel or nginx-mt5-vnc.conf with TLS. It still asks for HTTP basic auth via
+#     CUSTOM_USER / PASSWORD_N from .env. Use a long random password per instance.
+
+x-mt5-base: &mt5-base
+  build: ./image
+  image: mt5-fleet:1.0
+  restart: unless-stopped
+
+services:
+  mt5-strategy-1:
+    <<: *mt5-base
+    container_name: mt5-strategy-1
+    environment:
+      - DISPLAY=:1
+      - MT5_CMD_OPTIONS=/config/.wine/drive_c/Program Files/MetaTrader 5/terminal64.exe
+      - CUSTOM_USER=${CUSTOM_USER:-trader}
+      - PASSWORD=${PASSWORD_1:?PASSWORD_1 must be set in .env}
+      - TZ=${TZ:-UTC}
+    ports:
+      - "127.0.0.1:3001:3000"
+      - "127.0.0.1:8001:8001"
+    volumes:
+      - mt5_data_1:/config
+
+  mt5-strategy-2:
+    <<: *mt5-base
+    container_name: mt5-strategy-2
+    environment:
+      - DISPLAY=:1
+      - CUSTOM_USER=${CUSTOM_USER:-trader}
+      - PASSWORD=${PASSWORD_2:?PASSWORD_2 must be set in .env}
+      - TZ=${TZ:-UTC}
+    ports:
+      - "127.0.0.1:3002:3000"
+      - "127.0.0.1:8002:8001"
+    volumes:
+      - mt5_data_2:/config
+
+  mt5-strategy-3:
+    <<: *mt5-base
+    container_name: mt5-strategy-3
+    environment:
+      - DISPLAY=:1
+      - CUSTOM_USER=${CUSTOM_USER:-trader}
+      - PASSWORD=${PASSWORD_3:?PASSWORD_3 must be set in .env}
+      - TZ=${TZ:-UTC}
+    ports:
+      - "127.0.0.1:3003:3000"
+      - "127.0.0.1:8003:8001"
+    volumes:
+      - mt5_data_3:/config
+
+  mt5-strategy-4:
+    <<: *mt5-base
+    container_name: mt5-strategy-4
+    environment:
+      - DISPLAY=:1
+      - CUSTOM_USER=${CUSTOM_USER:-trader}
+      - PASSWORD=${PASSWORD_4:?PASSWORD_4 must be set in .env}
+      - TZ=${TZ:-UTC}
+    ports:
+      - "127.0.0.1:3004:3000"
+      - "127.0.0.1:8004:8001"
+    volumes:
+      - mt5_data_4:/config
+
+  mt5-strategy-5:
+    <<: *mt5-base
+    container_name: mt5-strategy-5
+    environment:
+      - DISPLAY=:1
+      - CUSTOM_USER=${CUSTOM_USER:-trader}
+      - PASSWORD=${PASSWORD_5:?PASSWORD_5 must be set in .env}
+      - TZ=${TZ:-UTC}
+    ports:
+      - "127.0.0.1:3005:3000"
+      - "127.0.0.1:8005:8001"
+    volumes:
+      - mt5_data_5:/config
+
+volumes:
+  mt5_data_1:
+  mt5_data_2:
+  mt5_data_3:
+  mt5_data_4:
+  mt5_data_5:

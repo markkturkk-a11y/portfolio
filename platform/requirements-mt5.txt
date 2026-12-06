@@ -1,0 +1,6 @@
+# Dependencies for the MT5 adapter (Docker/remote connection)
+mt5linux>=0.1.6
+rpyc==5.2.3
+nautilus-trader>=1.196.0
+pandas>=2.1.0
+numpy>=1.26.0

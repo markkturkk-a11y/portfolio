@@ -1,0 +1,68 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: algoplat
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}
+      POSTGRES_DB: algoplat
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "127.0.0.1:6379:6379"
+
+  control-plane:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    command: >
+      bash -c "alembic upgrade head &&
+               uvicorn algotrading_platform.control_plane.app:app --host 0.0.0.0 --port 8080"
+    environment:
+      CP_API_TOKEN: ${CP_API_TOKEN:?set CP_API_TOKEN}
+      ALGOPLAT_CREDS_KEY: ${ALGOPLAT_CREDS_KEY:-${MT5_CREDS_KEY}}
+      MT5_CREDS_KEY: ${MT5_CREDS_KEY}
+      DATABASE_URL: postgresql+psycopg2://algoplat:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@postgres:5432/algoplat
+      REDIS_URL: redis://redis:6379/0
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+      ALGOPLAT_S3_ENDPOINT: ${ALGOPLAT_S3_ENDPOINT}
+      RUNS_LOGS_DIR: /runs_logs
+      ALGOPLAT_RUNNER_CACHE: /runners_workspace/_cache
+    depends_on:
+      - postgres
+      - redis
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - runs_logs:/runs_logs
+      - runners_workspace:/runners_workspace
+
+  telegram-bot:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    command: python -m algotrading_platform.telegram_bot
+    environment:
+      TG_BOT_TOKEN: ${TG_BOT_TOKEN}
+      TG_ADMINS: ${TG_ADMINS}
+      CP_URL: http://control-plane:8080
+      CP_API_TOKEN: ${CP_API_TOKEN:?set CP_API_TOKEN}
+      DATABASE_URL: postgresql+psycopg2://algoplat:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD}@postgres:5432/algoplat
+      REDIS_URL: redis://redis:6379/0
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY}
+      ALGOPLAT_S3_ENDPOINT: ${ALGOPLAT_S3_ENDPOINT}
+    depends_on:
+      - postgres
+      - redis
+      - control-plane
+
+volumes:
+  pgdata:
+  runs_logs:
+  runners_workspace:

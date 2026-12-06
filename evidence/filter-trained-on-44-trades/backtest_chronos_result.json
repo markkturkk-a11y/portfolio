@@ -1,0 +1,14 @@
+{
+  "metrics": {
+    "total_trades": 0,
+    "winrate": 0,
+    "profit_factor": 0,
+    "net_pnl": 0,
+    "avg_trade": 0,
+    "max_drawdown": 0,
+    "sharpe_annual": 0,
+    "win_count": 0,
+    "loss_count": 0
+  },
+  "trades": []
+}

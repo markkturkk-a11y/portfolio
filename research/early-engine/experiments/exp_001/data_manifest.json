@@ -1,0 +1,17 @@
+{
+  "files": {
+    "h1": {
+      "filename": "EURUSD_H1_from 2023.05.02 to 2026.02.17.csv",
+      "rows": 17267
+    },
+    "d1": {
+      "filename": "EURUSD_D1_from 2003.12.01 to 2026.02.17.csv",
+      "rows": 5763
+    },
+    "w1": {
+      "filename": "EURUSD_W1_from 2003.12.01 to 2026.02.16.csv",
+      "rows": 1158
+    }
+  },
+  "combined_hash": "3c89aa77f7be"
+}

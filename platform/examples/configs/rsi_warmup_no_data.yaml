@@ -1,0 +1,26 @@
+strategy:
+  name: examples.strategies.rsi_reversal:RSIReversal
+
+ml:
+  enabled: false
+
+params:
+  rsi_period: 14
+  oversold: 0.30
+  overbought: 0.70
+  sl_pips: 15
+  tp_pips: 25
+  risk_pct: 1.0
+
+data:
+  symbol: EUR/USD
+  timeframes: [M5]
+  start: 2024-01-01     # earliest month in the catalog
+  end: 2024-01-31
+  warmup_bars: 1000     # 1000 × 5 min = ~3.5 days, back to 2023-12
+
+venue:
+  leverage: 30
+  starting_balance: 100000
+  fill_model:
+    prob_slippage: 0.3

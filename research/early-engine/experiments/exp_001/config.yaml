@@ -1,0 +1,20 @@
+backtest:
+  commission: 7.0e-05
+  initial_cash: 10000.0
+  leverage: 50.0
+data:
+  assets:
+  - symbol: EURUSD
+    timeframes:
+      d1: EURUSD_D1_from 2003.12.01 to 2026.02.17.csv
+      h1: EURUSD_H1_from 2023.05.02 to 2026.02.17.csv
+      w1: EURUSD_W1_from 2003.12.01 to 2026.02.16.csv
+  base_path: data/
+model:
+  name: chronos
+  params:
+    cache_size: 2000
+    model_name: amazon/chronos-2
+strategy:
+  name: multi_tf
+  params: {}  # withheld in the public copy

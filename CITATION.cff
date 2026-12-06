@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+type: software
+title: "Trading bot system"
+abstract: >-
+  Automated trading bots that ran unattended on demo accounts, the backtesting platforms built to test them, and
+  the checks that kept them honest: tick-by-tick parity between bot code and research simulator, fault-injecting
+  fake terminals, a kill switch, statistics rebuilt from broker records and an automated sweep of 9,328 backtests
+  with costs. Strategy rules, parameters, trained models and broker data are not included.
+authors:
+  - family-names: Klementev
+    given-names: Mark
+repository-code: "https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system"
+license: MIT
+keywords:
+  - algorithmic trading
+  - backtesting
+  - overfitting
+  - walk-forward validation
+  - fault injection

@@ -1,0 +1,23 @@
+data:
+  base_path: "data/"
+  assets:
+    - symbol: "EURUSD"
+      timeframes:
+        h1: "EURUSD_H1_from 2023.05.02 to 2026.02.17.csv"
+        d1: "EURUSD_D1_from 2003.12.01 to 2026.02.17.csv"
+        w1: "EURUSD_W1_from 2003.12.01 to 2026.02.16.csv"
+
+model:
+  name: "chronos"
+  params:
+    model_name: "amazon/chronos-2"
+    cache_size: 2000
+
+strategy:
+  name: "multi_tf"   # not included in the public copy; register your own strategy in experiment/runner.py
+  params: {}         # parameters withheld
+
+backtest:
+  initial_cash: 10000.0
+  commission: 0.00007
+  leverage: 50.0

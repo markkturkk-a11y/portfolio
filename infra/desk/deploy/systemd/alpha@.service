@@ -1,0 +1,21 @@
+[Unit]
+Description=ALPHA_DESK %i
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=alpha
+WorkingDirectory=/opt/alpha_desk
+ExecStart=/opt/alpha_desk/venv/bin/python /opt/alpha_desk/%i.py
+Restart=always
+RestartSec=15
+Nice=10
+# protection: the bot does not need system privileges
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ReadWritePaths=/opt/alpha_desk
+
+[Install]
+WantedBy=multi-user.target

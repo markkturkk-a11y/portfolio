@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+build/
+# market data, logs, state and credentials are never committed
+data/
+logs/
+state/
+*.env
+.env*
+research/sweep/data/
+# code packages named data/ and placeholder env files are committed
+!platform/src/algotrading_platform/data/
+!research/early-engine/src/algotrading/data/
+# MetaTrader 5 account files read by infra/ops (logins, passwords, account labels)
+account_names.json
+mt5_account_*.json
+!mt5_account.example.json
+# runtime files of the crypto desk (positions, kill flag, lock, dashboard)
+infra/desk/state_*.json
+infra/desk/*.flag
+infra/desk/wd_lock.json
+infra/desk/dashboard.txt
