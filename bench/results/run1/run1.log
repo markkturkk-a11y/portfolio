@@ -1,0 +1,384 @@
+2026-10-31 03:04:28 run1 at 53984345c6c6eabdd1a02b9340fb114fe6de7414 bench-run-1
+2026-10-31 03:04:28 START dr_struct
+2026-10-31 03:04:32 END rc=0
+2026-10-31 03:04:32 START chronos
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  21%|##1       | 36/170 [00:00<00:00, 337.53it/s]
+Loading weights:  41%|####1     | 70/170 [00:00<00:00, 318.21it/s]
+Loading weights:  65%|######4   | 110/170 [00:00<00:00, 348.00it/s]
+Loading weights:  85%|########5 | 145/170 [00:00<00:00, 339.14it/s]
+Loading weights: 100%|##########| 170/170 [00:00<00:00, 360.75it/s]
+SPY: 20244 rows, 0.0016 s/row, selfcheck max|diff|=1.07e-07
+QQQ: 17988 rows, 0.0016 s/row, selfcheck max|diff|=1.51e-07
+GSPC62: 17499 rows, 0.0016 s/row, selfcheck max|diff|=9.29e-08
+done: 55731 rows in 32.16 s, GPU peak 552 MiB
+2026-10-31 03:05:14 END rc=0
+2026-10-31 03:05:14 START ml
+Model is not converging.  Current: 12096.080546418327 is not greater than 12096.091646659752. Delta is -0.011100241425083368
+Model is not converging.  Current: 17430.809745879556 is not greater than 17430.829386486963. Delta is -0.019640607406472554
+Model is not converging.  Current: 18272.739986666515 is not greater than 18272.778465979893. Delta is -0.038479313378047664
+Model is not converging.  Current: 19122.42050078461 is not greater than 19122.47148074375. Delta is -0.05097995913820341
+Model is not converging.  Current: 20079.822304395042 is not greater than 20079.984174326957. Delta is -0.16186993191513466
+Model is not converging.  Current: 20954.801549783886 is not greater than 20954.97609216458. Delta is -0.1745423806933104
+Model is not converging.  Current: 21788.599421932842 is not greater than 21788.731983400434. Delta is -0.13256146759158582
+Model is not converging.  Current: 22462.997807785214 is not greater than 22463.074560289086. Delta is -0.07675250387183041
+Model is not converging.  Current: 23326.221831243478 is not greater than 23326.36443982325. Delta is -0.14260857977205887
+Model is not converging.  Current: 24023.331705276156 is not greater than 24023.448807526915. Delta is -0.11710225075876224
+Model is not converging.  Current: 24825.120893635692 is not greater than 24825.19766700717. Delta is -0.07677337147833896
+Model is not converging.  Current: 25699.3992145915 is not greater than 25699.44208123569. Delta is -0.04286664419123554
+Model is not converging.  Current: 4135.572140159469 is not greater than 4135.619874223721. Delta is -0.04773406425192661
+Model is not converging.  Current: 6350.084510259279 is not greater than 6350.257912834735. Delta is -0.17340257545583881
+Model is not converging.  Current: 7003.882434339368 is not greater than 7003.972162232091. Delta is -0.0897278927232037
+Model is not converging.  Current: 7764.298621703906 is not greater than 7764.300669503845. Delta is -0.0020477999387367163
+Model is not converging.  Current: 10121.633370457579 is not greater than 10121.651050279726. Delta is -0.017679822147329105
+Model is not converging.  Current: 10954.483074513024 is not greater than 10954.516239382905. Delta is -0.03316486988114775
+Model is not converging.  Current: 12549.381922060944 is not greater than 12549.449991047286. Delta is -0.06806898634204117
+Model is not converging.  Current: 13415.845884264176 is not greater than 13415.856219252293. Delta is -0.01033498811739264
+Model is not converging.  Current: 14198.277908220885 is not greater than 14198.288180374828. Delta is -0.010272153942423756
+Model is not converging.  Current: 14955.498131811239 is not greater than 14955.584763421193. Delta is -0.08663160995456565
+Model is not converging.  Current: 15620.640396722689 is not greater than 15620.660842937843. Delta is -0.020446215154152014
+Model is not converging.  Current: 16407.63809637383 is not greater than 16407.75419167709. Delta is -0.1160953032594989
+Model is not converging.  Current: 17021.606080395923 is not greater than 17021.69654625893. Delta is -0.09046586300610215
+Model is not converging.  Current: 17745.404382134606 is not greater than 17745.434585772397. Delta is -0.030203637790691573
+Model is not converging.  Current: 18531.500529240264 is not greater than 18531.525949616418. Delta is -0.025420376154215774
+Model is not converging.  Current: 19279.062525872927 is not greater than 19279.082655995186. Delta is -0.02013012225870625
+Model is not converging.  Current: 8163.354726456285 is not greater than 8163.4601709768485. Delta is -0.10544452056365117
+Model is not converging.  Current: 9105.705525520296 is not greater than 9105.814766240965. Delta is -0.10924072066882218
+Model is not converging.  Current: 10056.397677135077 is not greater than 10056.551421507233. Delta is -0.15374437215541548
+Model is not converging.  Current: 10906.76616117733 is not greater than 10906.935721928792. Delta is -0.16956075146299554
+Model is not converging.  Current: 11617.692061794416 is not greater than 11617.795457154492. Delta is -0.10339536007631978
+Model is not converging.  Current: 13257.255287928261 is not greater than 13257.311394292094. Delta is -0.056106363832441275
+Model is not converging.  Current: 15076.543285231784 is not greater than 15076.563050931705. Delta is -0.019765699920753832
+Model is not converging.  Current: 15965.830701278555 is not greater than 15965.834710842819. Delta is -0.004009564263469656
+Model is not converging.  Current: 20054.202024672944 is not greater than 20054.267764918357. Delta is -0.0657402454125986
+Model is not converging.  Current: 20965.699201617965 is not greater than 20965.7984373635. Delta is -0.09923574553613435
+run_ml run1: 3 assets in 1408.0 s -> <repo>\bench\results\run1\run_ml
+2026-10-31 03:28:45 END rc=0
+2026-10-31 03:28:45 START bugs
+     bug   asset        version                                                          description   ic_mean       ic_t   p_one_sided  ic_pooled  n_years bh_sig  n_test  sharpe_ann  excess_sharpe_ann  dsr_excess   dsr_raw  win_rate  mean_ret_bp  n_trades  sharpe_reported  sharpe_honest  excess_sharpe_honest  family_n  long_share
+0   base     SPY  preregistered                                                    M2 alpha 10 F1+F2  0.015857   0.734877  2.344958e-01  -0.005008     27.0    NaN  6746.0    0.145419          -0.145518    0.030494       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+1     I1     SPY          clean  dropna().reset_index() + positional join (features from later rows)  0.015857   0.734877  2.344958e-01  -0.005008     27.0    NaN  6746.0    0.145419          -0.145518    0.030494       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+2     I1     SPY          buggy  dropna().reset_index() + positional join (features from later rows)  0.099619   4.714628  3.569396e-05   0.139859     27.0   True  6683.0    0.814228           0.309657    0.683518       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+3     I2     SPY          clean                        features of t+1 used at close t (forming bar)  0.015857   0.734877  2.344958e-01  -0.005008     27.0    NaN  6746.0    0.145419          -0.145518    0.030494       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+4     I2     SPY          buggy                        features of t+1 used at close t (forming bar)  0.355740  29.757864  6.496900e-22   0.330565     27.0   True  6746.0    5.643678           3.550367    1.000000       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+5     I3     SPY          clean                     weekly features from the unfinished current week  0.013883   0.639574  2.640226e-01  -0.005510     27.0    NaN  6746.0    0.147185          -0.143455    0.031202       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+6     I3     SPY          buggy                     weekly features from the unfinished current week  0.462973  33.404134  3.464922e-23   0.446191     27.0   True  6746.0    4.059278           2.579134    1.000000       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+7     I4     SPY          clean               external daily series one day late (value of t+1 at t)  0.018726   0.893837  1.898044e-01   0.000557     27.0    NaN  6746.0    0.184376          -0.115461    0.042734       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+8     I4     SPY          buggy               external daily series one day late (value of t+1 at t)  0.084626   3.474032  9.058875e-04   0.036303     27.0   True  6746.0    1.032393           0.513830    0.939903       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+9     I5     SPY          clean                                    StandardScaler fitted on all rows  0.015857   0.734877  2.344958e-01  -0.005008     27.0    NaN  6746.0    0.145419          -0.145518    0.030494       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+10    I5     SPY          buggy                                    StandardScaler fitted on all rows  0.024818   1.148050  1.307008e-01   0.000058     27.0  False  6746.0    0.179318          -0.120859    0.040365       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+11    I6     SPY          clean            optimistic intrabar order (TP credited when both touched)       NaN        NaN           NaN        NaN      NaN    NaN     NaN         NaN                NaN         NaN       NaN  0.442582     3.698170    8473.0              NaN            NaN                   NaN       NaN         NaN
+12    I6     SPY          buggy            optimistic intrabar order (TP credited when both touched)       NaN        NaN           NaN        NaN      NaN    NaN     NaN         NaN                NaN         NaN       NaN  0.447303     4.804087    8473.0              NaN            NaN                   NaN       NaN         NaN
+13    I7     SPY       selected        best variant chosen by test Sharpe, reported as out-of-sample       NaN        NaN           NaN        NaN      NaN    NaN  6746.0    0.367909           0.091224    0.033862  0.469746       NaN          NaN       NaN         0.367909       0.382661              0.439891      48.0    0.957753
+14    I7     SPY          clean        best variant chosen by test Sharpe, reported as out-of-sample       NaN        NaN           NaN        NaN      NaN    NaN  6746.0    0.145419          -0.145518    0.030494       NaN       NaN          NaN       NaN         0.145419       0.382661              0.439891      48.0         NaN
+15    I8     SPY          clean                    Sharpe from calendar-year returns, not annualised       NaN        NaN           NaN        NaN      NaN    NaN  6746.0    0.145419                NaN         NaN       NaN       NaN          NaN       NaN         0.145419       0.145419                   NaN       NaN         NaN
+16    I8     SPY          buggy                    Sharpe from calendar-year returns, not annualised       NaN        NaN           NaN        NaN      NaN    NaN  6746.0    0.161589                NaN         NaN       NaN       NaN          NaN       NaN         0.161589       0.145419                   NaN       NaN         NaN
+17  base     QQQ  preregistered                                                    M2 alpha 10 F1+F2 -0.013975  -0.636191  7.345337e-01  -0.050177     24.0    NaN  5994.0   -0.275365          -0.602887    0.000036       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+18    I1     QQQ          clean  dropna().reset_index() + positional join (features from later rows) -0.013975  -0.636191  7.345337e-01  -0.050177     24.0    NaN  5994.0   -0.275365          -0.602887    0.000036       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+19    I1     QQQ          buggy  dropna().reset_index() + positional join (features from later rows)  0.086305   3.531934  8.917798e-04   0.117729     24.0   True  5931.0    0.798659           0.103165    0.279089       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+20    I2     QQQ          clean                        features of t+1 used at close t (forming bar) -0.013975  -0.636191  7.345337e-01  -0.050177     24.0    NaN  5994.0   -0.275365          -0.602887    0.000036       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+21    I2     QQQ          buggy                        features of t+1 used at close t (forming bar)  0.301386  15.776142  3.956740e-14   0.255235     24.0   True  5994.0    5.551255           3.083034    1.000000       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+22    I3     QQQ          clean                     weekly features from the unfinished current week -0.009178  -0.397787  6.527725e-01  -0.045957     24.0    NaN  5994.0   -0.382336          -0.678849    0.000008       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+23    I3     QQQ          buggy                     weekly features from the unfinished current week  0.446794  22.453952  1.912349e-17   0.406298     24.0   True  5994.0    4.283405           2.318555    1.000000       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+24    I4     QQQ          clean               external daily series one day late (value of t+1 at t)  0.014058   0.626768  2.684919e-01  -0.013379     24.0    NaN  5994.0   -0.114877          -0.537294    0.000129       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+25    I4     QQQ          buggy               external daily series one day late (value of t+1 at t) -0.012891  -0.594878  7.211337e-01  -0.051142     24.0  False  5994.0   -0.296727          -0.604122    0.000035       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+26    I5     QQQ          clean                                    StandardScaler fitted on all rows -0.013975  -0.636191  7.345337e-01  -0.050177     24.0    NaN  5994.0   -0.275365          -0.602887    0.000036       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+27    I5     QQQ          buggy                                    StandardScaler fitted on all rows -0.009288  -0.418511  6.602723e-01  -0.047828     24.0  False  5994.0   -0.266944          -0.603119    0.000035       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+28    I6     QQQ          clean            optimistic intrabar order (TP credited when both touched)       NaN        NaN           NaN        NaN      NaN    NaN     NaN         NaN                NaN         NaN       NaN  0.455201    -1.868591    6931.0              NaN            NaN                   NaN       NaN         NaN
+29    I6     QQQ          buggy            optimistic intrabar order (TP credited when both touched)       NaN        NaN           NaN        NaN      NaN    NaN     NaN         NaN                NaN         NaN       NaN  0.460684    -0.188650    6931.0              NaN            NaN                   NaN       NaN         NaN
+30    I7     QQQ       selected        best variant chosen by test Sharpe, reported as out-of-sample       NaN        NaN           NaN        NaN      NaN    NaN  5994.0    0.710010           0.001068    0.012312  0.605386       NaN          NaN       NaN         0.710010       0.654621              0.461845      48.0    0.864364
+31    I7     QQQ          clean        best variant chosen by test Sharpe, reported as out-of-sample       NaN        NaN           NaN        NaN      NaN    NaN  5994.0   -0.275365          -0.602887    0.000036       NaN       NaN          NaN       NaN        -0.275365       0.654621              0.461845      48.0         NaN
+32    I8     QQQ          clean                    Sharpe from calendar-year returns, not annualised       NaN        NaN           NaN        NaN      NaN    NaN  5994.0   -0.275365                NaN         NaN       NaN       NaN          NaN       NaN        -0.275365      -0.275365                   NaN       NaN         NaN
+33    I8     QQQ          buggy                    Sharpe from calendar-year returns, not annualised       NaN        NaN           NaN        NaN      NaN    NaN  5994.0   -0.343432                NaN         NaN       NaN       NaN          NaN       NaN        -0.343432      -0.275365                   NaN       NaN         NaN
+34  base  GSPC62  preregistered                                                    M2 alpha 10 F1+F2  0.105098   3.899202  3.611631e-04   0.051309     24.0    NaN  5831.0    0.154401          -0.213973    0.024716       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+35    I1  GSPC62          clean  dropna().reset_index() + positional join (features from later rows)  0.105098   3.899202  3.611631e-04   0.051309     24.0    NaN  5831.0    0.154401          -0.213973    0.024716       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+36    I1  GSPC62          buggy  dropna().reset_index() + positional join (features from later rows)  0.018536   0.577450  2.847493e-01   0.048906     23.0  False  5672.0    0.517984           0.088358    0.303996       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+37    I2  GSPC62          clean                        features of t+1 used at close t (forming bar)  0.105098   3.899202  3.611631e-04   0.051309     24.0    NaN  5831.0    0.154401          -0.213973    0.024716       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+38    I2  GSPC62          buggy                        features of t+1 used at close t (forming bar)  0.395267  29.525489  4.323149e-20   0.373403     24.0   True  5831.0    1.476630           0.697870    0.996094       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+39    I3  GSPC62          clean                     weekly features from the unfinished current week  0.105572   3.879552  3.791722e-04   0.051508     24.0    NaN  5831.0    0.175186          -0.197683    0.029100       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+40    I3  GSPC62          buggy                     weekly features from the unfinished current week  0.494622  35.398992  7.264384e-22   0.492846     24.0   True  5831.0    4.264144           2.530545    1.000000       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+41    I4  GSPC62          clean               external daily series one day late (value of t+1 at t)  0.107445   3.967203  3.051281e-04   0.053428     24.0    NaN  5831.0    0.198132          -0.179484    0.035831       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+42    I4  GSPC62          buggy               external daily series one day late (value of t+1 at t)  0.103875   3.854249  4.036756e-04   0.051152     24.0   True  5831.0    0.198716          -0.180664    0.035411       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+43    I5  GSPC62          clean                                    StandardScaler fitted on all rows  0.105098   3.899202  3.611631e-04   0.051309     24.0    NaN  5831.0    0.154401          -0.213973    0.024716       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+44    I5  GSPC62          buggy                                    StandardScaler fitted on all rows  0.107656   4.010844  2.737970e-04   0.055032     24.0   True  5831.0    0.168470          -0.204054    0.027585       NaN       NaN          NaN       NaN              NaN            NaN                   NaN       NaN         NaN
+45    I6  GSPC62          clean            optimistic intrabar order (TP credited when both touched)       NaN        NaN           NaN        NaN      NaN    NaN     NaN         NaN                NaN         NaN       NaN  0.436506     4.037763    7796.0              NaN            NaN                   NaN       NaN         NaN
+46    I6  GSPC62          buggy            optimistic intrabar order (TP credited when both touched)       NaN        NaN           NaN        NaN      NaN    NaN     NaN         NaN                NaN         NaN       NaN  0.439071     4.725673    7796.0              NaN            NaN                   NaN       NaN         NaN
+47    I7  GSPC62       selected        best variant chosen by test Sharpe, reported as out-of-sample       NaN        NaN           NaN        NaN      NaN    NaN  5831.0    0.512040          -0.120231    0.004216  0.539579       NaN          NaN       NaN         0.512040       0.491378              0.439935      48.0    0.515177
+48    I7  GSPC62          clean        best variant chosen by test Sharpe, reported as out-of-sample       NaN        NaN           NaN        NaN      NaN    NaN  5831.0    0.154401          -0.213973    0.024716       NaN       NaN          NaN       NaN         0.154401       0.491378              0.439935      48.0         NaN
+49    I8  GSPC62          clean                    Sharpe from calendar-year returns, not annualised       NaN        NaN           NaN        NaN      NaN    NaN  5831.0    0.154401                NaN         NaN       NaN       NaN          NaN       NaN         0.154401       0.154401                   NaN       NaN         NaN
+50    I8  GSPC62          buggy                    Sharpe from calendar-year returns, not annualised       NaN        NaN           NaN        NaN      NaN    NaN  5831.0    0.151545                NaN         NaN       NaN       NaN          NaN       NaN         0.151545       0.154401                   NaN       NaN         NaN
+runtime 64.0 s -> <repo>\bench\results\run1\run_bugs
+2026-10-31 03:29:51 END rc=0
+2026-10-31 03:29:51 START deal_lab
+SPY price: OK verdict=UNDERPOWERED passing=0 runtime=137.5s
+SPY dr: OK verdict=UNDERPOWERED passing=0 runtime=114.3s
+SPY price+dr: OK verdict=UNDERPOWERED passing=0 runtime=153.7s
+QQQ price: OK verdict=UNDERPOWERED passing=0 runtime=104.8s
+QQQ dr: OK verdict=UNDERPOWERED passing=0 runtime=89.9s
+QQQ price+dr: OK verdict=UNDERPOWERED passing=0 runtime=114.2s
+GSPC62 price: OK verdict=UNDERPOWERED passing=0 runtime=123.3s
+GSPC62 dr: OK verdict=UNDERPOWERED passing=0 runtime=103.2s
+GSPC62 price+dr: OK verdict=UNDERPOWERED passing=0 runtime=138.9s
+{
+ "H2_reading": "NOT_FALSIFIED",
+ "H2_dr_cells_pass": false,
+ "H2_dr_cells_pass_by_asset": {
+  "SPY": {
+   "dr": 0,
+   "price+dr": 0
+  },
+  "QQQ": {
+   "dr": 0,
+   "price+dr": 0
+  }
+ },
+ "H2_dr_cells_measured_by_asset": {
+  "SPY": {
+   "dr": 13,
+   "price+dr": 13
+  },
+  "QQQ": {
+   "dr": 12,
+   "price+dr": 12
+  }
+ },
+ "H9_positive_on_both_primary": false,
+ "runtime_s": 1082.9
+}
+2026-10-31 03:47:56 END rc=0
+2026-10-31 03:47:56 START feature_lab
+aroon_osc            FAIL  IC(h=1)=-0.0164 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\aroon_osc_235017
+atr_5                PASS  IC(h=1)=0.0314 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\atr_5_235017
+atr_ratio            FAIL  IC(h=1)=0.0174 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\atr_ratio_235017
+bars_since_breakout  FAIL  IC(h=1)=-0.0031 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_breakout_235017
+bars_since_channel_extreme PASS  IC(h=1)=0.0234 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_channel_extreme_235017
+bars_since_confirmed_swing_high PASS  IC(h=1)=-0.0209 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_confirmed_swing_high_235017
+bars_since_confirmed_swing_low FAIL  IC(h=1)=0.0027 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_confirmed_swing_low_235017
+bars_since_dr_event  FAIL  IC(h=1)=0.0091 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_dr_event_235017
+bars_since_fvg       FAIL  IC(h=1)=0.0094 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_fvg_235017
+bb_position          PASS  IC(h=1)=-0.0525 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bb_position_235017
+breakout_overshoot_atr PASS  IC(h=1)=-0.0488 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\breakout_overshoot_atr_235017
+close_loc_bar        PASS  IC(h=1)=-0.0475 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\close_loc_bar_235017
+cmf_20               PASS  IC(h=1)=-0.0449 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\cmf_20_235017
+consecutive_new_high_count PASS  IC(h=1)=-0.0343 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\consecutive_new_high_count_235017
+consecutive_new_low_count PASS  IC(h=1)=0.0429 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\consecutive_new_low_count_235017
+displacement_ratio   FAIL  IC(h=1)=0.0142 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\displacement_ratio_235017
+dist_ema_10          PASS  IC(h=1)=-0.0537 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_ema_10_235017
+dist_ema_5           PASS  IC(h=1)=-0.048 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_ema_5_235017
+dist_hi_20           PASS  IC(h=1)=-0.0601 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_hi_20_235017
+dist_last_swing_high_frac PASS  IC(h=1)=0.0543 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_last_swing_high_frac_235017
+dist_last_swing_low_frac PASS  IC(h=1)=-0.0337 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_last_swing_low_frac_235017
+dist_lo_20           PASS  IC(h=1)=-0.0302 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_lo_20_235017
+dist_to_confirmed_swing_high_pips PASS  IC(h=1)=-0.05 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_to_confirmed_swing_high_pips_235017
+dist_to_confirmed_swing_low_pips PASS  IC(h=1)=-0.0302 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_to_confirmed_swing_low_pips_235017
+donchian_position_pct PASS  IC(h=1)=-0.0553 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\donchian_position_pct_235017
+donchian_squeeze_ratio FAIL  IC(h=1)=-0.0017 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\donchian_squeeze_ratio_235017
+dr_border_touch_count FAIL  IC(h=1)=0.0094 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_border_touch_count_235017
+dr_direction_flag    FAIL  IC(h=1)=-0.0055 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_direction_flag_235017
+dr_eq_position       PASS  IC(h=1)=-0.0423 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_eq_position_235017
+dr_in_ote_flag       FAIL  IC(h=1)=-0.0037 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_in_ote_flag_235017
+drift_atr_ratio_15   PASS  IC(h=1)=-0.0479 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\drift_atr_ratio_15_235017
+ema_fast_slow        PASS  IC(h=1)=-0.0397 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ema_fast_slow_235017
+ema_slope_pct        FAIL  IC(h=1)=-0.0029 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ema_slope_pct_235017
+dist_from_ema20      PASS  IC(h=1)=-0.0501 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_from_ema20_235017
+first_breakout_bar_flag FAIL  IC(h=1)=0.0182 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\first_breakout_bar_flag_235017
+force_index          PASS  IC(h=1)=-0.0386 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\force_index_235017
+fvg_gap_size_atr     PASS  IC(h=1)=-0.0364 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\fvg_gap_size_atr_235017
+fvg_gap_size_frac    PASS  IC(h=1)=-0.0465 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\fvg_gap_size_frac_235017
+is_strong_pivot_break FAIL  IC(h=1)=-0.0051 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\is_strong_pivot_break_235017
+linreg_forecast_atr_ratio PASS  IC(h=1)=-0.03 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\linreg_forecast_atr_ratio_235017
+local_fvg_pullback_reclaim FAIL  IC(h=1)=-0.0002 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\local_fvg_pullback_reclaim_235017
+log_return_1         WARN  IC(h=1)=-0.0359 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\log_return_1_235017
+lower_wick_frac      FAIL  IC(h=1)=-0.0211 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lower_wick_frac_235017
+lunar_bias_encoded   FAIL  IC(h=1)=0.007 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_bias_encoded_235017
+lunar_phase          FAIL  IC(h=1)=0.0138 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_phase_235017
+lunar_phase_cos      FAIL  IC(h=1)=0.005 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_phase_cos_235017
+macd                 PASS  IC(h=1)=-0.0239 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\macd_235017
+mfi_14               PASS  IC(h=1)=-0.0439 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\mfi_14_235017
+obv_dist             PASS  IC(h=1)=-0.0485 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\obv_dist_235017
+oc_change            PASS  IC(h=1)=-0.0332 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\oc_change_235017
+reg_slope            PASS  IC(h=1)=-0.0274 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\reg_slope_235017
+ret_accel            PASS  IC(h=1)=-0.0311 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_accel_235017
+ret_rank             PASS  IC(h=1)=-0.0329 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_rank_235017
+ret_zscore           PASS  IC(h=1)=-0.055 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_zscore_235017
+return_20            PASS  IC(h=1)=-0.0291 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_20_235017
+return_5             PASS  IC(h=1)=-0.0524 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_5_235017
+return_lag_2         PASS  IC(h=1)=-0.0256 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_lag_2_235017
+rolling_breakout_down_flag PASS  IC(h=1)=0.0492 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_breakout_down_flag_235017
+rolling_breakout_up_flag FAIL  IC(h=1)=-0.0112 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_breakout_up_flag_235017
+rolling_return_autocorr_lag1_64 FAIL  IC(h=1)=-0.0011 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_return_autocorr_lag1_64_235017
+rsi_14               PASS  IC(h=1)=-0.0551 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rsi_14_235017
+run_length           PASS  IC(h=1)=-0.0442 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\run_length_235017
+semivar_ratio        PASS  IC(h=1)=0.0273 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\semivar_ratio_235017
+stoch_k              PASS  IC(h=1)=-0.0614 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\stoch_k_235017
+structure_bias_state FAIL  IC(h=1)=0.0177 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\structure_bias_state_235017
+trend_state_livermore FAIL  IC(h=1)=0.0184 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\trend_state_livermore_235017
+tsi                  PASS  IC(h=1)=-0.0303 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\tsi_235017
+upper_wick_frac      FAIL  IC(h=1)=0.0263 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\upper_wick_frac_235017
+volume_ratio         PASS  IC(h=1)=0.0248 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\volume_ratio_235017
+vwap_dist            PASS  IC(h=1)=-0.0486 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\vwap_dist_235017
+williams_r           PASS  IC(h=1)=-0.0614 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\williams_r_235017
+dr_dir               FAIL  IC(h=1)=0.0104 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_dir_235017
+dr_ev_ms             FAIL  IC(h=1)=0.0186 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_ev_ms_235017
+dr_ev_flip           FAIL  IC(h=1)=0.0162 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_ev_flip_235017
+dr_bars_since_event  FAIL  IC(h=1)=-0.0029 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_bars_since_event_235017
+dr_last_disp         FAIL  IC(h=1)=0.0004 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_last_disp_235017
+aroon_osc            FAIL  IC(h=1)=0.005 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\aroon_osc_3535bd
+atr_5                FAIL  IC(h=1)=0.0134 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\atr_5_3535bd
+atr_ratio            FAIL  IC(h=1)=0.0212 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\atr_ratio_3535bd
+bars_since_breakout  FAIL  IC(h=1)=-0.0036 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_breakout_3535bd
+bars_since_channel_extreme FAIL  IC(h=1)=0.0069 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_channel_extreme_3535bd
+bars_since_confirmed_swing_high FAIL  IC(h=1)=-0.0148 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_confirmed_swing_high_3535bd
+bars_since_confirmed_swing_low FAIL  IC(h=1)=-0.0032 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_confirmed_swing_low_3535bd
+bars_since_dr_event  FAIL  IC(h=1)=-0.0052 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_dr_event_3535bd
+bars_since_fvg       FAIL  IC(h=1)=-0.0038 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_fvg_3535bd
+bb_position          FAIL  IC(h=1)=-0.0189 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bb_position_3535bd
+breakout_overshoot_atr FAIL  IC(h=1)=-0.011 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\breakout_overshoot_atr_3535bd
+close_loc_bar        PASS  IC(h=1)=-0.047 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\close_loc_bar_3535bd
+cmf_20               FAIL  IC(h=1)=-0.027 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\cmf_20_3535bd
+consecutive_new_high_count FAIL  IC(h=1)=-0.0036 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\consecutive_new_high_count_3535bd
+consecutive_new_low_count FAIL  IC(h=1)=0.0157 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\consecutive_new_low_count_3535bd
+displacement_ratio   FAIL  IC(h=1)=0.027 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\displacement_ratio_3535bd
+dist_ema_10          FAIL  IC(h=1)=-0.0204 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_ema_10_3535bd
+dist_ema_5           FAIL  IC(h=1)=-0.0282 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_ema_5_3535bd
+dist_hi_20           FAIL  IC(h=1)=-0.0262 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_hi_20_3535bd
+dist_last_swing_high_frac FAIL  IC(h=1)=0.0184 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_last_swing_high_frac_3535bd
+dist_last_swing_low_frac FAIL  IC(h=1)=-0.0243 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_last_swing_low_frac_3535bd
+dist_lo_20           FAIL  IC(h=1)=-0.0217 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_lo_20_3535bd
+dist_to_confirmed_swing_high_pips FAIL  IC(h=1)=-0.0187 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_to_confirmed_swing_high_pips_3535bd
+dist_to_confirmed_swing_low_pips FAIL  IC(h=1)=-0.0135 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_to_confirmed_swing_low_pips_3535bd
+donchian_position_pct FAIL  IC(h=1)=-0.0188 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\donchian_position_pct_3535bd
+donchian_squeeze_ratio FAIL  IC(h=1)=0.0089 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\donchian_squeeze_ratio_3535bd
+dr_border_touch_count FAIL  IC(h=1)=-0.002 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_border_touch_count_3535bd
+dr_direction_flag    FAIL  IC(h=1)=-0.0113 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_direction_flag_3535bd
+dr_eq_position       PASS  IC(h=1)=-0.0344 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_eq_position_3535bd
+dr_in_ote_flag       FAIL  IC(h=1)=-0.0098 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_in_ote_flag_3535bd
+drift_atr_ratio_15   FAIL  IC(h=1)=-0.0223 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\drift_atr_ratio_15_3535bd
+ema_fast_slow        FAIL  IC(h=1)=-0.0048 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ema_fast_slow_3535bd
+ema_slope_pct        FAIL  IC(h=1)=0.0096 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ema_slope_pct_3535bd
+dist_from_ema20      FAIL  IC(h=1)=-0.0108 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_from_ema20_3535bd
+first_breakout_bar_flag FAIL  IC(h=1)=0.0236 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\first_breakout_bar_flag_3535bd
+force_index          FAIL  IC(h=1)=-0.0189 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\force_index_3535bd
+fvg_gap_size_atr     FAIL  IC(h=1)=-0.0127 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\fvg_gap_size_atr_3535bd
+fvg_gap_size_frac    FAIL  IC(h=1)=-0.0049 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\fvg_gap_size_frac_3535bd
+is_strong_pivot_break FAIL  IC(h=1)=-0.0085 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\is_strong_pivot_break_3535bd
+linreg_forecast_atr_ratio FAIL  IC(h=1)=-0.009 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\linreg_forecast_atr_ratio_3535bd
+local_fvg_pullback_reclaim FAIL  IC(h=1)=0.0058 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\local_fvg_pullback_reclaim_3535bd
+log_return_1         FAIL  IC(h=1)=-0.0237 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\log_return_1_3535bd
+lower_wick_frac      FAIL  IC(h=1)=-0.0333 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lower_wick_frac_3535bd
+lunar_bias_encoded   FAIL  IC(h=1)=0.008 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_bias_encoded_3535bd
+lunar_phase          FAIL  IC(h=1)=0.0132 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_phase_3535bd
+lunar_phase_cos      FAIL  IC(h=1)=-0.0085 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_phase_cos_3535bd
+macd                 FAIL  IC(h=1)=-0.0026 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\macd_3535bd
+mfi_14               FAIL  IC(h=1)=-0.0196 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\mfi_14_3535bd
+obv_dist             FAIL  IC(h=1)=-0.0128 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\obv_dist_3535bd
+oc_change            FAIL  IC(h=1)=-0.0254 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\oc_change_3535bd
+reg_slope            FAIL  IC(h=1)=-0.0019 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\reg_slope_3535bd
+ret_accel            PASS  IC(h=1)=-0.0223 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_accel_3535bd
+ret_rank             FAIL  IC(h=1)=-0.0187 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_rank_3535bd
+ret_zscore           FAIL  IC(h=1)=-0.0291 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_zscore_3535bd
+return_20            FAIL  IC(h=1)=-0.0006 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_20_3535bd
+return_5             PASS  IC(h=1)=-0.0256 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_5_3535bd
+return_lag_2         FAIL  IC(h=1)=-0.0096 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_lag_2_3535bd
+rolling_breakout_down_flag FAIL  IC(h=1)=0.0365 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_breakout_down_flag_3535bd
+rolling_breakout_up_flag FAIL  IC(h=1)=0.0027 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_breakout_up_flag_3535bd
+rolling_return_autocorr_lag1_64 FAIL  IC(h=1)=-0.0021 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_return_autocorr_lag1_64_3535bd
+rsi_14               FAIL  IC(h=1)=-0.0232 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rsi_14_3535bd
+run_length           FAIL  IC(h=1)=-0.0275 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\run_length_3535bd
+semivar_ratio        FAIL  IC(h=1)=0.0089 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\semivar_ratio_3535bd
+stoch_k              PASS  IC(h=1)=-0.0306 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\stoch_k_3535bd
+structure_bias_state FAIL  IC(h=1)=0.0079 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\structure_bias_state_3535bd
+trend_state_livermore FAIL  IC(h=1)=0.0307 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\trend_state_livermore_3535bd
+tsi                  FAIL  IC(h=1)=-0.0072 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\tsi_3535bd
+upper_wick_frac      PASS  IC(h=1)=0.0359 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\upper_wick_frac_3535bd
+volume_ratio         FAIL  IC(h=1)=0.008 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\volume_ratio_3535bd
+vwap_dist            FAIL  IC(h=1)=-0.0129 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\vwap_dist_3535bd
+williams_r           PASS  IC(h=1)=-0.0306 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\williams_r_3535bd
+dr_dir               FAIL  IC(h=1)=0.0108 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_dir_3535bd
+dr_ev_ms             FAIL  IC(h=1)=0.0047 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_ev_ms_3535bd
+dr_ev_flip           FAIL  IC(h=1)=0.0139 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_ev_flip_3535bd
+dr_bars_since_event  FAIL  IC(h=1)=-0.013 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_bars_since_event_3535bd
+dr_last_disp         FAIL  IC(h=1)=-0.0045 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_last_disp_3535bd
+aroon_osc            FAIL  IC(h=1)=-0.0147 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\aroon_osc_177928
+atr_5                FAIL  IC(h=1)=-0.0051 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\atr_5_177928
+atr_ratio            PASS  IC(h=1)=0.0301 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\atr_ratio_177928
+bars_since_breakout  FAIL  IC(h=1)=-0.0103 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_breakout_177928
+bars_since_channel_extreme FAIL  IC(h=1)=0.0088 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_channel_extreme_177928
+bars_since_confirmed_swing_high FAIL  IC(h=1)=-0.0058 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_confirmed_swing_high_177928
+bars_since_confirmed_swing_low FAIL  IC(h=1)=-0.0042 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_confirmed_swing_low_177928
+bars_since_dr_event  FAIL  IC(h=1)=0.0041 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_dr_event_177928
+bars_since_fvg       FAIL  IC(h=1)=-0.0201 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bars_since_fvg_177928
+bb_position          PASS  IC(h=1)=0.0556 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\bb_position_177928
+breakout_overshoot_atr FAIL  IC(h=1)=0.0169 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\breakout_overshoot_atr_177928
+close_loc_bar        PASS  IC(h=1)=0.1382 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\close_loc_bar_177928
+cmf_20               FAIL  IC(h=1)=0.0243 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\cmf_20_177928
+consecutive_new_high_count FAIL  IC(h=1)=0.0076 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\consecutive_new_high_count_177928
+consecutive_new_low_count FAIL  IC(h=1)=-0.0162 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\consecutive_new_low_count_177928
+displacement_ratio   FAIL  IC(h=1)=0.0151 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\displacement_ratio_177928
+dist_ema_10          PASS  IC(h=1)=0.0757 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_ema_10_177928
+dist_ema_5           PASS  IC(h=1)=0.1011 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_ema_5_177928
+dist_hi_20           FAIL  IC(h=1)=0.0355 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_hi_20_177928
+dist_last_swing_high_frac WARN  IC(h=1)=-0.0443 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_last_swing_high_frac_177928
+dist_last_swing_low_frac WARN  IC(h=1)=0.0447 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_last_swing_low_frac_177928
+dist_lo_20           PASS  IC(h=1)=0.049 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_lo_20_177928
+dist_to_confirmed_swing_high_pips FAIL  IC(h=1)=0.026 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_to_confirmed_swing_high_pips_177928
+dist_to_confirmed_swing_low_pips WARN  IC(h=1)=0.0375 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_to_confirmed_swing_low_pips_177928
+donchian_position_pct PASS  IC(h=1)=0.0489 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\donchian_position_pct_177928
+donchian_squeeze_ratio FAIL  IC(h=1)=0.0161 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\donchian_squeeze_ratio_177928
+dr_border_touch_count FAIL  IC(h=1)=0.0045 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_border_touch_count_177928
+dr_direction_flag    FAIL  IC(h=1)=-0.0119 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_direction_flag_177928
+dr_eq_position       PASS  IC(h=1)=0.0354 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_eq_position_177928
+dr_in_ote_flag       FAIL  IC(h=1)=-0.0064 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_in_ote_flag_177928
+drift_atr_ratio_15   FAIL  IC(h=1)=0.0286 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\drift_atr_ratio_15_177928
+ema_fast_slow        FAIL  IC(h=1)=0.019 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ema_fast_slow_177928
+ema_slope_pct        FAIL  IC(h=1)=0.013 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ema_slope_pct_177928
+dist_from_ema20      PASS  IC(h=1)=0.0571 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dist_from_ema20_177928
+first_breakout_bar_flag FAIL  IC(h=1)=-0.0073 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\first_breakout_bar_flag_177928
+force_index          PASS  IC(h=1)=0.0351 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\force_index_177928
+fvg_gap_size_atr     FAIL  IC(h=1)=0.0103 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\fvg_gap_size_atr_177928
+fvg_gap_size_frac    FAIL  IC(h=1)=-0.0191 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\fvg_gap_size_frac_177928
+is_strong_pivot_break FAIL  IC(h=1)=-0.0168 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\is_strong_pivot_break_177928
+linreg_forecast_atr_ratio FAIL  IC(h=1)=0.0025 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\linreg_forecast_atr_ratio_177928
+local_fvg_pullback_reclaim FAIL  IC(h=1)=0.0206 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\local_fvg_pullback_reclaim_177928
+log_return_1         WARN  IC(h=1)=0.1478 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\log_return_1_177928
+lower_wick_frac      FAIL  IC(h=1)=0.0049 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lower_wick_frac_177928
+lunar_bias_encoded   FAIL  IC(h=1)=0.015 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_bias_encoded_177928
+lunar_phase          FAIL  IC(h=1)=-0.0107 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_phase_177928
+lunar_phase_cos      FAIL  IC(h=1)=0.0084 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\lunar_phase_cos_177928
+macd                 FAIL  IC(h=1)=0.0028 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\macd_177928
+mfi_14               FAIL  IC(h=1)=0.0204 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\mfi_14_177928
+obv_dist             WARN  IC(h=1)=0.0499 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\obv_dist_177928
+oc_change            PASS  IC(h=1)=0.127 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\oc_change_177928
+reg_slope            FAIL  IC(h=1)=0.0052 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\reg_slope_177928
+ret_accel            PASS  IC(h=1)=0.0493 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_accel_177928
+ret_rank             PASS  IC(h=1)=0.1486 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_rank_177928
+ret_zscore           FAIL  IC(h=1)=0.0336 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\ret_zscore_177928
+return_20            WARN  IC(h=1)=0.0307 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_20_177928
+return_5             PASS  IC(h=1)=0.06 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_5_177928
+return_lag_2         FAIL  IC(h=1)=-0.0111 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\return_lag_2_177928
+rolling_breakout_down_flag FAIL  IC(h=1)=-0.0266 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_breakout_down_flag_177928
+rolling_breakout_up_flag FAIL  IC(h=1)=0.014 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_breakout_up_flag_177928
+rolling_return_autocorr_lag1_64 FAIL  IC(h=1)=-0.0229 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rolling_return_autocorr_lag1_64_177928
+rsi_14               WARN  IC(h=1)=0.0488 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\rsi_14_177928
+run_length           PASS  IC(h=1)=0.1032 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\run_length_177928
+semivar_ratio        FAIL  IC(h=1)=-0.0301 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\semivar_ratio_177928
+stoch_k              PASS  IC(h=1)=0.055 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\stoch_k_177928
+structure_bias_state FAIL  IC(h=1)=0.0203 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\structure_bias_state_177928
+trend_state_livermore FAIL  IC(h=1)=0.0184 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\trend_state_livermore_177928
+tsi                  FAIL  IC(h=1)=0.0081 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\tsi_177928
+upper_wick_frac      FAIL  IC(h=1)=-0.0098 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\upper_wick_frac_177928
+volume_ratio         WARN  IC(h=1)=0.0285 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\volume_ratio_177928
+vwap_dist            PASS  IC(h=1)=0.0477 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\vwap_dist_177928
+williams_r           PASS  IC(h=1)=0.055 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\williams_r_177928
+dr_dir               FAIL  IC(h=1)=0.0299 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_dir_177928
+dr_ev_ms             FAIL  IC(h=1)=-0.0082 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_ev_ms_177928
+dr_ev_flip           FAIL  IC(h=1)=0.0021 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_ev_flip_177928
+dr_bars_since_event  FAIL  IC(h=1)=-0.0038 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_bars_since_event_177928
+dr_last_disp         FAIL  IC(h=1)=0.0052 -> <repo>\bench\results\run1\run_feature_lab\fl_runs\dr_last_disp_177928
+done in 10012.3 s -> <repo>\bench\results\run1\run_feature_lab
+2026-10-31 06:34:51 END rc=0
+2026-10-31 06:34:51 START report
+wrote <repo>\bench\results\run1\REPORT.md
+2026-10-31 06:34:55 END rc=0
+2026-10-31 06:34:55 RUN1 DONE

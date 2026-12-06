@@ -1,0 +1,5 @@
+sign_flip_called_frac,n_draws,random_day_mean_median,rule_percentile,arm
+0.035,200,-229.11089129529364,100.0,D1_warm_day
+0.06,200,-215.81009409751925,92.5,D2_weekday_ahead
+0.0,200,248.72802197802204,48.5,D1_first_60_days
+0.01,200,-190.826354679803,86.5,D1_first_365_days

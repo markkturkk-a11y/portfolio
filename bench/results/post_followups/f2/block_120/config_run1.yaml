@@ -1,0 +1,24 @@
+shared:
+  horizons:
+  - 1
+  - 5
+  - 20
+  block: 120
+  alpha: 0.05
+  ic_min: 0.02
+  sign_consistency_min: 0.66
+  max_nan_frac: 0.3
+  redundancy_max: 0.95
+  regime_min: 0.5
+fast:
+  horizons:
+  - 4
+  folds: 3
+  embargo: 24
+  leak_samples: 200
+  permutation_n: 0
+full:
+  folds: 8
+  embargo: 20
+  leak_samples: 5000
+  permutation_n: 5000

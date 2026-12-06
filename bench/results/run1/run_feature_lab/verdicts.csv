@@ -1,0 +1,685 @@
+asset,batch,feature,kind,horizon,verdict,label,ic,p-value,p_exact,fdr_passed,categorical,bh_all,weak,reasons
+SPY,A,aroon_osc,continuous,1,FAIL,FAIL,-0.0164,0.1118,0.11177644710578842,False,False,False,False,IC not significant after FDR
+SPY,A,aroon_osc,continuous,5,FAIL,FAIL,-0.032,0.1337,0.13373253493013973,False,False,False,False,IC not significant after FDR
+SPY,A,aroon_osc,continuous,20,FAIL,FAIL,-0.0707,0.022,0.021956087824351298,False,False,True,False,IC not significant after FDR
+SPY,A,atr_5,continuous,1,PASS,PASS,0.0314,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,atr_5,continuous,5,PASS,PASS,0.0686,0.006,0.005988023952095809,True,False,True,False,
+SPY,A,atr_5,continuous,20,PASS,PASS,0.1032,0.006,0.005988023952095809,True,False,True,False,
+SPY,A,atr_ratio,continuous,1,FAIL,FAIL,0.0174,0.0938,0.09381237524950099,False,False,False,False,IC not significant after FDR
+SPY,A,atr_ratio,continuous,5,FAIL,FAIL,0.0322,0.0818,0.08183632734530938,False,False,False,False,IC not significant after FDR
+SPY,A,atr_ratio,continuous,20,FAIL,FAIL,0.0111,0.5928,0.592814371257485,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_breakout,continuous,1,FAIL,FAIL,-0.0031,0.7186,0.718562874251497,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_breakout,continuous,5,FAIL,FAIL,-0.013,0.4531,0.4530938123752495,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_breakout,continuous,20,FAIL,FAIL,-0.0055,0.8343,0.8343313373253493,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_channel_extreme,continuous,1,PASS,PASS,0.0234,0.016,0.015968063872255488,True,False,True,False,
+SPY,A,bars_since_channel_extreme,continuous,5,FAIL,FAIL,0.0302,0.1098,0.10978043912175649,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_channel_extreme,continuous,20,FAIL,FAIL,0.0531,0.0559,0.05588822355289421,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_confirmed_swing_high,continuous,1,PASS,PASS(weak),-0.0209,0.0279,0.027944111776447105,True,False,False,True,
+SPY,A,bars_since_confirmed_swing_high,continuous,5,PASS,PASS,-0.0466,0.012,0.011976047904191617,True,False,True,False,
+SPY,A,bars_since_confirmed_swing_high,continuous,20,FAIL,FAIL,-0.0225,0.2794,0.27944111776447106,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_confirmed_swing_low,continuous,1,FAIL,FAIL,0.0027,0.7725,0.7724550898203593,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_confirmed_swing_low,continuous,5,FAIL,FAIL,0.0158,0.3253,0.3253493013972056,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_confirmed_swing_low,continuous,20,FAIL,FAIL,-0.0016,0.9281,0.9281437125748503,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_dr_event,continuous,1,FAIL,FAIL,0.0091,0.3433,0.34331337325349304,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_dr_event,continuous,5,FAIL,FAIL,0.0151,0.4511,0.45109780439121755,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_dr_event,continuous,20,FAIL,FAIL,0.0381,0.2535,0.25349301397205587,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_fvg,continuous,1,FAIL,FAIL,0.0094,0.3673,0.36726546906187624,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_fvg,continuous,5,FAIL,FAIL,-0.0,1.0,1.0,False,False,False,False,IC not significant after FDR
+SPY,A,bars_since_fvg,continuous,20,FAIL,FAIL,-0.0096,0.6048,0.6047904191616766,False,False,False,False,IC not significant after FDR
+SPY,A,bb_position,continuous,1,PASS,PASS,-0.0525,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,bb_position,continuous,5,PASS,PASS,-0.073,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,bb_position,continuous,20,PASS,PASS,-0.0718,0.006,0.005988023952095809,True,False,True,False,
+SPY,A,breakout_overshoot_atr,continuous,1,PASS,PASS,-0.0488,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,breakout_overshoot_atr,continuous,5,FAIL,FAIL,-0.0546,0.002,0.001996007984031936,True,False,True,False,IC sign not consistent across folds (0.62)
+SPY,A,breakout_overshoot_atr,continuous,20,PASS,PASS,-0.0702,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,close_loc_bar,continuous,1,PASS,PASS,-0.0475,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,close_loc_bar,continuous,5,PASS,PASS,-0.0505,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,close_loc_bar,continuous,20,PASS,PASS,-0.0457,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,cmf_20,continuous,1,PASS,PASS,-0.0449,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,cmf_20,continuous,5,PASS,PASS,-0.0631,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,cmf_20,continuous,20,FAIL,FAIL,-0.0777,0.024,0.023952095808383235,False,False,False,False,IC not significant after FDR
+SPY,A,consecutive_new_high_count,continuous,1,PASS,PASS,-0.0343,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,consecutive_new_high_count,continuous,5,FAIL,FAIL,-0.0366,0.004,0.003992015968063872,True,False,True,False,IC sign not consistent across folds (0.50)
+SPY,A,consecutive_new_high_count,continuous,20,PASS,PASS,-0.0452,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,consecutive_new_low_count,continuous,1,PASS,PASS,0.0429,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,consecutive_new_low_count,continuous,5,PASS,PASS,0.0489,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,consecutive_new_low_count,continuous,20,PASS,PASS,0.0667,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,displacement_ratio,continuous,1,FAIL,FAIL,0.0142,0.1737,0.17365269461077845,False,False,False,False,IC not significant after FDR
+SPY,A,displacement_ratio,continuous,5,FAIL,FAIL,0.0181,0.3134,0.313373253493014,False,False,False,False,IC not significant after FDR
+SPY,A,displacement_ratio,continuous,20,FAIL,FAIL,0.0319,0.1357,0.13572854291417166,False,False,False,False,IC not significant after FDR
+SPY,A,dist_ema_10,continuous,1,PASS,PASS,-0.0537,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_ema_10,continuous,5,PASS,PASS,-0.0771,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_ema_10,continuous,20,FAIL,FAIL,-0.0438,0.0739,0.07385229540918163,False,False,False,False,IC not significant after FDR
+SPY,A,dist_ema_5,continuous,1,PASS,PASS,-0.048,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_ema_5,continuous,5,PASS,PASS,-0.081,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_ema_5,continuous,20,FAIL,FAIL,-0.0358,0.0739,0.07385229540918163,False,False,False,False,IC not significant after FDR
+SPY,A,dist_hi_20,continuous,1,PASS,PASS,-0.0601,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_hi_20,continuous,5,PASS,PASS,-0.0778,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_hi_20,continuous,20,PASS,PASS,-0.0875,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,dist_last_swing_high_frac,continuous,1,PASS,PASS,0.0543,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_last_swing_high_frac,continuous,5,PASS,PASS,0.0741,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_last_swing_high_frac,continuous,20,FAIL,FAIL,0.069,0.016,0.015968063872255488,False,False,True,False,IC not significant after FDR
+SPY,A,dist_last_swing_low_frac,continuous,1,PASS,PASS,-0.0337,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_last_swing_low_frac,continuous,5,PASS,PASS,-0.0446,0.016,0.015968063872255488,True,False,True,False,
+SPY,A,dist_last_swing_low_frac,continuous,20,FAIL,FAIL,-0.0249,0.3493,0.34930139720558884,False,False,False,False,IC not significant after FDR
+SPY,A,dist_lo_20,continuous,1,PASS,PASS,-0.0302,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,dist_lo_20,continuous,5,FAIL,FAIL,-0.023,0.2395,0.23952095808383234,False,False,False,False,IC not significant after FDR
+SPY,A,dist_lo_20,continuous,20,FAIL,FAIL,0.0042,0.9102,0.9101796407185628,False,False,False,False,IC not significant after FDR
+SPY,A,dist_to_confirmed_swing_high_pips,continuous,1,PASS,PASS,-0.05,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_to_confirmed_swing_high_pips,continuous,5,PASS,PASS,-0.0721,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_to_confirmed_swing_high_pips,continuous,20,FAIL,FAIL,-0.0669,0.016,0.015968063872255488,False,False,True,False,IC not significant after FDR
+SPY,A,dist_to_confirmed_swing_low_pips,continuous,1,PASS,PASS,-0.0302,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_to_confirmed_swing_low_pips,continuous,5,FAIL,FAIL,-0.0363,0.0499,0.0499001996007984,False,False,False,False,IC not significant after FDR
+SPY,A,dist_to_confirmed_swing_low_pips,continuous,20,FAIL,FAIL,-0.0252,0.3653,0.3652694610778443,False,False,False,False,IC not significant after FDR
+SPY,A,donchian_position_pct,continuous,1,PASS,PASS,-0.0553,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,donchian_position_pct,continuous,5,PASS,PASS,-0.0694,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,donchian_position_pct,continuous,20,FAIL,FAIL,-0.0651,0.02,0.01996007984031936,False,False,True,False,IC not significant after FDR
+SPY,A,donchian_squeeze_ratio,continuous,1,FAIL,FAIL,-0.0017,0.8603,0.8602794411177644,False,False,False,False,IC not significant after FDR
+SPY,A,donchian_squeeze_ratio,continuous,5,FAIL,FAIL,0.0164,0.4092,0.4091816367265469,False,False,False,False,IC not significant after FDR
+SPY,A,donchian_squeeze_ratio,continuous,20,FAIL,FAIL,0.0194,0.523,0.5229540918163673,False,False,False,False,IC not significant after FDR
+SPY,A,dr_border_touch_count,continuous,1,FAIL,FAIL,0.0094,0.3333,0.3333333333333333,False,False,False,False,IC not significant after FDR
+SPY,A,dr_border_touch_count,continuous,5,FAIL,FAIL,0.0113,0.6008,0.6007984031936128,False,False,False,False,IC not significant after FDR
+SPY,A,dr_border_touch_count,continuous,20,FAIL,FAIL,0.0304,0.3653,0.3652694610778443,False,False,False,False,IC not significant after FDR
+SPY,A,dr_direction_flag,binary,1,FAIL,FAIL,-0.0055,0.5729,0.5728542914171657,False,False,False,False,IC not significant after FDR
+SPY,A,dr_direction_flag,binary,5,FAIL,FAIL,0.0053,0.8204,0.8203592814371258,False,False,False,False,IC not significant after FDR
+SPY,A,dr_direction_flag,binary,20,FAIL,FAIL,0.0286,0.4052,0.405189620758483,False,False,False,False,IC not significant after FDR
+SPY,A,dr_eq_position,continuous,1,PASS,PASS,-0.0423,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dr_eq_position,continuous,5,PASS,PASS,-0.0481,0.008,0.007984031936127744,True,False,True,False,
+SPY,A,dr_eq_position,continuous,20,FAIL,FAIL,-0.0345,0.2695,0.2694610778443114,False,False,False,False,IC not significant after FDR
+SPY,A,dr_in_ote_flag,binary,1,FAIL,FAIL,-0.0037,0.7086,0.7085828343313373,False,False,False,False,IC not significant after FDR
+SPY,A,dr_in_ote_flag,binary,5,FAIL,FAIL,-0.0106,0.5828,0.5828343313373253,False,False,False,False,IC not significant after FDR
+SPY,A,dr_in_ote_flag,binary,20,FAIL,FAIL,0.0356,0.1657,0.1656686626746507,False,False,False,False,IC not significant after FDR
+SPY,A,drift_atr_ratio_15,continuous,1,PASS,PASS,-0.0479,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,drift_atr_ratio_15,continuous,5,PASS,PASS,-0.0608,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,drift_atr_ratio_15,continuous,20,FAIL,FAIL,-0.0743,0.012,0.011976047904191617,False,False,True,False,IC not significant after FDR
+SPY,A,ema_fast_slow,continuous,1,PASS,PASS,-0.0397,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,ema_fast_slow,continuous,5,PASS,PASS,-0.0499,0.016,0.015968063872255488,True,False,True,False,
+SPY,A,ema_fast_slow,continuous,20,FAIL,FAIL,-0.0561,0.1078,0.10778443113772455,False,False,False,False,IC not significant after FDR
+SPY,A,ema_slope_pct,continuous,1,FAIL,FAIL,-0.0029,0.7365,0.7365269461077845,False,False,False,False,IC not significant after FDR
+SPY,A,ema_slope_pct,continuous,5,FAIL,FAIL,-0.0216,0.2834,0.2834331337325349,False,False,False,False,IC not significant after FDR
+SPY,A,ema_slope_pct,continuous,20,FAIL,FAIL,-0.0264,0.4711,0.47105788423153694,False,False,False,False,IC not significant after FDR
+SPY,A,dist_from_ema20,continuous,1,PASS,PASS,-0.0501,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_from_ema20,continuous,5,PASS,PASS,-0.0675,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,dist_from_ema20,continuous,20,FAIL,FAIL,-0.0542,0.0739,0.07385229540918163,False,False,False,False,IC not significant after FDR
+SPY,A,first_breakout_bar_flag,binary,1,FAIL,FAIL,0.0182,0.0659,0.0658682634730539,False,False,False,False,IC not significant after FDR
+SPY,A,first_breakout_bar_flag,binary,5,FAIL,FAIL,0.0191,0.1277,0.1277445109780439,False,False,False,False,IC not significant after FDR
+SPY,A,first_breakout_bar_flag,binary,20,FAIL,FAIL,0.0104,0.4531,0.4530938123752495,False,False,False,False,IC not significant after FDR
+SPY,A,force_index,continuous,1,PASS,PASS,-0.0386,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,force_index,continuous,5,FAIL,FAIL,-0.0604,0.002,0.001996007984031936,True,False,True,False,IC sign not consistent across folds (0.62)
+SPY,A,force_index,continuous,20,FAIL,FAIL,-0.0406,0.1577,0.15768463073852296,False,False,False,False,IC not significant after FDR
+SPY,A,fvg_gap_size_atr,continuous,1,PASS,PASS,-0.0364,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,fvg_gap_size_atr,continuous,5,FAIL,FAIL,-0.0393,0.008,0.007984031936127744,True,False,True,False,IC sign not consistent across folds (0.62)
+SPY,A,fvg_gap_size_atr,continuous,20,FAIL,FAIL,-0.0262,0.0439,0.043912175648702596,False,False,False,False,IC not significant after FDR
+SPY,A,fvg_gap_size_frac,continuous,1,PASS,PASS,-0.0465,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,fvg_gap_size_frac,continuous,5,PASS,PASS,-0.0563,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,fvg_gap_size_frac,continuous,20,FAIL,FAIL,-0.0302,0.1896,0.18962075848303392,False,False,False,False,IC not significant after FDR
+SPY,A,is_strong_pivot_break,binary,1,FAIL,FAIL,-0.0051,0.6188,0.6187624750499002,False,False,False,False,IC not significant after FDR
+SPY,A,is_strong_pivot_break,binary,5,FAIL,FAIL,-0.0039,0.8523,0.8522954091816367,False,False,False,False,IC not significant after FDR
+SPY,A,is_strong_pivot_break,binary,20,FAIL,FAIL,0.0039,0.9082,0.908183632734531,False,False,False,False,IC not significant after FDR
+SPY,A,linreg_forecast_atr_ratio,continuous,1,PASS,PASS,-0.03,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,linreg_forecast_atr_ratio,continuous,5,FAIL,FAIL,-0.0366,0.0918,0.09181636726546906,False,False,False,False,IC not significant after FDR
+SPY,A,linreg_forecast_atr_ratio,continuous,20,FAIL,FAIL,-0.0735,0.022,0.021956087824351298,False,False,True,False,IC not significant after FDR
+SPY,A,local_fvg_pullback_reclaim,binary,1,FAIL,FAIL,-0.0002,0.978,0.9780439121756487,False,False,False,False,IC not significant after FDR
+SPY,A,local_fvg_pullback_reclaim,binary,5,FAIL,FAIL,0.0037,0.7485,0.7485029940119761,False,False,False,False,IC not significant after FDR
+SPY,A,local_fvg_pullback_reclaim,binary,20,FAIL,FAIL,0.0038,0.7525,0.7524950099800399,False,False,False,False,IC not significant after FDR
+SPY,A,log_return_1,continuous,1,WARN,WARN,-0.0359,0.002,0.001996007984031936,True,False,True,False,redundant with reference set (|corr|=1.00)
+SPY,A,log_return_1,continuous,5,FAIL,FAIL,-0.0493,0.002,0.001996007984031936,True,False,True,False,IC sign not consistent across folds (0.62)
+SPY,A,log_return_1,continuous,20,WARN,WARN,-0.0293,0.004,0.003992015968063872,True,False,True,False,redundant with reference set (|corr|=1.00)
+SPY,A,lower_wick_frac,continuous,1,FAIL,FAIL,-0.0211,0.0659,0.0658682634730539,False,False,False,False,IC not significant after FDR
+SPY,A,lower_wick_frac,continuous,5,FAIL,FAIL,-0.0163,0.1557,0.15568862275449102,False,False,False,False,IC not significant after FDR
+SPY,A,lower_wick_frac,continuous,20,FAIL,FAIL,-0.0122,0.2595,0.25948103792415167,False,False,False,False,IC not significant after FDR
+SPY,A,lunar_bias_encoded,categorical,1,FAIL,FAIL,0.007,0.8044,0.8043912175648703,False,True,False,False,IC not significant after FDR
+SPY,A,lunar_bias_encoded,categorical,5,FAIL,FAIL,0.0203,0.4691,0.469061876247505,False,True,False,False,IC not significant after FDR
+SPY,A,lunar_bias_encoded,categorical,20,FAIL,FAIL,0.0174,0.3892,0.38922155688622756,False,True,False,False,IC not significant after FDR
+SPY,A,lunar_phase,continuous,1,FAIL,FAIL,0.0138,0.2136,0.21357285429141717,False,False,False,False,IC not significant after FDR
+SPY,A,lunar_phase,continuous,5,FAIL,FAIL,0.0317,0.0818,0.08183632734530938,False,False,False,False,IC not significant after FDR
+SPY,A,lunar_phase,continuous,20,FAIL,FAIL,-0.0128,0.3673,0.36726546906187624,False,False,False,False,IC not significant after FDR
+SPY,A,lunar_phase_cos,continuous,1,FAIL,FAIL,0.005,0.6108,0.6107784431137725,False,False,False,False,IC not significant after FDR
+SPY,A,lunar_phase_cos,continuous,5,FAIL,FAIL,-0.0071,0.7146,0.7145708582834331,False,False,False,False,IC not significant after FDR
+SPY,A,lunar_phase_cos,continuous,20,FAIL,FAIL,0.0076,0.5948,0.5948103792415169,False,False,False,False,IC not significant after FDR
+SPY,A,macd,continuous,1,PASS,PASS,-0.0239,0.006,0.005988023952095809,True,False,True,False,
+SPY,A,macd,continuous,5,FAIL,FAIL,-0.0406,0.0439,0.043912175648702596,False,False,False,False,IC not significant after FDR
+SPY,A,macd,continuous,20,FAIL,FAIL,-0.0722,0.0419,0.041916167664670656,False,False,False,False,IC not significant after FDR
+SPY,A,mfi_14,continuous,1,PASS,PASS,-0.0439,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,mfi_14,continuous,5,PASS,PASS,-0.0542,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,mfi_14,continuous,20,FAIL,FAIL,-0.0664,0.0279,0.027944111776447105,False,False,False,False,IC not significant after FDR
+SPY,A,obv_dist,continuous,1,PASS,PASS,-0.0485,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,obv_dist,continuous,5,PASS,PASS,-0.0775,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,obv_dist,continuous,20,PASS,PASS,-0.0966,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,oc_change,continuous,1,PASS,PASS,-0.0332,0.006,0.005988023952095809,True,False,True,False,
+SPY,A,oc_change,continuous,5,FAIL,FAIL,-0.0466,0.002,0.001996007984031936,True,False,True,False,IC sign not consistent across folds (0.62)
+SPY,A,oc_change,continuous,20,PASS,PASS,-0.0373,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,reg_slope,continuous,1,PASS,PASS,-0.0274,0.006,0.005988023952095809,True,False,True,False,
+SPY,A,reg_slope,continuous,5,FAIL,FAIL,-0.0297,0.1657,0.1656686626746507,False,False,False,False,IC not significant after FDR
+SPY,A,reg_slope,continuous,20,FAIL,FAIL,-0.0603,0.0419,0.041916167664670656,False,False,False,False,IC not significant after FDR
+SPY,A,ret_accel,continuous,1,PASS,PASS,-0.0311,0.012,0.011976047904191617,True,False,True,False,
+SPY,A,ret_accel,continuous,5,PASS,PASS,-0.0817,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,ret_accel,continuous,20,FAIL,FAIL,-0.0316,0.01,0.00998003992015968,False,False,True,False,IC not significant after FDR
+SPY,A,ret_rank,continuous,1,PASS,PASS,-0.0329,0.006,0.005988023952095809,True,False,True,False,
+SPY,A,ret_rank,continuous,5,FAIL,FAIL,-0.0439,0.002,0.001996007984031936,True,False,True,False,IC sign not consistent across folds (0.62)
+SPY,A,ret_rank,continuous,20,FAIL,FAIL,-0.0265,0.002,0.001996007984031936,True,False,True,False,IC sign not consistent across folds (0.62)
+SPY,A,ret_zscore,continuous,1,PASS,PASS,-0.055,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,ret_zscore,continuous,5,PASS,PASS,-0.0638,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,ret_zscore,continuous,20,FAIL,FAIL,-0.0539,0.0499,0.0499001996007984,False,False,False,False,IC not significant after FDR
+SPY,A,return_20,continuous,1,PASS,PASS,-0.0291,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,return_20,continuous,5,FAIL,FAIL,-0.0418,0.0399,0.03992015968063872,False,False,False,False,IC not significant after FDR
+SPY,A,return_20,continuous,20,FAIL,FAIL,-0.0681,0.0299,0.029940119760479042,False,False,False,False,IC not significant after FDR
+SPY,A,return_5,continuous,1,PASS,PASS,-0.0524,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,return_5,continuous,5,PASS,PASS,-0.0923,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,return_5,continuous,20,FAIL,FAIL,-0.0413,0.0479,0.04790419161676647,False,False,False,False,IC not significant after FDR
+SPY,A,return_lag_2,continuous,1,PASS,PASS(weak),-0.0256,0.0279,0.027944111776447105,True,False,False,True,
+SPY,A,return_lag_2,continuous,5,FAIL,FAIL,-0.0414,0.002,0.001996007984031936,True,False,True,False,IC sign not consistent across folds (0.50)
+SPY,A,return_lag_2,continuous,20,FAIL,FAIL,-0.019,0.0599,0.059880239520958084,False,False,False,False,IC not significant after FDR
+SPY,A,rolling_breakout_down_flag,binary,1,PASS,PASS,0.0492,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,rolling_breakout_down_flag,binary,5,PASS,PASS,0.0591,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,rolling_breakout_down_flag,binary,20,PASS,PASS,0.0629,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,rolling_breakout_up_flag,binary,1,FAIL,FAIL,-0.0112,0.2894,0.2894211576846307,False,False,False,False,IC not significant after FDR
+SPY,A,rolling_breakout_up_flag,binary,5,FAIL,FAIL,-0.0167,0.2016,0.20159680638722555,False,False,False,False,IC not significant after FDR
+SPY,A,rolling_breakout_up_flag,binary,20,FAIL,FAIL,-0.0292,0.0719,0.0718562874251497,False,False,False,False,IC not significant after FDR
+SPY,A,rolling_return_autocorr_lag1_64,continuous,1,FAIL,FAIL,-0.0011,0.9142,0.9141716566866267,False,False,False,False,IC not significant after FDR
+SPY,A,rolling_return_autocorr_lag1_64,continuous,5,FAIL,FAIL,-0.0019,0.9142,0.9141716566866267,False,False,False,False,IC not significant after FDR
+SPY,A,rolling_return_autocorr_lag1_64,continuous,20,FAIL,FAIL,-0.0225,0.505,0.5049900199600799,False,False,False,False,IC not significant after FDR
+SPY,A,rsi_14,continuous,1,PASS,PASS,-0.0551,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,rsi_14,continuous,5,PASS,PASS,-0.0804,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,rsi_14,continuous,20,FAIL,FAIL,-0.0818,0.016,0.015968063872255488,False,False,True,False,IC not significant after FDR
+SPY,A,run_length,continuous,1,PASS,PASS,-0.0442,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,run_length,continuous,5,PASS,PASS,-0.0536,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,run_length,continuous,20,FAIL,FAIL,-0.0435,0.006,0.005988023952095809,True,False,True,False,IC sign not consistent across folds (0.50)
+SPY,A,semivar_ratio,continuous,1,PASS,PASS,0.0273,0.004,0.003992015968063872,True,False,True,False,
+SPY,A,semivar_ratio,continuous,5,FAIL,FAIL,0.0414,0.0299,0.029940119760479042,False,False,False,False,IC not significant after FDR
+SPY,A,semivar_ratio,continuous,20,FAIL,FAIL,0.0652,0.0359,0.03592814371257485,False,False,False,False,IC not significant after FDR
+SPY,A,stoch_k,continuous,1,PASS,PASS,-0.0614,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,stoch_k,continuous,5,PASS,PASS,-0.0764,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,stoch_k,continuous,20,FAIL,FAIL,-0.0552,0.0419,0.041916167664670656,False,False,False,False,IC not significant after FDR
+SPY,A,structure_bias_state,categorical,1,FAIL,FAIL,0.0177,0.1836,0.18363273453093812,False,True,False,False,IC not significant after FDR
+SPY,A,structure_bias_state,categorical,5,FAIL,FAIL,0.0327,0.2355,0.23552894211576847,False,True,False,False,IC not significant after FDR
+SPY,A,structure_bias_state,categorical,20,FAIL,FAIL,0.0079,0.9501,0.9500998003992016,False,True,False,False,IC not significant after FDR
+SPY,A,trend_state_livermore,categorical,1,FAIL,FAIL,0.0184,0.1517,0.15169660678642716,False,True,False,False,IC not significant after FDR
+SPY,A,trend_state_livermore,categorical,5,FAIL,FAIL,0.0274,0.3892,0.38922155688622756,False,True,False,False,IC not significant after FDR
+SPY,A,trend_state_livermore,categorical,20,FAIL,FAIL,0.0216,0.7445,0.7445109780439122,False,True,False,False,IC not significant after FDR
+SPY,A,tsi,continuous,1,PASS,PASS,-0.0303,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,tsi,continuous,5,PASS,PASS,-0.0511,0.02,0.01996007984031936,True,False,True,False,
+SPY,A,tsi,continuous,20,FAIL,FAIL,-0.0857,0.024,0.023952095808383235,False,False,False,False,IC not significant after FDR
+SPY,A,upper_wick_frac,continuous,1,FAIL,FAIL,0.0263,0.022,0.021956087824351298,True,False,True,False,IC sign not consistent across folds (0.62)
+SPY,A,upper_wick_frac,continuous,5,FAIL,FAIL,0.0113,0.2635,0.2634730538922156,False,False,False,False,IC not significant after FDR
+SPY,A,upper_wick_frac,continuous,20,FAIL,FAIL,0.0213,0.0579,0.05788423153692615,False,False,False,False,IC not significant after FDR
+SPY,A,volume_ratio,continuous,1,PASS,PASS,0.0248,0.014,0.013972055888223553,True,False,True,False,
+SPY,A,volume_ratio,continuous,5,FAIL,FAIL,0.0071,0.6267,0.626746506986028,False,False,False,False,IC not significant after FDR
+SPY,A,volume_ratio,continuous,20,FAIL,FAIL,0.0101,0.5709,0.5708582834331337,False,False,False,False,IC not significant after FDR
+SPY,A,vwap_dist,continuous,1,PASS,PASS,-0.0486,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,vwap_dist,continuous,5,PASS,PASS,-0.0597,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,vwap_dist,continuous,20,FAIL,FAIL,-0.047,0.0958,0.09580838323353294,False,False,False,False,IC not significant after FDR
+SPY,A,williams_r,continuous,1,PASS,PASS,-0.0614,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,williams_r,continuous,5,PASS,PASS,-0.0764,0.002,0.001996007984031936,True,False,True,False,
+SPY,A,williams_r,continuous,20,FAIL,FAIL,-0.0552,0.0419,0.041916167664670656,False,False,False,False,IC not significant after FDR
+SPY,B,dr_dir,categorical,1,FAIL,FAIL,0.0104,0.493,0.4930139720558882,False,True,False,False,IC not significant after FDR
+SPY,B,dr_dir,categorical,5,FAIL,FAIL,0.028,0.3313,0.3313373253493014,False,True,False,False,IC not significant after FDR
+SPY,B,dr_dir,categorical,20,FAIL,FAIL,0.047,0.2894,0.2894211576846307,False,True,False,False,IC not significant after FDR
+SPY,B,dr_ev_ms,binary,1,FAIL,FAIL,0.0186,0.0758,0.07584830339321358,False,False,False,False,IC not significant after FDR
+SPY,B,dr_ev_ms,binary,5,FAIL,FAIL,0.0003,0.9681,0.9680638722554891,False,False,False,False,IC not significant after FDR
+SPY,B,dr_ev_ms,binary,20,FAIL,FAIL,0.0087,0.3653,0.3652694610778443,False,False,False,False,IC not significant after FDR
+SPY,B,dr_ev_flip,binary,1,FAIL,FAIL,0.0162,0.1357,0.13572854291417166,False,False,False,False,IC not significant after FDR
+SPY,B,dr_ev_flip,binary,5,FAIL,FAIL,0.0152,0.1417,0.14171656686626746,False,False,False,False,IC not significant after FDR
+SPY,B,dr_ev_flip,binary,20,FAIL,FAIL,-0.0157,0.1517,0.15169660678642716,False,False,False,False,IC not significant after FDR
+SPY,B,dr_bars_since_event,continuous,1,FAIL,FAIL,-0.0029,0.8044,0.8043912175648703,False,False,False,False,IC not significant after FDR
+SPY,B,dr_bars_since_event,continuous,5,FAIL,FAIL,0.0032,0.8623,0.8622754491017964,False,False,False,False,IC not significant after FDR
+SPY,B,dr_bars_since_event,continuous,20,FAIL,FAIL,0.0314,0.3034,0.3033932135728543,False,False,False,False,IC not significant after FDR
+SPY,B,dr_last_disp,binary,1,FAIL,FAIL,0.0004,0.9681,0.9680638722554891,False,False,False,False,IC not significant after FDR
+SPY,B,dr_last_disp,binary,5,FAIL,FAIL,0.0036,0.8503,0.8502994011976048,False,False,False,False,IC not significant after FDR
+SPY,B,dr_last_disp,binary,20,FAIL,FAIL,0.028,0.4112,0.4111776447105788,False,False,False,False,IC not significant after FDR
+QQQ,A,aroon_osc,continuous,1,FAIL,FAIL,0.005,0.6886,0.688622754491018,False,False,False,False,IC not significant after FDR
+QQQ,A,aroon_osc,continuous,5,FAIL,FAIL,-0.0165,0.5349,0.5349301397205589,False,False,False,False,IC not significant after FDR
+QQQ,A,aroon_osc,continuous,20,FAIL,FAIL,-0.0204,0.6048,0.6047904191616766,False,False,False,False,IC not significant after FDR
+QQQ,A,atr_5,continuous,1,FAIL,FAIL,0.0134,0.2255,0.22554890219560877,False,False,False,False,IC not significant after FDR
+QQQ,A,atr_5,continuous,5,FAIL,FAIL,0.0186,0.4571,0.45708582834331335,False,False,False,False,IC not significant after FDR
+QQQ,A,atr_5,continuous,20,FAIL,FAIL,0.0112,0.7625,0.7624750499001997,False,False,False,False,IC not significant after FDR
+QQQ,A,atr_ratio,continuous,1,FAIL,FAIL,0.0212,0.0659,0.0658682634730539,False,False,False,False,IC not significant after FDR
+QQQ,A,atr_ratio,continuous,5,FAIL,FAIL,0.0404,0.0479,0.04790419161676647,False,False,False,False,IC not significant after FDR
+QQQ,A,atr_ratio,continuous,20,FAIL,FAIL,0.0017,0.9601,0.9600798403193613,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_breakout,continuous,1,FAIL,FAIL,-0.0036,0.7745,0.7744510978043913,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_breakout,continuous,5,FAIL,FAIL,-0.0204,0.3313,0.3313373253493014,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_breakout,continuous,20,FAIL,FAIL,-0.0106,0.7086,0.7085828343313373,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_channel_extreme,continuous,1,FAIL,FAIL,0.0069,0.495,0.49500998003992014,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_channel_extreme,continuous,5,FAIL,FAIL,0.0194,0.4032,0.4031936127744511,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_channel_extreme,continuous,20,FAIL,FAIL,0.0154,0.6248,0.624750499001996,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_confirmed_swing_high,continuous,1,FAIL,FAIL,-0.0148,0.1956,0.19560878243512975,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_confirmed_swing_high,continuous,5,FAIL,FAIL,-0.0327,0.1038,0.10379241516966067,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_confirmed_swing_high,continuous,20,FAIL,FAIL,-0.0184,0.4391,0.43912175648702595,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_confirmed_swing_low,continuous,1,FAIL,FAIL,-0.0032,0.8204,0.8203592814371258,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_confirmed_swing_low,continuous,5,FAIL,FAIL,-0.0027,0.8762,0.8762475049900199,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_confirmed_swing_low,continuous,20,FAIL,FAIL,-0.0107,0.6287,0.6287425149700598,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_dr_event,continuous,1,FAIL,FAIL,-0.0052,0.5988,0.5988023952095808,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_dr_event,continuous,5,FAIL,FAIL,-0.0152,0.5349,0.5349301397205589,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_dr_event,continuous,20,FAIL,FAIL,-0.042,0.2555,0.2554890219560878,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_fvg,continuous,1,FAIL,FAIL,-0.0038,0.7465,0.7465069860279441,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_fvg,continuous,5,FAIL,FAIL,-0.0255,0.1537,0.1536926147704591,False,False,False,False,IC not significant after FDR
+QQQ,A,bars_since_fvg,continuous,20,FAIL,FAIL,-0.0099,0.6228,0.6227544910179641,False,False,False,False,IC not significant after FDR
+QQQ,A,bb_position,continuous,1,FAIL,FAIL,-0.0189,0.0938,0.09381237524950099,False,False,False,False,IC not significant after FDR
+QQQ,A,bb_position,continuous,5,FAIL,FAIL,-0.0376,0.0758,0.07584830339321358,False,False,False,False,IC not significant after FDR
+QQQ,A,bb_position,continuous,20,FAIL,FAIL,-0.0324,0.3054,0.30538922155688625,False,False,False,False,IC not significant after FDR
+QQQ,A,breakout_overshoot_atr,continuous,1,FAIL,FAIL,-0.011,0.3373,0.3373253493013972,False,False,False,False,IC not significant after FDR
+QQQ,A,breakout_overshoot_atr,continuous,5,FAIL,FAIL,-0.0362,0.0279,0.027944111776447105,False,False,False,False,IC not significant after FDR
+QQQ,A,breakout_overshoot_atr,continuous,20,FAIL,FAIL,-0.0329,0.1078,0.10778443113772455,False,False,False,False,IC not significant after FDR
+QQQ,A,close_loc_bar,continuous,1,PASS,PASS(weak),-0.047,0.002,0.001996007984031936,True,False,False,True,
+QQQ,A,close_loc_bar,continuous,5,PASS,PASS(weak),-0.0365,0.002,0.001996007984031936,True,False,False,True,
+QQQ,A,close_loc_bar,continuous,20,FAIL,FAIL,-0.0349,0.012,0.011976047904191617,False,False,False,False,IC not significant after FDR
+QQQ,A,cmf_20,continuous,1,FAIL,FAIL,-0.027,0.016,0.015968063872255488,False,False,False,False,IC not significant after FDR
+QQQ,A,cmf_20,continuous,5,FAIL,FAIL,-0.0394,0.1078,0.10778443113772455,False,False,False,False,IC not significant after FDR
+QQQ,A,cmf_20,continuous,20,FAIL,FAIL,-0.0386,0.3333,0.3333333333333333,False,False,False,False,IC not significant after FDR
+QQQ,A,consecutive_new_high_count,continuous,1,FAIL,FAIL,-0.0036,0.7385,0.7385229540918163,False,False,False,False,IC not significant after FDR
+QQQ,A,consecutive_new_high_count,continuous,5,FAIL,FAIL,-0.0194,0.2495,0.249500998003992,False,False,False,False,IC not significant after FDR
+QQQ,A,consecutive_new_high_count,continuous,20,FAIL,FAIL,-0.0139,0.483,0.48303393213572854,False,False,False,False,IC not significant after FDR
+QQQ,A,consecutive_new_low_count,continuous,1,FAIL,FAIL,0.0157,0.1737,0.17365269461077845,False,False,False,False,IC not significant after FDR
+QQQ,A,consecutive_new_low_count,continuous,5,FAIL,FAIL,0.039,0.018,0.017964071856287425,False,False,False,False,IC not significant after FDR
+QQQ,A,consecutive_new_low_count,continuous,20,FAIL,FAIL,0.0403,0.0299,0.029940119760479042,False,False,False,False,IC not significant after FDR
+QQQ,A,displacement_ratio,continuous,1,FAIL,FAIL,0.027,0.022,0.021956087824351298,False,False,False,False,IC not significant after FDR
+QQQ,A,displacement_ratio,continuous,5,FAIL,FAIL,0.0298,0.1178,0.11776447105788423,False,False,False,False,IC not significant after FDR
+QQQ,A,displacement_ratio,continuous,20,FAIL,FAIL,0.0505,0.0379,0.03792415169660679,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_ema_10,continuous,1,FAIL,FAIL,-0.0204,0.0918,0.09181636726546906,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_ema_10,continuous,5,FAIL,FAIL,-0.0345,0.1058,0.10578842315369262,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_ema_10,continuous,20,FAIL,FAIL,-0.0093,0.7485,0.7485029940119761,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_ema_5,continuous,1,FAIL,FAIL,-0.0282,0.0259,0.02594810379241517,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_ema_5,continuous,5,FAIL,FAIL,-0.0453,0.0259,0.02594810379241517,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_ema_5,continuous,20,FAIL,FAIL,-0.0121,0.5669,0.5668662674650699,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_hi_20,continuous,1,FAIL,FAIL,-0.0262,0.0259,0.02594810379241517,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_hi_20,continuous,5,FAIL,FAIL,-0.0312,0.1637,0.16367265469061876,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_hi_20,continuous,20,FAIL,FAIL,-0.0164,0.6248,0.624750499001996,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_last_swing_high_frac,continuous,1,FAIL,FAIL,0.0184,0.0918,0.09181636726546906,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_last_swing_high_frac,continuous,5,FAIL,FAIL,0.0297,0.1916,0.19161676646706588,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_last_swing_high_frac,continuous,20,FAIL,FAIL,-0.0062,0.8603,0.8602794411177644,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_last_swing_low_frac,continuous,1,FAIL,FAIL,-0.0243,0.0259,0.02594810379241517,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_last_swing_low_frac,continuous,5,FAIL,FAIL,-0.0466,0.0459,0.04590818363273453,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_last_swing_low_frac,continuous,20,FAIL,FAIL,-0.0249,0.3912,0.3912175648702595,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_lo_20,continuous,1,FAIL,FAIL,-0.0217,0.0459,0.04590818363273453,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_lo_20,continuous,5,FAIL,FAIL,-0.0307,0.1677,0.16766467065868262,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_lo_20,continuous,20,FAIL,FAIL,-0.023,0.503,0.5029940119760479,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_to_confirmed_swing_high_pips,continuous,1,FAIL,FAIL,-0.0187,0.0878,0.08782435129740519,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_to_confirmed_swing_high_pips,continuous,5,FAIL,FAIL,-0.0369,0.1038,0.10379241516966067,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_to_confirmed_swing_high_pips,continuous,20,FAIL,FAIL,-0.0073,0.8044,0.8043912175648703,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_to_confirmed_swing_low_pips,continuous,1,FAIL,FAIL,-0.0135,0.2176,0.21756487025948104,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_to_confirmed_swing_low_pips,continuous,5,FAIL,FAIL,-0.0228,0.3194,0.3193612774451098,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_to_confirmed_swing_low_pips,continuous,20,FAIL,FAIL,-0.0039,0.9222,0.9221556886227545,False,False,False,False,IC not significant after FDR
+QQQ,A,donchian_position_pct,continuous,1,FAIL,FAIL,-0.0188,0.0938,0.09381237524950099,False,False,False,False,IC not significant after FDR
+QQQ,A,donchian_position_pct,continuous,5,FAIL,FAIL,-0.0359,0.0938,0.09381237524950099,False,False,False,False,IC not significant after FDR
+QQQ,A,donchian_position_pct,continuous,20,FAIL,FAIL,-0.023,0.481,0.4810379241516966,False,False,False,False,IC not significant after FDR
+QQQ,A,donchian_squeeze_ratio,continuous,1,FAIL,FAIL,0.0089,0.3832,0.38323353293413176,False,False,False,False,IC not significant after FDR
+QQQ,A,donchian_squeeze_ratio,continuous,5,FAIL,FAIL,0.0202,0.3493,0.34930139720558884,False,False,False,False,IC not significant after FDR
+QQQ,A,donchian_squeeze_ratio,continuous,20,FAIL,FAIL,-0.0009,0.976,0.9760479041916168,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_border_touch_count,continuous,1,FAIL,FAIL,-0.002,0.8743,0.874251497005988,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_border_touch_count,continuous,5,FAIL,FAIL,-0.0053,0.8443,0.844311377245509,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_border_touch_count,continuous,20,FAIL,FAIL,0.0038,0.9062,0.906187624750499,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_direction_flag,binary,1,FAIL,FAIL,-0.0113,0.3313,0.3313373253493014,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_direction_flag,binary,5,FAIL,FAIL,-0.0082,0.7246,0.7245508982035929,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_direction_flag,binary,20,FAIL,FAIL,-0.013,0.7705,0.7704590818363274,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_eq_position,continuous,1,PASS,PASS(weak),-0.0344,0.004,0.003992015968063872,True,False,False,True,
+QQQ,A,dr_eq_position,continuous,5,FAIL,FAIL,-0.0544,0.012,0.011976047904191617,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_eq_position,continuous,20,FAIL,FAIL,-0.0223,0.5529,0.5528942115768463,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_in_ote_flag,binary,1,FAIL,FAIL,-0.0098,0.3693,0.36926147704590817,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_in_ote_flag,binary,5,FAIL,FAIL,-0.0261,0.2156,0.2155688622754491,False,False,False,False,IC not significant after FDR
+QQQ,A,dr_in_ote_flag,binary,20,FAIL,FAIL,-0.0092,0.7904,0.7904191616766467,False,False,False,False,IC not significant after FDR
+QQQ,A,drift_atr_ratio_15,continuous,1,FAIL,FAIL,-0.0223,0.0459,0.04590818363273453,False,False,False,False,IC not significant after FDR
+QQQ,A,drift_atr_ratio_15,continuous,5,FAIL,FAIL,-0.0273,0.2076,0.20758483033932135,False,False,False,False,IC not significant after FDR
+QQQ,A,drift_atr_ratio_15,continuous,20,FAIL,FAIL,-0.0272,0.4511,0.45109780439121755,False,False,False,False,IC not significant after FDR
+QQQ,A,ema_fast_slow,continuous,1,FAIL,FAIL,-0.0048,0.7265,0.7265469061876247,False,False,False,False,IC not significant after FDR
+QQQ,A,ema_fast_slow,continuous,5,FAIL,FAIL,-0.0156,0.505,0.5049900199600799,False,False,False,False,IC not significant after FDR
+QQQ,A,ema_fast_slow,continuous,20,FAIL,FAIL,-0.0095,0.7924,0.7924151696606786,False,False,False,False,IC not significant after FDR
+QQQ,A,ema_slope_pct,continuous,1,FAIL,FAIL,0.0096,0.3872,0.3872255489021956,False,False,False,False,IC not significant after FDR
+QQQ,A,ema_slope_pct,continuous,5,FAIL,FAIL,-0.0015,0.9641,0.9640718562874252,False,False,False,False,IC not significant after FDR
+QQQ,A,ema_slope_pct,continuous,20,FAIL,FAIL,0.0006,0.9741,0.9740518962075848,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_from_ema20,continuous,1,FAIL,FAIL,-0.0108,0.3812,0.3812375249500998,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_from_ema20,continuous,5,FAIL,FAIL,-0.0225,0.3553,0.35528942115768464,False,False,False,False,IC not significant after FDR
+QQQ,A,dist_from_ema20,continuous,20,FAIL,FAIL,-0.0085,0.8104,0.810379241516966,False,False,False,False,IC not significant after FDR
+QQQ,A,first_breakout_bar_flag,binary,1,FAIL,FAIL,0.0236,0.0539,0.05389221556886228,False,False,False,False,IC not significant after FDR
+QQQ,A,first_breakout_bar_flag,binary,5,FAIL,FAIL,0.0198,0.1956,0.19560878243512975,False,False,False,False,IC not significant after FDR
+QQQ,A,first_breakout_bar_flag,binary,20,FAIL,FAIL,0.0201,0.2315,0.2315369261477046,False,False,False,False,IC not significant after FDR
+QQQ,A,force_index,continuous,1,FAIL,FAIL,-0.0189,0.1297,0.12974051896207583,False,False,False,False,IC not significant after FDR
+QQQ,A,force_index,continuous,5,FAIL,FAIL,-0.0256,0.2375,0.2375249500998004,False,False,False,False,IC not significant after FDR
+QQQ,A,force_index,continuous,20,FAIL,FAIL,-0.0053,0.8543,0.8542914171656687,False,False,False,False,IC not significant after FDR
+QQQ,A,fvg_gap_size_atr,continuous,1,FAIL,FAIL,-0.0127,0.3054,0.30538922155688625,False,False,False,False,IC not significant after FDR
+QQQ,A,fvg_gap_size_atr,continuous,5,FAIL,FAIL,-0.0211,0.1677,0.16766467065868262,False,False,False,False,IC not significant after FDR
+QQQ,A,fvg_gap_size_atr,continuous,20,FAIL,FAIL,-0.0118,0.4232,0.4231536926147705,False,False,False,False,IC not significant after FDR
+QQQ,A,fvg_gap_size_frac,continuous,1,FAIL,FAIL,-0.0049,0.6747,0.6746506986027944,False,False,False,False,IC not significant after FDR
+QQQ,A,fvg_gap_size_frac,continuous,5,FAIL,FAIL,-0.0226,0.2455,0.24550898203592814,False,False,False,False,IC not significant after FDR
+QQQ,A,fvg_gap_size_frac,continuous,20,FAIL,FAIL,-0.0016,0.9321,0.9321357285429142,False,False,False,False,IC not significant after FDR
+QQQ,A,is_strong_pivot_break,binary,1,FAIL,FAIL,-0.0085,0.4451,0.44510978043912175,False,False,False,False,IC not significant after FDR
+QQQ,A,is_strong_pivot_break,binary,5,FAIL,FAIL,-0.026,0.2435,0.2435129740518962,False,False,False,False,IC not significant after FDR
+QQQ,A,is_strong_pivot_break,binary,20,FAIL,FAIL,0.0016,0.9441,0.9441117764471058,False,False,False,False,IC not significant after FDR
+QQQ,A,linreg_forecast_atr_ratio,continuous,1,FAIL,FAIL,-0.009,0.3832,0.38323353293413176,False,False,False,False,IC not significant after FDR
+QQQ,A,linreg_forecast_atr_ratio,continuous,5,FAIL,FAIL,-0.0109,0.6327,0.6327345309381237,False,False,False,False,IC not significant after FDR
+QQQ,A,linreg_forecast_atr_ratio,continuous,20,FAIL,FAIL,-0.0247,0.491,0.49101796407185627,False,False,False,False,IC not significant after FDR
+QQQ,A,local_fvg_pullback_reclaim,binary,1,FAIL,FAIL,0.0058,0.6367,0.6367265469061876,False,False,False,False,IC not significant after FDR
+QQQ,A,local_fvg_pullback_reclaim,binary,5,FAIL,FAIL,0.0153,0.2076,0.20758483033932135,False,False,False,False,IC not significant after FDR
+QQQ,A,local_fvg_pullback_reclaim,binary,20,FAIL,FAIL,0.0108,0.4232,0.4231536926147705,False,False,False,False,IC not significant after FDR
+QQQ,A,log_return_1,continuous,1,FAIL,FAIL,-0.0237,0.0599,0.059880239520958084,False,False,False,False,IC not significant after FDR
+QQQ,A,log_return_1,continuous,5,FAIL,FAIL,-0.0353,0.006,0.005988023952095809,False,False,False,False,IC not significant after FDR
+QQQ,A,log_return_1,continuous,20,FAIL,FAIL,-0.0135,0.1876,0.18762475049900199,False,False,False,False,IC not significant after FDR
+QQQ,A,lower_wick_frac,continuous,1,FAIL,FAIL,-0.0333,0.008,0.007984031936127744,False,False,False,False,IC not significant after FDR
+QQQ,A,lower_wick_frac,continuous,5,FAIL,FAIL,-0.0348,0.006,0.005988023952095809,False,False,False,False,IC not significant after FDR
+QQQ,A,lower_wick_frac,continuous,20,FAIL,FAIL,-0.0132,0.2754,0.2754491017964072,False,False,False,False,IC not significant after FDR
+QQQ,A,lunar_bias_encoded,categorical,1,FAIL,FAIL,0.008,0.8144,0.8143712574850299,False,True,False,False,IC not significant after FDR
+QQQ,A,lunar_bias_encoded,categorical,5,FAIL,FAIL,0.0303,0.2395,0.23952095808383234,False,True,False,False,IC not significant after FDR
+QQQ,A,lunar_bias_encoded,categorical,20,FAIL,FAIL,0.0189,0.4232,0.4231536926147705,False,True,False,False,IC not significant after FDR
+QQQ,A,lunar_phase,continuous,1,FAIL,FAIL,0.0132,0.2555,0.2554890219560878,False,False,False,False,IC not significant after FDR
+QQQ,A,lunar_phase,continuous,5,FAIL,FAIL,0.0194,0.3333,0.3333333333333333,False,False,False,False,IC not significant after FDR
+QQQ,A,lunar_phase,continuous,20,FAIL,FAIL,-0.007,0.6986,0.6986027944111777,False,False,False,False,IC not significant after FDR
+QQQ,A,lunar_phase_cos,continuous,1,FAIL,FAIL,-0.0085,0.4311,0.4311377245508982,False,False,False,False,IC not significant after FDR
+QQQ,A,lunar_phase_cos,continuous,5,FAIL,FAIL,-0.0201,0.3253,0.3253493013972056,False,False,False,False,IC not significant after FDR
+QQQ,A,lunar_phase_cos,continuous,20,FAIL,FAIL,0.004,0.8084,0.8083832335329342,False,False,False,False,IC not significant after FDR
+QQQ,A,macd,continuous,1,FAIL,FAIL,-0.0026,0.7964,0.7964071856287425,False,False,False,False,IC not significant after FDR
+QQQ,A,macd,continuous,5,FAIL,FAIL,-0.0115,0.6347,0.6347305389221557,False,False,False,False,IC not significant after FDR
+QQQ,A,macd,continuous,20,FAIL,FAIL,-0.0313,0.4451,0.44510978043912175,False,False,False,False,IC not significant after FDR
+QQQ,A,mfi_14,continuous,1,FAIL,FAIL,-0.0196,0.0719,0.0718562874251497,False,False,False,False,IC not significant after FDR
+QQQ,A,mfi_14,continuous,5,FAIL,FAIL,-0.0215,0.2974,0.29740518962075846,False,False,False,False,IC not significant after FDR
+QQQ,A,mfi_14,continuous,20,FAIL,FAIL,-0.0128,0.7126,0.7125748502994012,False,False,False,False,IC not significant after FDR
+QQQ,A,obv_dist,continuous,1,FAIL,FAIL,-0.0128,0.2575,0.25748502994011974,False,False,False,False,IC not significant after FDR
+QQQ,A,obv_dist,continuous,5,FAIL,FAIL,-0.0159,0.4591,0.4590818363273453,False,False,False,False,IC not significant after FDR
+QQQ,A,obv_dist,continuous,20,FAIL,FAIL,0.0216,0.5269,0.5269461077844312,False,False,False,False,IC not significant after FDR
+QQQ,A,oc_change,continuous,1,FAIL,FAIL,-0.0254,0.0399,0.03992015968063872,False,False,False,False,IC not significant after FDR
+QQQ,A,oc_change,continuous,5,FAIL,FAIL,-0.0312,0.012,0.011976047904191617,False,False,False,False,IC not significant after FDR
+QQQ,A,oc_change,continuous,20,FAIL,FAIL,-0.023,0.0459,0.04590818363273453,False,False,False,False,IC not significant after FDR
+QQQ,A,reg_slope,continuous,1,FAIL,FAIL,-0.0019,0.8523,0.8522954091816367,False,False,False,False,IC not significant after FDR
+QQQ,A,reg_slope,continuous,5,FAIL,FAIL,-0.0041,0.8583,0.8582834331337326,False,False,False,False,IC not significant after FDR
+QQQ,A,reg_slope,continuous,20,FAIL,FAIL,-0.0084,0.7964,0.7964071856287425,False,False,False,False,IC not significant after FDR
+QQQ,A,ret_accel,continuous,1,FAIL,FAIL,-0.0223,0.0719,0.0718562874251497,False,False,False,False,IC not significant after FDR
+QQQ,A,ret_accel,continuous,5,PASS,PASS(weak),-0.0575,0.002,0.001996007984031936,True,False,False,True,
+QQQ,A,ret_accel,continuous,20,FAIL,FAIL,-0.025,0.0719,0.0718562874251497,False,False,False,False,IC not significant after FDR
+QQQ,A,ret_rank,continuous,1,FAIL,FAIL,-0.0187,0.1098,0.10978043912175649,False,False,False,False,IC not significant after FDR
+QQQ,A,ret_rank,continuous,5,FAIL,FAIL,-0.0301,0.016,0.015968063872255488,False,False,False,False,IC not significant after FDR
+QQQ,A,ret_rank,continuous,20,FAIL,FAIL,-0.0119,0.2655,0.2654690618762475,False,False,False,False,IC not significant after FDR
+QQQ,A,ret_zscore,continuous,1,FAIL,FAIL,-0.0291,0.008,0.007984031936127744,False,False,False,False,IC not significant after FDR
+QQQ,A,ret_zscore,continuous,5,FAIL,FAIL,-0.0351,0.0978,0.09780439121756487,False,False,False,False,IC not significant after FDR
+QQQ,A,ret_zscore,continuous,20,FAIL,FAIL,-0.0209,0.5349,0.5349301397205589,False,False,False,False,IC not significant after FDR
+QQQ,A,return_20,continuous,1,FAIL,FAIL,-0.0006,0.9481,0.9481037924151696,False,False,False,False,IC not significant after FDR
+QQQ,A,return_20,continuous,5,FAIL,FAIL,-0.0143,0.5848,0.5848303393213573,False,False,False,False,IC not significant after FDR
+QQQ,A,return_20,continuous,20,FAIL,FAIL,-0.0151,0.6507,0.6506986027944112,False,False,False,False,IC not significant after FDR
+QQQ,A,return_5,continuous,1,FAIL,FAIL,-0.0256,0.0399,0.03992015968063872,False,False,False,False,IC not significant after FDR
+QQQ,A,return_5,continuous,5,PASS,PASS(weak),-0.0559,0.002,0.001996007984031936,True,False,False,True,
+QQQ,A,return_5,continuous,20,FAIL,FAIL,-0.0183,0.3792,0.37924151696606784,False,False,False,False,IC not significant after FDR
+QQQ,A,return_lag_2,continuous,1,FAIL,FAIL,-0.0096,0.475,0.4750499001996008,False,False,False,False,IC not significant after FDR
+QQQ,A,return_lag_2,continuous,5,FAIL,FAIL,-0.0179,0.1417,0.14171656686626746,False,False,False,False,IC not significant after FDR
+QQQ,A,return_lag_2,continuous,20,FAIL,FAIL,-0.0076,0.4671,0.46706586826347307,False,False,False,False,IC not significant after FDR
+QQQ,A,rolling_breakout_down_flag,binary,1,FAIL,FAIL,0.0365,0.004,0.003992015968063872,True,False,False,False,IC sign not consistent across folds (0.50)
+QQQ,A,rolling_breakout_down_flag,binary,5,FAIL,FAIL,0.0451,0.01,0.00998003992015968,False,False,False,False,IC not significant after FDR
+QQQ,A,rolling_breakout_down_flag,binary,20,FAIL,FAIL,0.0303,0.1098,0.10978043912175649,False,False,False,False,IC not significant after FDR
+QQQ,A,rolling_breakout_up_flag,binary,1,FAIL,FAIL,0.0027,0.7964,0.7964071856287425,False,False,False,False,IC not significant after FDR
+QQQ,A,rolling_breakout_up_flag,binary,5,FAIL,FAIL,-0.0075,0.6347,0.6347305389221557,False,False,False,False,IC not significant after FDR
+QQQ,A,rolling_breakout_up_flag,binary,20,FAIL,FAIL,0.0028,0.8842,0.8842315369261478,False,False,False,False,IC not significant after FDR
+QQQ,A,rolling_return_autocorr_lag1_64,continuous,1,FAIL,FAIL,-0.0021,0.8463,0.846307385229541,False,False,False,False,IC not significant after FDR
+QQQ,A,rolling_return_autocorr_lag1_64,continuous,5,FAIL,FAIL,-0.0218,0.3573,0.35728542914171657,False,False,False,False,IC not significant after FDR
+QQQ,A,rolling_return_autocorr_lag1_64,continuous,20,FAIL,FAIL,-0.0907,0.022,0.021956087824351298,False,False,False,False,IC not significant after FDR
+QQQ,A,rsi_14,continuous,1,FAIL,FAIL,-0.0232,0.0299,0.029940119760479042,False,False,False,False,IC not significant after FDR
+QQQ,A,rsi_14,continuous,5,FAIL,FAIL,-0.0366,0.0818,0.08183632734530938,False,False,False,False,IC not significant after FDR
+QQQ,A,rsi_14,continuous,20,FAIL,FAIL,-0.0281,0.4591,0.4590818363273453,False,False,False,False,IC not significant after FDR
+QQQ,A,run_length,continuous,1,FAIL,FAIL,-0.0275,0.0299,0.029940119760479042,False,False,False,False,IC not significant after FDR
+QQQ,A,run_length,continuous,5,FAIL,FAIL,-0.029,0.0699,0.06986027944111776,False,False,False,False,IC not significant after FDR
+QQQ,A,run_length,continuous,20,FAIL,FAIL,-0.0024,0.8922,0.8922155688622755,False,False,False,False,IC not significant after FDR
+QQQ,A,semivar_ratio,continuous,1,FAIL,FAIL,0.0089,0.4112,0.4111776447105788,False,False,False,False,IC not significant after FDR
+QQQ,A,semivar_ratio,continuous,5,FAIL,FAIL,0.0207,0.3752,0.37524950099800397,False,False,False,False,IC not significant after FDR
+QQQ,A,semivar_ratio,continuous,20,FAIL,FAIL,0.0395,0.2635,0.2634730538922156,False,False,False,False,IC not significant after FDR
+QQQ,A,stoch_k,continuous,1,PASS,PASS(weak),-0.0306,0.002,0.001996007984031936,True,False,False,True,
+QQQ,A,stoch_k,continuous,5,FAIL,FAIL,-0.0475,0.024,0.023952095808383235,False,False,False,False,IC not significant after FDR
+QQQ,A,stoch_k,continuous,20,FAIL,FAIL,-0.0234,0.4591,0.4590818363273453,False,False,False,False,IC not significant after FDR
+QQQ,A,structure_bias_state,categorical,1,FAIL,FAIL,0.0079,0.7325,0.7325349301397206,False,True,False,False,IC not significant after FDR
+QQQ,A,structure_bias_state,categorical,5,FAIL,FAIL,0.0103,0.8343,0.8343313373253493,False,True,False,False,IC not significant after FDR
+QQQ,A,structure_bias_state,categorical,20,FAIL,FAIL,0.0244,0.7505,0.7504990019960079,False,True,False,False,IC not significant after FDR
+QQQ,A,trend_state_livermore,categorical,1,FAIL,FAIL,0.0307,0.0259,0.02594810379241517,False,True,False,False,IC not significant after FDR
+QQQ,A,trend_state_livermore,categorical,5,FAIL,FAIL,0.05,0.1018,0.10179640718562874,False,True,False,False,IC not significant after FDR
+QQQ,A,trend_state_livermore,categorical,20,FAIL,FAIL,0.0668,0.1497,0.1497005988023952,False,True,False,False,IC not significant after FDR
+QQQ,A,tsi,continuous,1,FAIL,FAIL,-0.0072,0.5289,0.5289421157684631,False,False,False,False,IC not significant after FDR
+QQQ,A,tsi,continuous,5,FAIL,FAIL,-0.0147,0.5729,0.5728542914171657,False,False,False,False,IC not significant after FDR
+QQQ,A,tsi,continuous,20,FAIL,FAIL,-0.0299,0.493,0.4930139720558882,False,False,False,False,IC not significant after FDR
+QQQ,A,upper_wick_frac,continuous,1,PASS,PASS(weak),0.0359,0.002,0.001996007984031936,True,False,False,True,
+QQQ,A,upper_wick_frac,continuous,5,FAIL,FAIL,-0.0035,0.7824,0.782435129740519,False,False,False,False,IC not significant after FDR
+QQQ,A,upper_wick_frac,continuous,20,FAIL,FAIL,0.013,0.2814,0.281437125748503,False,False,False,False,IC not significant after FDR
+QQQ,A,volume_ratio,continuous,1,FAIL,FAIL,0.008,0.5409,0.5409181636726547,False,False,False,False,IC not significant after FDR
+QQQ,A,volume_ratio,continuous,5,FAIL,FAIL,-0.0084,0.6267,0.626746506986028,False,False,False,False,IC not significant after FDR
+QQQ,A,volume_ratio,continuous,20,FAIL,FAIL,-0.005,0.8483,0.8483033932135728,False,False,False,False,IC not significant after FDR
+QQQ,A,vwap_dist,continuous,1,FAIL,FAIL,-0.0129,0.2315,0.2315369261477046,False,False,False,False,IC not significant after FDR
+QQQ,A,vwap_dist,continuous,5,FAIL,FAIL,-0.0238,0.2675,0.26746506986027946,False,False,False,False,IC not significant after FDR
+QQQ,A,vwap_dist,continuous,20,FAIL,FAIL,-0.0102,0.7545,0.7544910179640718,False,False,False,False,IC not significant after FDR
+QQQ,A,williams_r,continuous,1,PASS,PASS(weak),-0.0306,0.002,0.001996007984031936,True,False,False,True,
+QQQ,A,williams_r,continuous,5,FAIL,FAIL,-0.0475,0.024,0.023952095808383235,False,False,False,False,IC not significant after FDR
+QQQ,A,williams_r,continuous,20,FAIL,FAIL,-0.0234,0.4591,0.4590818363273453,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_dir,categorical,1,FAIL,FAIL,0.0108,0.5749,0.5748502994011976,False,True,False,False,IC not significant after FDR
+QQQ,B,dr_dir,categorical,5,FAIL,FAIL,0.0202,0.6088,0.6087824351297405,False,True,False,False,IC not significant after FDR
+QQQ,B,dr_dir,categorical,20,FAIL,FAIL,0.0525,0.2395,0.23952095808383234,False,True,False,False,IC not significant after FDR
+QQQ,B,dr_ev_ms,binary,1,FAIL,FAIL,0.0047,0.6667,0.6666666666666666,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_ev_ms,binary,5,FAIL,FAIL,-0.0002,0.99,0.9900199600798403,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_ev_ms,binary,20,FAIL,FAIL,0.0082,0.4631,0.4630738522954092,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_ev_flip,binary,1,FAIL,FAIL,0.0139,0.2535,0.25349301397205587,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_ev_flip,binary,5,FAIL,FAIL,0.0152,0.2196,0.21956087824351297,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_ev_flip,binary,20,FAIL,FAIL,0.0166,0.1557,0.15568862275449102,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_bars_since_event,continuous,1,FAIL,FAIL,-0.013,0.2375,0.2375249500998004,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_bars_since_event,continuous,5,FAIL,FAIL,-0.0199,0.3553,0.35528942115768464,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_bars_since_event,continuous,20,FAIL,FAIL,-0.0249,0.3912,0.3912175648702595,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_last_disp,binary,1,FAIL,FAIL,-0.0045,0.6427,0.6427145708582834,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_last_disp,binary,5,FAIL,FAIL,-0.0105,0.6547,0.654690618762475,False,False,False,False,IC not significant after FDR
+QQQ,B,dr_last_disp,binary,20,FAIL,FAIL,-0.021,0.5729,0.5728542914171657,False,False,False,False,IC not significant after FDR
+GSPC62,A,aroon_osc,continuous,1,FAIL,FAIL,-0.0147,0.2735,0.27345309381237526,False,False,False,False,IC not significant after FDR
+GSPC62,A,aroon_osc,continuous,5,FAIL,FAIL,-0.0456,0.0479,0.04790419161676647,False,False,False,False,IC not significant after FDR
+GSPC62,A,aroon_osc,continuous,20,FAIL,FAIL,-0.0361,0.3214,0.3213572854291417,False,False,False,False,IC not significant after FDR
+GSPC62,A,atr_5,continuous,1,FAIL,FAIL,-0.0051,0.6966,0.6966067864271457,False,False,False,False,IC not significant after FDR
+GSPC62,A,atr_5,continuous,5,FAIL,FAIL,-0.007,0.7984,0.7984031936127745,False,False,False,False,IC not significant after FDR
+GSPC62,A,atr_5,continuous,20,FAIL,FAIL,-0.0298,0.4232,0.4231536926147705,False,False,False,False,IC not significant after FDR
+GSPC62,A,atr_ratio,continuous,1,PASS,PASS(weak),0.0301,0.02,0.01996007984031936,True,False,False,True,
+GSPC62,A,atr_ratio,continuous,5,FAIL,FAIL,0.0235,0.2335,0.23353293413173654,False,False,False,False,IC not significant after FDR
+GSPC62,A,atr_ratio,continuous,20,FAIL,FAIL,-0.0127,0.521,0.5209580838323353,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_breakout,continuous,1,FAIL,FAIL,-0.0103,0.4052,0.405189620758483,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_breakout,continuous,5,FAIL,FAIL,-0.0304,0.1417,0.14171656686626746,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_breakout,continuous,20,FAIL,FAIL,-0.048,0.1078,0.10778443113772455,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_channel_extreme,continuous,1,FAIL,FAIL,0.0088,0.491,0.49101796407185627,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_channel_extreme,continuous,5,FAIL,FAIL,0.0289,0.2076,0.20758483033932135,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_channel_extreme,continuous,20,FAIL,FAIL,0.0345,0.2854,0.28542914171656686,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_confirmed_swing_high,continuous,1,FAIL,FAIL,-0.0058,0.6547,0.654690618762475,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_confirmed_swing_high,continuous,5,FAIL,FAIL,0.0037,0.8523,0.8522954091816367,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_confirmed_swing_high,continuous,20,FAIL,FAIL,0.0328,0.1577,0.15768463073852296,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_confirmed_swing_low,continuous,1,FAIL,FAIL,-0.0042,0.7206,0.720558882235529,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_confirmed_swing_low,continuous,5,FAIL,FAIL,0.0036,0.8543,0.8542914171656687,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_confirmed_swing_low,continuous,20,FAIL,FAIL,-0.011,0.6208,0.6207584830339321,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_dr_event,continuous,1,FAIL,FAIL,0.0041,0.7725,0.7724550898203593,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_dr_event,continuous,5,FAIL,FAIL,0.0047,0.8363,0.8363273453093812,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_dr_event,continuous,20,FAIL,FAIL,0.0003,0.998,0.998003992015968,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_fvg,continuous,1,FAIL,FAIL,-0.0201,0.1198,0.11976047904191617,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_fvg,continuous,5,FAIL,FAIL,-0.0489,0.0279,0.027944111776447105,False,False,False,False,IC not significant after FDR
+GSPC62,A,bars_since_fvg,continuous,20,FAIL,FAIL,-0.0832,0.008,0.007984031936127744,False,False,False,False,IC not significant after FDR
+GSPC62,A,bb_position,continuous,1,PASS,PASS,0.0556,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,bb_position,continuous,5,FAIL,FAIL,0.0057,0.8084,0.8083832335329342,False,False,False,False,IC not significant after FDR
+GSPC62,A,bb_position,continuous,20,FAIL,FAIL,-0.0156,0.6148,0.6147704590818364,False,False,False,False,IC not significant after FDR
+GSPC62,A,breakout_overshoot_atr,continuous,1,FAIL,FAIL,0.0169,0.1397,0.13972055888223553,False,False,False,False,IC not significant after FDR
+GSPC62,A,breakout_overshoot_atr,continuous,5,FAIL,FAIL,-0.0078,0.6188,0.6187624750499002,False,False,False,False,IC not significant after FDR
+GSPC62,A,breakout_overshoot_atr,continuous,20,FAIL,FAIL,-0.0006,0.9681,0.9680638722554891,False,False,False,False,IC not significant after FDR
+GSPC62,A,close_loc_bar,continuous,1,PASS,PASS,0.1382,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,close_loc_bar,continuous,5,PASS,PASS,0.0421,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,close_loc_bar,continuous,20,FAIL,FAIL,0.0113,0.3573,0.35728542914171657,False,False,False,False,IC not significant after FDR
+GSPC62,A,cmf_20,continuous,1,FAIL,FAIL,0.0243,0.0539,0.05389221556886228,False,False,False,False,IC not significant after FDR
+GSPC62,A,cmf_20,continuous,5,FAIL,FAIL,-0.0097,0.7106,0.7105788423153693,False,False,False,False,IC not significant after FDR
+GSPC62,A,cmf_20,continuous,20,FAIL,FAIL,0.0113,0.7665,0.7664670658682635,False,False,False,False,IC not significant after FDR
+GSPC62,A,consecutive_new_high_count,continuous,1,FAIL,FAIL,0.0076,0.513,0.5129740518962076,False,False,False,False,IC not significant after FDR
+GSPC62,A,consecutive_new_high_count,continuous,5,FAIL,FAIL,0.0067,0.6527,0.6526946107784432,False,False,False,False,IC not significant after FDR
+GSPC62,A,consecutive_new_high_count,continuous,20,FAIL,FAIL,0.0132,0.4711,0.47105788423153694,False,False,False,False,IC not significant after FDR
+GSPC62,A,consecutive_new_low_count,continuous,1,FAIL,FAIL,-0.0162,0.1597,0.1596806387225549,False,False,False,False,IC not significant after FDR
+GSPC62,A,consecutive_new_low_count,continuous,5,FAIL,FAIL,0.0204,0.1677,0.16766467065868262,False,False,False,False,IC not significant after FDR
+GSPC62,A,consecutive_new_low_count,continuous,20,FAIL,FAIL,0.0171,0.3054,0.30538922155688625,False,False,False,False,IC not significant after FDR
+GSPC62,A,displacement_ratio,continuous,1,FAIL,FAIL,0.0151,0.2036,0.20359281437125748,False,False,False,False,IC not significant after FDR
+GSPC62,A,displacement_ratio,continuous,5,FAIL,FAIL,0.024,0.2655,0.2654690618762475,False,False,False,False,IC not significant after FDR
+GSPC62,A,displacement_ratio,continuous,20,FAIL,FAIL,-0.0167,0.5908,0.590818363273453,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_ema_10,continuous,1,PASS,PASS,0.0757,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,dist_ema_10,continuous,5,FAIL,FAIL,0.0206,0.3194,0.3193612774451098,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_ema_10,continuous,20,FAIL,FAIL,-0.002,0.9441,0.9441117764471058,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_ema_5,continuous,1,PASS,PASS,0.1011,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,dist_ema_5,continuous,5,FAIL,FAIL,0.0318,0.1078,0.10778443113772455,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_ema_5,continuous,20,FAIL,FAIL,0.0041,0.8723,0.872255489021956,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_hi_20,continuous,1,FAIL,FAIL,0.0355,0.01,0.00998003992015968,True,False,False,False,IC sign not consistent across folds (0.62)
+GSPC62,A,dist_hi_20,continuous,5,FAIL,FAIL,-0.0091,0.7305,0.7305389221556886,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_hi_20,continuous,20,FAIL,FAIL,-0.0329,0.3772,0.3772455089820359,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_last_swing_high_frac,continuous,1,WARN,WARN,-0.0443,0.002,0.001996007984031936,True,False,True,False,IC concentrated in few regimes (consistency 0.42)
+GSPC62,A,dist_last_swing_high_frac,continuous,5,FAIL,FAIL,-0.0228,0.2954,0.2954091816367265,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_last_swing_high_frac,continuous,20,FAIL,FAIL,0.0157,0.6527,0.6526946107784432,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_last_swing_low_frac,continuous,1,WARN,WARN,0.0447,0.004,0.003992015968063872,True,False,True,False,IC concentrated in few regimes (consistency 0.48)
+GSPC62,A,dist_last_swing_low_frac,continuous,5,FAIL,FAIL,0.0055,0.8104,0.810379241516966,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_last_swing_low_frac,continuous,20,FAIL,FAIL,-0.0115,0.6886,0.688622754491018,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_lo_20,continuous,1,PASS,PASS,0.049,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,dist_lo_20,continuous,5,FAIL,FAIL,0.0035,0.8762,0.8762475049900199,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_lo_20,continuous,20,FAIL,FAIL,0.0053,0.8224,0.8223552894211577,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_to_confirmed_swing_high_pips,continuous,1,FAIL,FAIL,0.026,0.0419,0.041916167664670656,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_to_confirmed_swing_high_pips,continuous,5,FAIL,FAIL,0.0034,0.8583,0.8582834331337326,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_to_confirmed_swing_high_pips,continuous,20,FAIL,FAIL,-0.0278,0.4152,0.4151696606786427,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_to_confirmed_swing_low_pips,continuous,1,WARN,WARN,0.0375,0.002,0.001996007984031936,True,False,True,False,IC concentrated in few regimes (consistency 0.48)
+GSPC62,A,dist_to_confirmed_swing_low_pips,continuous,5,FAIL,FAIL,0.0022,0.9321,0.9321357285429142,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_to_confirmed_swing_low_pips,continuous,20,FAIL,FAIL,-0.015,0.6108,0.6107784431137725,False,False,False,False,IC not significant after FDR
+GSPC62,A,donchian_position_pct,continuous,1,PASS,PASS,0.0489,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,donchian_position_pct,continuous,5,FAIL,FAIL,0.0012,0.9561,0.9560878243512974,False,False,False,False,IC not significant after FDR
+GSPC62,A,donchian_position_pct,continuous,20,FAIL,FAIL,-0.0141,0.6747,0.6746506986027944,False,False,False,False,IC not significant after FDR
+GSPC62,A,donchian_squeeze_ratio,continuous,1,FAIL,FAIL,0.0161,0.2176,0.21756487025948104,False,False,False,False,IC not significant after FDR
+GSPC62,A,donchian_squeeze_ratio,continuous,5,FAIL,FAIL,0.0487,0.0419,0.041916167664670656,False,False,False,False,IC not significant after FDR
+GSPC62,A,donchian_squeeze_ratio,continuous,20,FAIL,FAIL,0.079,0.0339,0.033932135728542916,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_border_touch_count,continuous,1,FAIL,FAIL,0.0045,0.7086,0.7085828343313373,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_border_touch_count,continuous,5,FAIL,FAIL,0.0014,0.9601,0.9600798403193613,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_border_touch_count,continuous,20,FAIL,FAIL,-0.0121,0.7645,0.7644710578842315,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_direction_flag,binary,1,FAIL,FAIL,-0.0119,0.2834,0.2834331337325349,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_direction_flag,binary,5,FAIL,FAIL,-0.0428,0.0659,0.0658682634730539,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_direction_flag,binary,20,FAIL,FAIL,-0.0719,0.0818,0.08183632734530938,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_eq_position,continuous,1,PASS,PASS,0.0354,0.006,0.005988023952095809,True,False,True,False,
+GSPC62,A,dr_eq_position,continuous,5,FAIL,FAIL,-0.0039,0.8882,0.8882235528942116,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_eq_position,continuous,20,FAIL,FAIL,-0.0347,0.3693,0.36926147704590817,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_in_ote_flag,binary,1,FAIL,FAIL,-0.0064,0.5469,0.5469061876247505,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_in_ote_flag,binary,5,FAIL,FAIL,-0.0006,0.98,0.9800399201596807,False,False,False,False,IC not significant after FDR
+GSPC62,A,dr_in_ote_flag,binary,20,FAIL,FAIL,0.0191,0.509,0.5089820359281437,False,False,False,False,IC not significant after FDR
+GSPC62,A,drift_atr_ratio_15,continuous,1,FAIL,FAIL,0.0286,0.0299,0.029940119760479042,False,False,False,False,IC not significant after FDR
+GSPC62,A,drift_atr_ratio_15,continuous,5,FAIL,FAIL,0.0028,0.8942,0.8942115768463074,False,False,False,False,IC not significant after FDR
+GSPC62,A,drift_atr_ratio_15,continuous,20,FAIL,FAIL,-0.0101,0.7625,0.7624750499001997,False,False,False,False,IC not significant after FDR
+GSPC62,A,ema_fast_slow,continuous,1,FAIL,FAIL,0.019,0.1317,0.1317365269461078,False,False,False,False,IC not significant after FDR
+GSPC62,A,ema_fast_slow,continuous,5,FAIL,FAIL,-0.0048,0.8283,0.8283433133732535,False,False,False,False,IC not significant after FDR
+GSPC62,A,ema_fast_slow,continuous,20,FAIL,FAIL,-0.0188,0.6507,0.6506986027944112,False,False,False,False,IC not significant after FDR
+GSPC62,A,ema_slope_pct,continuous,1,FAIL,FAIL,0.013,0.3134,0.313373253493014,False,False,False,False,IC not significant after FDR
+GSPC62,A,ema_slope_pct,continuous,5,FAIL,FAIL,-0.0036,0.8822,0.8822355289421158,False,False,False,False,IC not significant after FDR
+GSPC62,A,ema_slope_pct,continuous,20,FAIL,FAIL,-0.0053,0.8942,0.8942115768463074,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_from_ema20,continuous,1,PASS,PASS,0.0571,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,dist_from_ema20,continuous,5,FAIL,FAIL,0.0159,0.4691,0.469061876247505,False,False,False,False,IC not significant after FDR
+GSPC62,A,dist_from_ema20,continuous,20,FAIL,FAIL,-0.0076,0.8363,0.8363273453093812,False,False,False,False,IC not significant after FDR
+GSPC62,A,first_breakout_bar_flag,binary,1,FAIL,FAIL,-0.0073,0.515,0.5149700598802395,False,False,False,False,IC not significant after FDR
+GSPC62,A,first_breakout_bar_flag,binary,5,FAIL,FAIL,0.0172,0.2355,0.23552894211576847,False,False,False,False,IC not significant after FDR
+GSPC62,A,first_breakout_bar_flag,binary,20,FAIL,FAIL,0.0162,0.3273,0.3273453093812375,False,False,False,False,IC not significant after FDR
+GSPC62,A,force_index,continuous,1,PASS,PASS(weak),0.0351,0.008,0.007984031936127744,True,False,False,True,
+GSPC62,A,force_index,continuous,5,FAIL,FAIL,-0.014,0.483,0.48303393213572854,False,False,False,False,IC not significant after FDR
+GSPC62,A,force_index,continuous,20,FAIL,FAIL,-0.028,0.3433,0.34331337325349304,False,False,False,False,IC not significant after FDR
+GSPC62,A,fvg_gap_size_atr,continuous,1,FAIL,FAIL,0.0103,0.3792,0.37924151696606784,False,False,False,False,IC not significant after FDR
+GSPC62,A,fvg_gap_size_atr,continuous,5,FAIL,FAIL,-0.0025,0.8762,0.8762475049900199,False,False,False,False,IC not significant after FDR
+GSPC62,A,fvg_gap_size_atr,continuous,20,FAIL,FAIL,-0.0084,0.5449,0.5449101796407185,False,False,False,False,IC not significant after FDR
+GSPC62,A,fvg_gap_size_frac,continuous,1,FAIL,FAIL,-0.0191,0.1397,0.13972055888223553,False,False,False,False,IC not significant after FDR
+GSPC62,A,fvg_gap_size_frac,continuous,5,FAIL,FAIL,-0.0457,0.0359,0.03592814371257485,False,False,False,False,IC not significant after FDR
+GSPC62,A,fvg_gap_size_frac,continuous,20,FAIL,FAIL,-0.0308,0.3014,0.3013972055888224,False,False,False,False,IC not significant after FDR
+GSPC62,A,is_strong_pivot_break,binary,1,FAIL,FAIL,-0.0168,0.1597,0.1596806387225549,False,False,False,False,IC not significant after FDR
+GSPC62,A,is_strong_pivot_break,binary,5,FAIL,FAIL,-0.0238,0.2894,0.2894211576846307,False,False,False,False,IC not significant after FDR
+GSPC62,A,is_strong_pivot_break,binary,20,FAIL,FAIL,-0.0112,0.7784,0.7784431137724551,False,False,False,False,IC not significant after FDR
+GSPC62,A,linreg_forecast_atr_ratio,continuous,1,FAIL,FAIL,0.0025,0.8303,0.8303393213572854,False,False,False,False,IC not significant after FDR
+GSPC62,A,linreg_forecast_atr_ratio,continuous,5,FAIL,FAIL,-0.0159,0.501,0.500998003992016,False,False,False,False,IC not significant after FDR
+GSPC62,A,linreg_forecast_atr_ratio,continuous,20,FAIL,FAIL,-0.0165,0.6567,0.656686626746507,False,False,False,False,IC not significant after FDR
+GSPC62,A,local_fvg_pullback_reclaim,binary,1,FAIL,FAIL,0.0206,0.0719,0.0718562874251497,False,False,False,False,IC not significant after FDR
+GSPC62,A,local_fvg_pullback_reclaim,binary,5,FAIL,FAIL,0.0289,0.0339,0.033932135728542916,False,False,False,False,IC not significant after FDR
+GSPC62,A,local_fvg_pullback_reclaim,binary,20,FAIL,FAIL,0.0369,0.0399,0.03992015968063872,False,False,False,False,IC not significant after FDR
+GSPC62,A,log_return_1,continuous,1,WARN,WARN,0.1478,0.002,0.001996007984031936,True,False,True,False,redundant with reference set (|corr|=1.00)
+GSPC62,A,log_return_1,continuous,5,WARN,WARN,0.0635,0.002,0.001996007984031936,True,False,True,False,redundant with reference set (|corr|=1.00)
+GSPC62,A,log_return_1,continuous,20,FAIL,FAIL,0.0219,0.0599,0.059880239520958084,False,False,False,False,IC not significant after FDR
+GSPC62,A,lower_wick_frac,continuous,1,FAIL,FAIL,0.0049,0.6766,0.6766467065868264,False,False,False,False,IC not significant after FDR
+GSPC62,A,lower_wick_frac,continuous,5,FAIL,FAIL,-0.053,0.002,0.001996007984031936,True,False,True,False,IC sign not consistent across folds (0.62)
+GSPC62,A,lower_wick_frac,continuous,20,FAIL,FAIL,-0.056,0.004,0.003992015968063872,False,False,True,False,IC not significant after FDR
+GSPC62,A,lunar_bias_encoded,categorical,1,FAIL,FAIL,0.015,0.487,0.4870259481037924,False,True,False,False,IC not significant after FDR
+GSPC62,A,lunar_bias_encoded,categorical,5,FAIL,FAIL,0.0206,0.517,0.5169660678642715,False,True,False,False,IC not significant after FDR
+GSPC62,A,lunar_bias_encoded,categorical,20,FAIL,FAIL,0.0058,0.9202,0.9201596806387226,False,True,False,False,IC not significant after FDR
+GSPC62,A,lunar_phase,continuous,1,FAIL,FAIL,-0.0107,0.3772,0.3772455089820359,False,False,False,False,IC not significant after FDR
+GSPC62,A,lunar_phase,continuous,5,FAIL,FAIL,0.0113,0.5609,0.5608782435129741,False,False,False,False,IC not significant after FDR
+GSPC62,A,lunar_phase,continuous,20,FAIL,FAIL,-0.0004,0.9741,0.9740518962075848,False,False,False,False,IC not significant after FDR
+GSPC62,A,lunar_phase_cos,continuous,1,FAIL,FAIL,0.0084,0.517,0.5169660678642715,False,False,False,False,IC not significant after FDR
+GSPC62,A,lunar_phase_cos,continuous,5,FAIL,FAIL,0.0111,0.6347,0.6347305389221557,False,False,False,False,IC not significant after FDR
+GSPC62,A,lunar_phase_cos,continuous,20,FAIL,FAIL,-0.0074,0.7066,0.7065868263473054,False,False,False,False,IC not significant after FDR
+GSPC62,A,macd,continuous,1,FAIL,FAIL,0.0028,0.7924,0.7924151696606786,False,False,False,False,IC not significant after FDR
+GSPC62,A,macd,continuous,5,FAIL,FAIL,-0.0192,0.4032,0.4031936127744511,False,False,False,False,IC not significant after FDR
+GSPC62,A,macd,continuous,20,FAIL,FAIL,-0.0378,0.3293,0.32934131736526945,False,False,False,False,IC not significant after FDR
+GSPC62,A,mfi_14,continuous,1,FAIL,FAIL,0.0204,0.1098,0.10978043912175649,False,False,False,False,IC not significant after FDR
+GSPC62,A,mfi_14,continuous,5,FAIL,FAIL,0.0099,0.5888,0.5888223552894212,False,False,False,False,IC not significant after FDR
+GSPC62,A,mfi_14,continuous,20,FAIL,FAIL,0.0113,0.7485,0.7485029940119761,False,False,False,False,IC not significant after FDR
+GSPC62,A,obv_dist,continuous,1,WARN,WARN,0.0499,0.002,0.001996007984031936,True,False,True,False,IC concentrated in few regimes (consistency 0.35)
+GSPC62,A,obv_dist,continuous,5,FAIL,FAIL,0.0165,0.4391,0.43912175648702595,False,False,False,False,IC not significant after FDR
+GSPC62,A,obv_dist,continuous,20,FAIL,FAIL,-0.0032,0.9441,0.9441117764471058,False,False,False,False,IC not significant after FDR
+GSPC62,A,oc_change,continuous,1,PASS,PASS,0.127,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,oc_change,continuous,5,PASS,PASS,0.0536,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,oc_change,continuous,20,FAIL,FAIL,0.0162,0.1537,0.1536926147704591,False,False,False,False,IC not significant after FDR
+GSPC62,A,reg_slope,continuous,1,FAIL,FAIL,0.0052,0.6527,0.6526946107784432,False,False,False,False,IC not significant after FDR
+GSPC62,A,reg_slope,continuous,5,FAIL,FAIL,-0.0134,0.5549,0.5548902195608783,False,False,False,False,IC not significant after FDR
+GSPC62,A,reg_slope,continuous,20,FAIL,FAIL,-0.0144,0.6926,0.6926147704590818,False,False,False,False,IC not significant after FDR
+GSPC62,A,ret_accel,continuous,1,PASS,PASS,0.0493,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,ret_accel,continuous,5,FAIL,FAIL,0.0134,0.4551,0.4550898203592814,False,False,False,False,IC not significant after FDR
+GSPC62,A,ret_accel,continuous,20,FAIL,FAIL,-0.0059,0.6347,0.6347305389221557,False,False,False,False,IC not significant after FDR
+GSPC62,A,ret_rank,continuous,1,PASS,PASS,0.1486,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,ret_rank,continuous,5,PASS,PASS,0.0677,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,ret_rank,continuous,20,FAIL,FAIL,0.0303,0.012,0.011976047904191617,False,False,False,False,IC not significant after FDR
+GSPC62,A,ret_zscore,continuous,1,FAIL,FAIL,0.0336,0.012,0.011976047904191617,True,False,False,False,IC sign not consistent across folds (0.62)
+GSPC62,A,ret_zscore,continuous,5,FAIL,FAIL,0.0014,0.9561,0.9560878243512974,False,False,False,False,IC not significant after FDR
+GSPC62,A,ret_zscore,continuous,20,FAIL,FAIL,-0.0126,0.7066,0.7065868263473054,False,False,False,False,IC not significant after FDR
+GSPC62,A,return_20,continuous,1,WARN,WARN,0.0307,0.02,0.01996007984031936,True,False,False,False,IC concentrated in few regimes (consistency 0.45)
+GSPC62,A,return_20,continuous,5,FAIL,FAIL,-0.0041,0.8723,0.872255489021956,False,False,False,False,IC not significant after FDR
+GSPC62,A,return_20,continuous,20,FAIL,FAIL,-0.0113,0.7305,0.7305389221556886,False,False,False,False,IC not significant after FDR
+GSPC62,A,return_5,continuous,1,PASS,PASS,0.06,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,return_5,continuous,5,FAIL,FAIL,0.0096,0.6667,0.6666666666666666,False,False,False,False,IC not significant after FDR
+GSPC62,A,return_5,continuous,20,FAIL,FAIL,-0.0055,0.8144,0.8143712574850299,False,False,False,False,IC not significant after FDR
+GSPC62,A,return_lag_2,continuous,1,FAIL,FAIL,-0.0111,0.3353,0.33532934131736525,False,False,False,False,IC not significant after FDR
+GSPC62,A,return_lag_2,continuous,5,FAIL,FAIL,-0.0105,0.4451,0.44510978043912175,False,False,False,False,IC not significant after FDR
+GSPC62,A,return_lag_2,continuous,20,FAIL,FAIL,-0.0141,0.2435,0.2435129740518962,False,False,False,False,IC not significant after FDR
+GSPC62,A,rolling_breakout_down_flag,binary,1,FAIL,FAIL,-0.0266,0.016,0.015968063872255488,True,False,False,False,IC sign not consistent across folds (0.62)
+GSPC62,A,rolling_breakout_down_flag,binary,5,FAIL,FAIL,0.0203,0.1597,0.1596806387225549,False,False,False,False,IC not significant after FDR
+GSPC62,A,rolling_breakout_down_flag,binary,20,FAIL,FAIL,0.0136,0.4112,0.4111776447105788,False,False,False,False,IC not significant after FDR
+GSPC62,A,rolling_breakout_up_flag,binary,1,FAIL,FAIL,0.014,0.2455,0.24550898203592814,False,False,False,False,IC not significant after FDR
+GSPC62,A,rolling_breakout_up_flag,binary,5,FAIL,FAIL,0.0045,0.7725,0.7724550898203593,False,False,False,False,IC not significant after FDR
+GSPC62,A,rolling_breakout_up_flag,binary,20,FAIL,FAIL,0.0091,0.6208,0.6207584830339321,False,False,False,False,IC not significant after FDR
+GSPC62,A,rolling_return_autocorr_lag1_64,continuous,1,FAIL,FAIL,-0.0229,0.0639,0.06387225548902195,False,False,False,False,IC not significant after FDR
+GSPC62,A,rolling_return_autocorr_lag1_64,continuous,5,FAIL,FAIL,-0.0395,0.1018,0.10179640718562874,False,False,False,False,IC not significant after FDR
+GSPC62,A,rolling_return_autocorr_lag1_64,continuous,20,FAIL,FAIL,-0.084,0.0359,0.03592814371257485,False,False,False,False,IC not significant after FDR
+GSPC62,A,rsi_14,continuous,1,WARN,WARN,0.0488,0.002,0.001996007984031936,True,False,True,False,IC concentrated in few regimes (consistency 0.45)
+GSPC62,A,rsi_14,continuous,5,FAIL,FAIL,0.0115,0.6028,0.6027944111776448,False,False,False,False,IC not significant after FDR
+GSPC62,A,rsi_14,continuous,20,FAIL,FAIL,-0.0194,0.5968,0.5968063872255489,False,False,False,False,IC not significant after FDR
+GSPC62,A,run_length,continuous,1,PASS,PASS,0.1032,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,run_length,continuous,5,FAIL,FAIL,0.0431,0.012,0.011976047904191617,False,False,False,False,IC not significant after FDR
+GSPC62,A,run_length,continuous,20,FAIL,FAIL,0.0085,0.6407,0.6407185628742516,False,False,False,False,IC not significant after FDR
+GSPC62,A,semivar_ratio,continuous,1,FAIL,FAIL,-0.0301,0.024,0.023952095808383235,False,False,False,False,IC not significant after FDR
+GSPC62,A,semivar_ratio,continuous,5,FAIL,FAIL,0.0026,0.9102,0.9101796407185628,False,False,False,False,IC not significant after FDR
+GSPC62,A,semivar_ratio,continuous,20,FAIL,FAIL,0.0155,0.6966,0.6966067864271457,False,False,False,False,IC not significant after FDR
+GSPC62,A,stoch_k,continuous,1,PASS,PASS,0.055,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,stoch_k,continuous,5,FAIL,FAIL,0.0018,0.9301,0.9301397205588823,False,False,False,False,IC not significant after FDR
+GSPC62,A,stoch_k,continuous,20,FAIL,FAIL,-0.0161,0.6088,0.6087824351297405,False,False,False,False,IC not significant after FDR
+GSPC62,A,structure_bias_state,categorical,1,FAIL,FAIL,0.0203,0.2255,0.22554890219560877,False,True,False,False,IC not significant after FDR
+GSPC62,A,structure_bias_state,categorical,5,FAIL,FAIL,0.0079,0.9122,0.9121756487025948,False,True,False,False,IC not significant after FDR
+GSPC62,A,structure_bias_state,categorical,20,FAIL,FAIL,0.005,0.9681,0.9680638722554891,False,True,False,False,IC not significant after FDR
+GSPC62,A,trend_state_livermore,categorical,1,FAIL,FAIL,0.0184,0.3253,0.3253493013972056,False,True,False,False,IC not significant after FDR
+GSPC62,A,trend_state_livermore,categorical,5,FAIL,FAIL,0.0241,0.5329,0.5329341317365269,False,True,False,False,IC not significant after FDR
+GSPC62,A,trend_state_livermore,categorical,20,FAIL,FAIL,0.0224,0.7924,0.7924151696606786,False,True,False,False,IC not significant after FDR
+GSPC62,A,tsi,continuous,1,FAIL,FAIL,0.0081,0.487,0.4870259481037924,False,False,False,False,IC not significant after FDR
+GSPC62,A,tsi,continuous,5,FAIL,FAIL,-0.0149,0.513,0.5129740518962076,False,False,False,False,IC not significant after FDR
+GSPC62,A,tsi,continuous,20,FAIL,FAIL,-0.04,0.3074,0.3073852295409182,False,False,False,False,IC not significant after FDR
+GSPC62,A,upper_wick_frac,continuous,1,FAIL,FAIL,-0.0098,0.4172,0.4171656686626746,False,False,False,False,IC not significant after FDR
+GSPC62,A,upper_wick_frac,continuous,5,FAIL,FAIL,-0.0077,0.5749,0.5748502994011976,False,False,False,False,IC not significant after FDR
+GSPC62,A,upper_wick_frac,continuous,20,FAIL,FAIL,-0.0347,0.0878,0.08782435129740519,False,False,False,False,IC not significant after FDR
+GSPC62,A,volume_ratio,continuous,1,WARN,WARN,0.0285,0.02,0.01996007984031936,True,False,False,False,IC concentrated in few regimes (consistency 0.48)
+GSPC62,A,volume_ratio,continuous,5,FAIL,FAIL,0.0392,0.0299,0.029940119760479042,False,False,False,False,IC not significant after FDR
+GSPC62,A,volume_ratio,continuous,20,FAIL,FAIL,0.0143,0.4711,0.47105788423153694,False,False,False,False,IC not significant after FDR
+GSPC62,A,vwap_dist,continuous,1,PASS,PASS,0.0477,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,vwap_dist,continuous,5,FAIL,FAIL,0.0063,0.7745,0.7744510978043913,False,False,False,False,IC not significant after FDR
+GSPC62,A,vwap_dist,continuous,20,FAIL,FAIL,-0.0061,0.8383,0.8383233532934131,False,False,False,False,IC not significant after FDR
+GSPC62,A,williams_r,continuous,1,PASS,PASS,0.055,0.002,0.001996007984031936,True,False,True,False,
+GSPC62,A,williams_r,continuous,5,FAIL,FAIL,0.0018,0.9301,0.9301397205588823,False,False,False,False,IC not significant after FDR
+GSPC62,A,williams_r,continuous,20,FAIL,FAIL,-0.016,0.6108,0.6107784431137725,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_dir,categorical,1,FAIL,FAIL,0.0299,0.0279,0.027944111776447105,False,True,False,False,IC not significant after FDR
+GSPC62,B,dr_dir,categorical,5,FAIL,FAIL,0.0592,0.0319,0.031936127744510975,False,True,False,False,IC not significant after FDR
+GSPC62,B,dr_dir,categorical,20,FAIL,FAIL,0.0574,0.1916,0.19161676646706588,False,True,False,False,IC not significant after FDR
+GSPC62,B,dr_ev_ms,binary,1,FAIL,FAIL,-0.0082,0.475,0.4750499001996008,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_ev_ms,binary,5,FAIL,FAIL,-0.024,0.0259,0.02594810379241517,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_ev_ms,binary,20,FAIL,FAIL,-0.0151,0.1976,0.19760479041916168,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_ev_flip,binary,1,FAIL,FAIL,0.0021,0.8563,0.8562874251497006,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_ev_flip,binary,5,FAIL,FAIL,0.0212,0.0659,0.0658682634730539,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_ev_flip,binary,20,FAIL,FAIL,0.0119,0.3234,0.32335329341317365,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_bars_since_event,continuous,1,FAIL,FAIL,-0.0038,0.7305,0.7305389221556886,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_bars_since_event,continuous,5,FAIL,FAIL,-0.0167,0.4451,0.44510978043912175,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_bars_since_event,continuous,20,FAIL,FAIL,-0.0383,0.2794,0.27944111776447106,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_last_disp,binary,1,FAIL,FAIL,0.0052,0.6986,0.6986027944111777,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_last_disp,binary,5,FAIL,FAIL,0.0135,0.6148,0.6147704590818364,False,False,False,False,IC not significant after FDR
+GSPC62,B,dr_last_disp,binary,20,FAIL,FAIL,0.07,0.0739,0.07385229540918163,False,False,False,False,IC not significant after FDR

@@ -1,0 +1,55 @@
+feature,h,ic,p,folds,verdict,reasons,assessable,leak_ok,overall,group
+temp_anom28,1,0.1309,0.014,8,FAIL,IC not significant after FDR,True,True,FAIL,candidate
+temp_anom28,7,0.1879,0.002,0,FAIL,IC sign not consistent across folds (0.00),False,True,FAIL,candidate
+hum,1,-0.0417,0.4251,8,FAIL,IC not significant after FDR,True,True,FAIL,candidate
+hum,7,0.0057,0.9042,0,FAIL,IC not significant after FDR,False,True,FAIL,candidate
+windspeed,1,-0.0206,0.6647,8,FAIL,IC not significant after FDR,True,True,FAIL,candidate
+windspeed,7,0.0887,0.0379,0,FAIL,IC not significant after FDR,False,True,FAIL,candidate
+weathersit,1,0.1958,0.004,8,PASS,,True,True,PASS,candidate
+weathersit,7,0.0342,0.6647,0,FAIL,IC not significant after FDR,False,True,PASS,candidate
+tomorrow_weekend,1,-0.0579,0.1597,8,FAIL,IC not significant after FDR,True,True,FAIL,candidate
+tomorrow_weekend,7,0.0424,0.3154,0,FAIL,IC not significant after FDR,False,True,FAIL,candidate
+demand_mom7,1,0.2532,0.002,8,PASS,,True,True,PASS,candidate
+demand_mom7,7,0.0925,0.0339,0,FAIL,IC not significant after FDR,False,True,PASS,candidate
+demand_dev28,1,0.4209,0.002,8,PASS,,True,True,PASS,candidate
+demand_dev28,7,0.2628,0.002,0,FAIL,IC sign not consistent across folds (0.00),False,True,PASS,candidate
+noise_00,1,-0.0244,0.5389,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_00,7,0.0548,0.1517,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_01,1,0.0143,0.7126,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_01,7,0.0243,0.521,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_02,1,-0.0134,0.6926,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_02,7,-0.0594,0.1098,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_03,1,-0.0796,0.0299,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_03,7,-0.0255,0.493,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_04,1,-0.0728,0.0699,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_04,7,-0.0782,0.0339,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_05,1,0.0489,0.2016,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_05,7,0.0014,0.9681,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_06,1,0.0231,0.5429,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_06,7,0.0228,0.5389,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_07,1,0.0353,0.3852,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_07,7,0.0157,0.6707,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_08,1,-0.0617,0.1158,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_08,7,-0.0185,0.6108,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_09,1,0.0332,0.3633,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_09,7,0.0835,0.0439,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_10,1,0.0117,0.8583,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_10,7,0.0005,0.998,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_11,1,0.0946,0.1477,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_11,7,0.1239,0.1138,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_12,1,-0.0096,0.8962,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_12,7,-0.0443,0.5709,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_13,1,0.106,0.1178,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_13,7,0.1302,0.0699,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_14,1,-0.062,0.3353,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_14,7,-0.013,0.8663,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_15,1,0.0001,1.0,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_15,7,0.0238,0.7804,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_16,1,-0.0511,0.4251,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_16,7,-0.044,0.513,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_17,1,-0.0276,0.6866,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_17,7,-0.0376,0.5808,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_18,1,0.0118,0.8623,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_18,7,0.1098,0.1577,0,FAIL,IC not significant after FDR,False,True,FAIL,noise
+noise_19,1,-0.0672,0.2974,8,FAIL,IC not significant after FDR,True,True,FAIL,noise
+noise_19,7,-0.1397,0.0599,0,FAIL,IC not significant after FDR,False,True,FAIL,noise

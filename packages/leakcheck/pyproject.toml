@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "leakcheck"
+version = "0.2.0"
+description = "Heuristic scanner that flags look-ahead and overfitting patterns in trading code for human review"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Mark Klementev" }]
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+leakcheck = "leakcheck.scan:main"
+
+[tool.setuptools]
+packages = ["leakcheck"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

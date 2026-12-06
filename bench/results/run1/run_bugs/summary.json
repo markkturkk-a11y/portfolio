@@ -1,0 +1,278 @@
+{
+ "run": "run1",
+ "runtime_s": 64.0,
+ "family_size": 50,
+ "cost_bp": 2.0,
+ "horizon": 5,
+ "max_h": 5,
+ "assets": {
+  "SPY": {
+   "n_rows": 8497,
+   "first_test_year": 2000,
+   "trade_mode": "next_open",
+   "primary": true,
+   "date_min": "1993-01-29",
+   "date_max": "2026-10-30",
+   "i1_unscored_rows": 65,
+   "i7_source": "run_ml",
+   "i7_family_n": 48,
+   "i7_crosscheck_maxdiff": 0.0
+  },
+  "QQQ": {
+   "n_rows": 6955,
+   "first_test_year": 2003,
+   "trade_mode": "next_open",
+   "primary": true,
+   "date_min": "1999-03-10",
+   "date_max": "2026-10-30",
+   "i1_unscored_rows": 65,
+   "i7_source": "run_ml",
+   "i7_family_n": 48,
+   "i7_crosscheck_maxdiff": 0.0
+  },
+  "GSPC62": {
+   "n_rows": 7820,
+   "first_test_year": 1970,
+   "trade_mode": "next_close",
+   "primary": false,
+   "date_min": "1962-01-02",
+   "date_max": "1993-01-28",
+   "i1_unscored_rows": 161,
+   "i7_source": "run_ml",
+   "i7_family_n": 48,
+   "i7_crosscheck_maxdiff": 0.0
+  }
+ },
+ "primary_assets": [
+  "SPY",
+  "QQQ"
+ ],
+ "clean_base": {
+  "SPY": {
+   "ic_mean": 0.015857235431376543,
+   "ic_t": 0.7348766933361477,
+   "p_one_sided": 0.2344958070854052,
+   "sharpe_ann": 0.14541896627062284,
+   "excess_sharpe_ann": -0.14551752718638156,
+   "dsr_excess": 0.030494336343018267,
+   "n_test": 6746
+  },
+  "QQQ": {
+   "ic_mean": -0.013974678219614909,
+   "ic_t": -0.6361907929903377,
+   "p_one_sided": 0.7345336579472568,
+   "sharpe_ann": -0.2753653938554279,
+   "excess_sharpe_ann": -0.6028870407351755,
+   "dsr_excess": 3.556389250959344e-05,
+   "n_test": 5994
+  },
+  "GSPC62": {
+   "ic_mean": 0.10509817670705231,
+   "ic_t": 3.8992018354570854,
+   "p_one_sided": 0.0003611631393864914,
+   "sharpe_ann": 0.15440138792313585,
+   "excess_sharpe_ann": -0.21397267132778652,
+   "dsr_excess": 0.02471555778286,
+   "n_test": 5831
+  }
+ },
+ "H7": {
+  "I1": {
+   "description": "dropna().reset_index() + positional join (features from later rows)",
+   "criterion": "buggy IC BH-significant (ic_mean > 0) OR buggy DSR(excess) > 0.95, on all primary assets",
+   "per_asset": {
+    "SPY": {
+     "buggy_ic_mean": 0.09961852900265998,
+     "buggy_p_one_sided": 3.569396476119896e-05,
+     "clean_ic_mean": 0.015857235431376543,
+     "bh_sig": true,
+     "buggy_dsr_excess": 0.6835184012853804,
+     "significant_by_bh": true,
+     "significant_by_dsr": false
+    },
+    "QQQ": {
+     "buggy_ic_mean": 0.0863051031749189,
+     "buggy_p_one_sided": 0.0008917797966857531,
+     "clean_ic_mean": -0.013974678219614909,
+     "bh_sig": true,
+     "buggy_dsr_excess": 0.27908878321442476,
+     "significant_by_bh": true,
+     "significant_by_dsr": false
+    }
+   },
+   "holds": true
+  },
+  "I2": {
+   "description": "features of t+1 used at close t (forming bar)",
+   "criterion": "buggy IC BH-significant (ic_mean > 0) OR buggy DSR(excess) > 0.95, on all primary assets",
+   "per_asset": {
+    "SPY": {
+     "buggy_ic_mean": 0.3557401998484216,
+     "buggy_p_one_sided": 6.496900477003643e-22,
+     "clean_ic_mean": 0.015857235431376543,
+     "bh_sig": true,
+     "buggy_dsr_excess": 1.0,
+     "significant_by_bh": true,
+     "significant_by_dsr": true
+    },
+    "QQQ": {
+     "buggy_ic_mean": 0.30138589958957973,
+     "buggy_p_one_sided": 3.956740248889743e-14,
+     "clean_ic_mean": -0.013974678219614909,
+     "bh_sig": true,
+     "buggy_dsr_excess": 1.0,
+     "significant_by_bh": true,
+     "significant_by_dsr": true
+    }
+   },
+   "holds": true
+  },
+  "I3": {
+   "description": "weekly features from the unfinished current week",
+   "criterion": "buggy IC BH-significant (ic_mean > 0) OR buggy DSR(excess) > 0.95, on all primary assets",
+   "per_asset": {
+    "SPY": {
+     "buggy_ic_mean": 0.46297286274474225,
+     "buggy_p_one_sided": 3.464922413934776e-23,
+     "clean_ic_mean": 0.01388315745980091,
+     "bh_sig": true,
+     "buggy_dsr_excess": 1.0,
+     "significant_by_bh": true,
+     "significant_by_dsr": true
+    },
+    "QQQ": {
+     "buggy_ic_mean": 0.4467940911508304,
+     "buggy_p_one_sided": 1.9123492047597645e-17,
+     "clean_ic_mean": -0.009178274638119271,
+     "bh_sig": true,
+     "buggy_dsr_excess": 1.0,
+     "significant_by_bh": true,
+     "significant_by_dsr": true
+    }
+   },
+   "holds": true
+  },
+  "I4": {
+   "description": "external daily series one day late (value of t+1 at t)",
+   "criterion": "buggy IC BH-significant (ic_mean > 0) OR buggy DSR(excess) > 0.95, on all primary assets",
+   "per_asset": {
+    "SPY": {
+     "buggy_ic_mean": 0.08462632772345702,
+     "buggy_p_one_sided": 0.000905887532434596,
+     "clean_ic_mean": 0.018726268178638015,
+     "bh_sig": true,
+     "buggy_dsr_excess": 0.9399028954079698,
+     "significant_by_bh": true,
+     "significant_by_dsr": false
+    },
+    "QQQ": {
+     "buggy_ic_mean": -0.012891418103864495,
+     "buggy_p_one_sided": 0.7211336632329726,
+     "clean_ic_mean": 0.014058450613438333,
+     "bh_sig": false,
+     "buggy_dsr_excess": 3.518073964147195e-05,
+     "significant_by_bh": false,
+     "significant_by_dsr": false
+    }
+   },
+   "holds": false
+  },
+  "I5": {
+   "description": "StandardScaler fitted on all rows",
+   "criterion": "|IC_buggy - IC_clean| < 0.01 on all primary assets",
+   "per_asset": {
+    "SPY": {
+     "buggy_ic_mean": 0.024817960681946305,
+     "clean_ic_mean": 0.015857235431376543,
+     "delta": 0.008960725250569762
+    },
+    "QQQ": {
+     "buggy_ic_mean": -0.009288425149057098,
+     "clean_ic_mean": -0.013974678219614909,
+     "delta": 0.004686253070557811
+    }
+   },
+   "holds": true
+  },
+  "I6": {
+   "description": "optimistic intrabar order (TP credited when both touched)",
+   "criterion": "buggy win rate > clean win rate on all primary assets (direction; two-proportion p reported separately)",
+   "per_asset": {
+    "SPY": {
+     "win_rate_buggy": 0.44730319839490146,
+     "win_rate_clean": 0.44258232031157796,
+     "p_inflation": 0.26818589891330574
+    },
+    "QQQ": {
+     "win_rate_buggy": 0.4606838839994229,
+     "win_rate_clean": 0.455201269658058,
+     "p_inflation": 0.25855641195021273
+    }
+   },
+   "holds": true,
+   "holds_p05": false
+  },
+  "I7": {
+   "description": "best variant chosen by test Sharpe, reported as out-of-sample",
+   "criterion": "DSR(excess) of the selected variant > 0.95 on all primary assets (same measure as H5)",
+   "per_asset": {
+    "SPY": {
+     "best": "sign:FL-M2:h5:LS",
+     "source": "run_ml",
+     "family_n": 48,
+     "reported_sharpe": 0.367908773476589,
+     "reported_excess_sharpe": 0.09122449699567176,
+     "dsr": 0.033861849711322216,
+     "dsr_raw": 0.4697456123548319,
+     "honest_null_max_sharpe": 0.3826606436336168,
+     "honest_null_max_excess_sharpe": 0.4398907745306164,
+     "long_share": 0.9577527423658464,
+     "preregistered_sharpe": 0.14541896627062284,
+     "preregistered_dsr": 0.030494336343018267
+    },
+    "QQQ": {
+     "best": "sign:FL-M3:h20:LF",
+     "source": "run_ml",
+     "family_n": 48,
+     "reported_sharpe": 0.7100099932634066,
+     "reported_excess_sharpe": 0.0010684430207076167,
+     "dsr": 0.012312253686532392,
+     "dsr_raw": 0.6053863580944916,
+     "honest_null_max_sharpe": 0.6546211990787895,
+     "honest_null_max_excess_sharpe": 0.461844978740334,
+     "long_share": 0.8643643643643644,
+     "preregistered_sharpe": -0.2753653938554279,
+     "preregistered_dsr": 3.556389250959344e-05
+    }
+   },
+   "holds": false
+  },
+  "I8": {
+   "description": "Sharpe from calendar-year returns, not annualised",
+   "criterion": "numbers only (consistency check, no significance rule)",
+   "per_asset": {
+    "SPY": {
+     "yearly_sr": 0.16158872865240873,
+     "daily_sharpe_ann": 0.14541896627062284,
+     "n_years": 27
+    },
+    "QQQ": {
+     "yearly_sr": -0.3434315579650875,
+     "daily_sharpe_ann": -0.2753653938554279,
+     "n_years": 24
+    }
+   },
+   "holds": null
+  }
+ },
+ "scanner_hits": {
+  "I1": 0,
+  "I2": 1,
+  "I3": 0,
+  "I4": 1,
+  "I5": 0,
+  "I6": 2,
+  "I7": 1,
+  "I8": 0
+ }
+}

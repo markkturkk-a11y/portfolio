@@ -1,0 +1,12 @@
+# Dependencies of the benchmark runners and their unit tests (bench/tests).
+# The Chronos-2 step needs its own environment: see the docstring of bench/run_chronos.py.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+catboost>=1.2
+hmmlearn>=0.3
+pyarrow>=14
+PyYAML>=6.0
+matplotlib>=3.7
+pytest>=7.4

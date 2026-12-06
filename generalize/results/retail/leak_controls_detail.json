@@ -1,0 +1,28 @@
+{
+  "L1_next_value": {
+    "leak_passed": false,
+    "n_checked": 603,
+    "n_mismatch": 602,
+    "first_mismatch": {
+      "pos": 1,
+      "full": 73090.58,
+      "online": null
+    }
+  },
+  "L2_centred_n_customers": {
+    "leak_passed": false,
+    "n_checked": 603,
+    "n_mismatch": 598,
+    "first_mismatch": {
+      "pos": 3,
+      "full": 4.268821370614284,
+      "online": null
+    }
+  },
+  "L3_outcome_column": {
+    "leak_passed": true,
+    "n_checked": 603,
+    "n_mismatch": 0,
+    "first_mismatch": null
+  }
+}

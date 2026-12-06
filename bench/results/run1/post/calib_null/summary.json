@@ -1,0 +1,502 @@
+{
+ "analysis": "P7 null calibration of feature_lab (full mode, D5 labels); post-hoc, exploratory, changes no verdict",
+ "run": "run1",
+ "assets": [
+  "SPY"
+ ],
+ "kinds": [
+  "iid",
+  "ar09",
+  "ar099",
+  "rw"
+ ],
+ "per_kind": 50,
+ "horizons": [
+  1,
+  5,
+  20
+ ],
+ "alpha_fdr": 0.05,
+ "alpha_false_pass": 0.05,
+ "noise": {
+  "calendar": [
+   "1950-01-02",
+   "2030-12-31"
+  ],
+  "kind_offset": {
+   "iid": 0,
+   "ar09": 1000,
+   "ar099": 2000,
+   "rw": 3000
+  },
+  "phi": {
+   "ar09": 0.9,
+   "ar099": 0.99
+  },
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49
+  ]
+ },
+ "power_target": 0.8,
+ "families": {
+  "feature_lab_fdr": "per asset x horizon over the noise features of batch N (one run_check per asset)",
+  "bh_all": "per asset over all horizons x noise features (batch N only). run1 used batch A + B (228 tests per asset, R5), so the PASS vs PASS(weak) split is not run1's split; false_pass_rate is unaffected",
+  "pooled_ci": "Wilson intervals assume independent trials; META seed = seed for all kinds, so features with the same seed index share one block-permutation stream and the ALL intervals are slightly optimistic"
+ },
+ "settings": {
+  "fl_leak_samples": 5000,
+  "fl_permutation_n": 500,
+  "fl_folds": 8,
+  "bootstrap_reps": 2000
+ },
+ "feature_lab_horizons": [
+  1,
+  5,
+  20
+ ],
+ "block": 20,
+ "embargo": 20,
+ "config_path": "bench/results/run1/post/calib_null/config_run1.yaml",
+ "n_features": {
+  "SPY": 200
+ },
+ "datasets": {
+  "SPY": {
+   "symbol": "SPY",
+   "tf": "d1",
+   "rows": 8497,
+   "start": "1993-01-29 21:00:00+00:00",
+   "end": "2026-10-30 20:00:00+00:00",
+   "sha1": "2350170e059806ab1ef0c2b0636b58f525bee0b8"
+  }
+ },
+ "pvalue_recompute_mismatches": 0,
+ "fdr_reason_checked": 600,
+ "fdr_reason_mismatches": 0,
+ "results": {
+  "SPY": {
+   "iid": {
+    "1": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.06,
+     "share_p_lt_05_ci95": [
+      0.02061497034897397,
+      0.16217091688838173
+     ],
+     "ks_p_uniform": 0.8260560331596144,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    },
+    "5": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.06,
+     "share_p_lt_05_ci95": [
+      0.02061497034897397,
+      0.16217091688838173
+     ],
+     "ks_p_uniform": 0.9094408943458048,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    },
+    "20": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.06,
+     "share_p_lt_05_ci95": [
+      0.02061497034897397,
+      0.16217091688838173
+     ],
+     "ks_p_uniform": 0.9225411992701695,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    }
+   },
+   "ar09": {
+    "1": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.02,
+     "share_p_lt_05_ci95": [
+      0.003539259271646236,
+      0.10495443589637815
+     ],
+     "ks_p_uniform": 0.8579713663891932,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    },
+    "5": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.04,
+     "share_p_lt_05_ci95": [
+      0.011038884327619805,
+      0.1346009068750702
+     ],
+     "ks_p_uniform": 0.027575846166786766,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    },
+    "20": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.1,
+     "share_p_lt_05_ci95": [
+      0.04347576493189041,
+      0.21360231437479654
+     ],
+     "ks_p_uniform": 0.5659478233779117,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    }
+   },
+   "ar099": {
+    "1": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.06,
+     "share_p_lt_05_ci95": [
+      0.02061497034897397,
+      0.16217091688838173
+     ],
+     "ks_p_uniform": 0.9561798670415025,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    },
+    "5": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.04,
+     "share_p_lt_05_ci95": [
+      0.011038884327619805,
+      0.1346009068750702
+     ],
+     "ks_p_uniform": 0.10143820872266418,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    },
+    "20": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.14,
+     "share_p_lt_05_ci95": [
+      0.06950833427016294,
+      0.2618619371058554
+     ],
+     "ks_p_uniform": 0.11683357516274195,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    }
+   },
+   "rw": {
+    "1": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.18,
+     "share_p_lt_05_ci95": [
+      0.09770192670234178,
+      0.30796053674300783
+     ],
+     "ks_p_uniform": 0.0002417119170562431,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    },
+    "5": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.12,
+     "share_p_lt_05_ci95": [
+      0.05617600150932274,
+      0.23804817383202992
+     ],
+     "ks_p_uniform": 0.012668997463017084,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    },
+    "20": {
+     "n": 50,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 50
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      6.938893903907228e-18,
+      0.07134759913335872
+     ],
+     "share_p_lt_05": 0.16,
+     "share_p_lt_05_ci95": [
+      0.08337420678033404,
+      0.2851421606303499
+     ],
+     "ks_p_uniform": 0.002146717526122499,
+     "anti_conservative": false,
+     "flag_min_count": 6,
+     "min_detectable_false_pass_rate": 0.1535224275751334
+    }
+   },
+   "ALL": {
+    "1": {
+     "n": 200,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 200
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      1.734723475976807e-18,
+      0.018845326377266575
+     ],
+     "share_p_lt_05": 0.08,
+     "share_p_lt_05_ci95": [
+      0.049840585889759974,
+      0.12598948826714396
+     ],
+     "ks_p_uniform": 0.1098442125223017,
+     "anti_conservative": false,
+     "flag_min_count": 17,
+     "min_detectable_false_pass_rate": 0.10057508224739647
+    },
+    "5": {
+     "n": 200,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 200
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      1.734723475976807e-18,
+      0.018845326377266575
+     ],
+     "share_p_lt_05": 0.065,
+     "share_p_lt_05_ci95": [
+      0.03837635464915299,
+      0.10801907929906895
+     ],
+     "ks_p_uniform": 0.46763249367617665,
+     "anti_conservative": false,
+     "flag_min_count": 17,
+     "min_detectable_false_pass_rate": 0.10057508224739647
+    },
+    "20": {
+     "n": 200,
+     "counts": {
+      "PASS": 0,
+      "PASS(weak)": 0,
+      "WARN": 0,
+      "FAIL": 200
+     },
+     "false_pass_rate": 0.0,
+     "false_pass_ci95": [
+      1.734723475976807e-18,
+      0.018845326377266575
+     ],
+     "share_p_lt_05": 0.115,
+     "share_p_lt_05_ci95": [
+      0.07786373232561955,
+      0.16664716898487572
+     ],
+     "ks_p_uniform": 0.00585254500649248,
+     "anti_conservative": false,
+     "flag_min_count": 17,
+     "min_detectable_false_pass_rate": 0.10057508224739647
+    }
+   }
+  }
+ },
+ "reading": [
+  "SPY kind=iid h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=iid h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=iid h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ar09 h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ar09 h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ar09 h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ar099 h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ar099 h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ar099 h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=rw h=1: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=rw h=5: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=rw h=20: n=50 false PASS 0.000 [0.000, 0.071] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.154 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ALL h=1: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ALL h=5: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration",
+  "SPY kind=ALL h=20: n=200 false PASS 0.000 [0.000, 0.019] -> not flagged (Wilson lower bound <= 0.05); no power to flag rates below 0.101 at this n (power 0.8). Not evidence of calibration"
+ ],
+ "runtime_s": 3531.5
+}

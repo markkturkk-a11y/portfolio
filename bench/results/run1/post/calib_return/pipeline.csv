@@ -1,0 +1,301 @@
+asset,variant,beta,seed,horizon,feature,verdict,label,ic,p_written,p_exact,fdr_passed,bh_all,reasons,run_dir,runtime_s
+SPY,iid,0.0,0,1,ctrl_SPY_iid_b0_s0,FAIL,FAIL,0.0086,0.4291,0.4291417165668663,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s0_235017,17.61
+SPY,iid,0.0,0,5,ctrl_SPY_iid_b0_s0,FAIL,FAIL,-0.0066,0.5389,0.5389221556886228,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s0_235017,17.61
+SPY,iid,0.0,0,20,ctrl_SPY_iid_b0_s0,FAIL,FAIL,-0.0014,0.8982,0.8982035928143712,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s0_235017,17.61
+SPY,iid,0.02,0,1,ctrl_SPY_iid_b0.02_s0,PASS,PASS,0.0349,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.02_s0_31f3b4,17.63
+SPY,iid,0.02,0,5,ctrl_SPY_iid_b0.02_s0,FAIL,FAIL,0.0051,0.6427,0.6427145708582834,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s0_31f3b4,17.63
+SPY,iid,0.02,0,20,ctrl_SPY_iid_b0.02_s0,FAIL,FAIL,0.0043,0.7006,0.7005988023952096,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s0_31f3b4,17.63
+SPY,iid,0.04,0,1,ctrl_SPY_iid_b0.04_s0,PASS,PASS,0.061,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s0_027c77,17.56
+SPY,iid,0.04,0,5,ctrl_SPY_iid_b0.04_s0,FAIL,FAIL,0.0167,0.1058,0.10578842315369262,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s0_027c77,17.56
+SPY,iid,0.04,0,20,ctrl_SPY_iid_b0.04_s0,FAIL,FAIL,0.01,0.3533,0.3532934131736527,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s0_027c77,17.56
+SPY,iid,0.06,0,1,ctrl_SPY_iid_b0.06_s0,PASS,PASS,0.0869,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s0_479f1e,17.71
+SPY,iid,0.06,0,5,ctrl_SPY_iid_b0.06_s0,FAIL,FAIL,0.0283,0.008,0.007984031936127744,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.06_s0_479f1e,17.71
+SPY,iid,0.06,0,20,ctrl_SPY_iid_b0.06_s0,FAIL,FAIL,0.0157,0.1517,0.15169660678642716,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s0_479f1e,17.71
+SPY,iid,0.1,0,1,ctrl_SPY_iid_b0.1_s0,PASS,PASS,0.1377,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s0_dae662,17.71
+SPY,iid,0.1,0,5,ctrl_SPY_iid_b0.1_s0,FAIL,FAIL,0.0512,0.002,0.001996007984031936,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.1_s0_dae662,17.71
+SPY,iid,0.1,0,20,ctrl_SPY_iid_b0.1_s0,PASS,PASS,0.0266,0.014,0.013972055888223553,True,True,,ctrl_SPY_iid_b0.1_s0_dae662,17.71
+SPY,iid,0.0,1,1,ctrl_SPY_iid_b0_s1,FAIL,FAIL,-0.0191,0.0758,0.07584830339321358,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s1_235017,17.64
+SPY,iid,0.0,1,5,ctrl_SPY_iid_b0_s1,FAIL,FAIL,-0.003,0.7725,0.7724550898203593,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s1_235017,17.64
+SPY,iid,0.0,1,20,ctrl_SPY_iid_b0_s1,FAIL,FAIL,0.0075,0.477,0.47704590818363274,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s1_235017,17.64
+SPY,iid,0.02,1,1,ctrl_SPY_iid_b0.02_s1,FAIL,FAIL,0.0067,0.517,0.5169660678642715,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s1_e8bf7f,17.78
+SPY,iid,0.02,1,5,ctrl_SPY_iid_b0.02_s1,FAIL,FAIL,0.0085,0.4571,0.45708582834331335,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s1_e8bf7f,17.78
+SPY,iid,0.02,1,20,ctrl_SPY_iid_b0.02_s1,FAIL,FAIL,0.0135,0.2255,0.22554890219560877,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s1_e8bf7f,17.78
+SPY,iid,0.04,1,1,ctrl_SPY_iid_b0.04_s1,PASS,PASS,0.0325,0.006,0.005988023952095809,True,True,,ctrl_SPY_iid_b0.04_s1_61008f,17.59
+SPY,iid,0.04,1,5,ctrl_SPY_iid_b0.04_s1,FAIL,FAIL,0.02,0.0539,0.05389221556886228,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s1_61008f,17.59
+SPY,iid,0.04,1,20,ctrl_SPY_iid_b0.04_s1,FAIL,FAIL,0.0194,0.0739,0.07385229540918163,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s1_61008f,17.59
+SPY,iid,0.06,1,1,ctrl_SPY_iid_b0.06_s1,PASS,PASS,0.0581,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s1_6ff3d5,17.61
+SPY,iid,0.06,1,5,ctrl_SPY_iid_b0.06_s1,FAIL,FAIL,0.0313,0.006,0.005988023952095809,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.06_s1_6ff3d5,17.61
+SPY,iid,0.06,1,20,ctrl_SPY_iid_b0.06_s1,FAIL,FAIL,0.0252,0.024,0.023952095808383235,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.06_s1_6ff3d5,17.61
+SPY,iid,0.1,1,1,ctrl_SPY_iid_b0.1_s1,PASS,PASS,0.1087,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s1_1ef38b,17.56
+SPY,iid,0.1,1,5,ctrl_SPY_iid_b0.1_s1,PASS,PASS,0.0538,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s1_1ef38b,17.56
+SPY,iid,0.1,1,20,ctrl_SPY_iid_b0.1_s1,FAIL,FAIL,0.0366,0.004,0.003992015968063872,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.1_s1_1ef38b,17.56
+SPY,iid,0.0,2,1,ctrl_SPY_iid_b0_s2,FAIL,FAIL,0.0007,0.9381,0.93812375249501,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s2_235017,17.63
+SPY,iid,0.0,2,5,ctrl_SPY_iid_b0_s2,FAIL,FAIL,-0.0188,0.0818,0.08183632734530938,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s2_235017,17.63
+SPY,iid,0.0,2,20,ctrl_SPY_iid_b0_s2,FAIL,FAIL,-0.0129,0.2136,0.21357285429141717,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s2_235017,17.63
+SPY,iid,0.02,2,1,ctrl_SPY_iid_b0.02_s2,PASS,PASS,0.0269,0.016,0.015968063872255488,True,True,,ctrl_SPY_iid_b0.02_s2_4dc423,17.61
+SPY,iid,0.02,2,5,ctrl_SPY_iid_b0.02_s2,FAIL,FAIL,-0.0077,0.515,0.5149700598802395,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s2_4dc423,17.61
+SPY,iid,0.02,2,20,ctrl_SPY_iid_b0.02_s2,FAIL,FAIL,-0.0071,0.489,0.48902195608782434,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s2_4dc423,17.61
+SPY,iid,0.04,2,1,ctrl_SPY_iid_b0.04_s2,PASS,PASS,0.053,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s2_65ab28,17.58
+SPY,iid,0.04,2,5,ctrl_SPY_iid_b0.04_s2,FAIL,FAIL,0.0035,0.7764,0.7764471057884231,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s2_65ab28,17.58
+SPY,iid,0.04,2,20,ctrl_SPY_iid_b0.04_s2,FAIL,FAIL,-0.0012,0.8962,0.8962075848303394,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s2_65ab28,17.58
+SPY,iid,0.06,2,1,ctrl_SPY_iid_b0.06_s2,PASS,PASS,0.0787,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s2_56c30a,17.53
+SPY,iid,0.06,2,5,ctrl_SPY_iid_b0.06_s2,FAIL,FAIL,0.0145,0.1976,0.19760479041916168,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s2_56c30a,17.53
+SPY,iid,0.06,2,20,ctrl_SPY_iid_b0.06_s2,FAIL,FAIL,0.0047,0.6447,0.6447105788423154,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s2_56c30a,17.53
+SPY,iid,0.1,2,1,ctrl_SPY_iid_b0.1_s2,PASS,PASS,0.1292,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s2_037b30,17.51
+SPY,iid,0.1,2,5,ctrl_SPY_iid_b0.1_s2,FAIL,FAIL,0.0364,0.002,0.001996007984031936,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.1_s2_037b30,17.51
+SPY,iid,0.1,2,20,ctrl_SPY_iid_b0.1_s2,FAIL,FAIL,0.0162,0.1257,0.12574850299401197,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.1_s2_037b30,17.51
+SPY,iid,0.0,3,1,ctrl_SPY_iid_b0_s3,FAIL,FAIL,0.0136,0.2056,0.2055888223552894,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s3_235017,17.54
+SPY,iid,0.0,3,5,ctrl_SPY_iid_b0_s3,FAIL,FAIL,0.0013,0.8842,0.8842315369261478,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s3_235017,17.54
+SPY,iid,0.0,3,20,ctrl_SPY_iid_b0_s3,FAIL,FAIL,-0.0077,0.499,0.499001996007984,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s3_235017,17.54
+SPY,iid,0.02,3,1,ctrl_SPY_iid_b0.02_s3,PASS,PASS,0.0402,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.02_s3_95abb7,17.6
+SPY,iid,0.02,3,5,ctrl_SPY_iid_b0.02_s3,FAIL,FAIL,0.0136,0.2056,0.2055888223552894,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s3_95abb7,17.6
+SPY,iid,0.02,3,20,ctrl_SPY_iid_b0.02_s3,FAIL,FAIL,-0.0013,0.9082,0.908183632734531,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s3_95abb7,17.6
+SPY,iid,0.04,3,1,ctrl_SPY_iid_b0.04_s3,PASS,PASS,0.0666,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s3_3e66ca,17.76
+SPY,iid,0.04,3,5,ctrl_SPY_iid_b0.04_s3,PASS,PASS,0.0258,0.02,0.01996007984031936,True,True,,ctrl_SPY_iid_b0.04_s3_3e66ca,17.76
+SPY,iid,0.04,3,20,ctrl_SPY_iid_b0.04_s3,FAIL,FAIL,0.005,0.6487,0.6487025948103793,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s3_3e66ca,17.76
+SPY,iid,0.06,3,1,ctrl_SPY_iid_b0.06_s3,PASS,PASS,0.0928,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s3_5e7ccf,17.83
+SPY,iid,0.06,3,5,ctrl_SPY_iid_b0.06_s3,PASS,PASS,0.038,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s3_5e7ccf,17.83
+SPY,iid,0.06,3,20,ctrl_SPY_iid_b0.06_s3,FAIL,FAIL,0.0111,0.3214,0.3213572854291417,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s3_5e7ccf,17.83
+SPY,iid,0.1,3,1,ctrl_SPY_iid_b0.1_s3,PASS,PASS,0.1444,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s3_3f16d3,17.51
+SPY,iid,0.1,3,5,ctrl_SPY_iid_b0.1_s3,PASS,PASS,0.0619,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s3_3f16d3,17.51
+SPY,iid,0.1,3,20,ctrl_SPY_iid_b0.1_s3,FAIL,FAIL,0.0233,0.0279,0.027944111776447105,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.1_s3_3f16d3,17.51
+SPY,iid,0.0,4,1,ctrl_SPY_iid_b0_s4,FAIL,FAIL,0.0194,0.0699,0.06986027944111776,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s4_235017,17.59
+SPY,iid,0.0,4,5,ctrl_SPY_iid_b0_s4,FAIL,FAIL,-0.0151,0.1896,0.18962075848303392,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s4_235017,17.59
+SPY,iid,0.0,4,20,ctrl_SPY_iid_b0_s4,FAIL,FAIL,-0.0062,0.5848,0.5848303393213573,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s4_235017,17.59
+SPY,iid,0.02,4,1,ctrl_SPY_iid_b0.02_s4,PASS,PASS,0.0455,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.02_s4_de4127,17.65
+SPY,iid,0.02,4,5,ctrl_SPY_iid_b0.02_s4,FAIL,FAIL,-0.0039,0.7345,0.7345309381237525,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s4_de4127,17.65
+SPY,iid,0.02,4,20,ctrl_SPY_iid_b0.02_s4,FAIL,FAIL,0.0001,0.986,0.9860279441117764,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s4_de4127,17.65
+SPY,iid,0.04,4,1,ctrl_SPY_iid_b0.04_s4,PASS,PASS,0.0714,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s4_7e54cd,17.61
+SPY,iid,0.04,4,5,ctrl_SPY_iid_b0.04_s4,FAIL,FAIL,0.0073,0.5289,0.5289421157684631,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s4_7e54cd,17.61
+SPY,iid,0.04,4,20,ctrl_SPY_iid_b0.04_s4,FAIL,FAIL,0.0065,0.5768,0.5768463073852296,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s4_7e54cd,17.61
+SPY,iid,0.06,4,1,ctrl_SPY_iid_b0.06_s4,PASS,PASS,0.0972,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s4_067822,17.58
+SPY,iid,0.06,4,5,ctrl_SPY_iid_b0.06_s4,FAIL,FAIL,0.0183,0.1058,0.10578842315369262,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s4_067822,17.58
+SPY,iid,0.06,4,20,ctrl_SPY_iid_b0.06_s4,FAIL,FAIL,0.0128,0.2176,0.21756487025948104,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s4_067822,17.58
+SPY,iid,0.1,4,1,ctrl_SPY_iid_b0.1_s4,PASS,PASS,0.1475,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s4_4e9528,17.89
+SPY,iid,0.1,4,5,ctrl_SPY_iid_b0.1_s4,PASS,PASS,0.0403,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s4_4e9528,17.89
+SPY,iid,0.1,4,20,ctrl_SPY_iid_b0.1_s4,PASS,PASS,0.0251,0.022,0.021956087824351298,True,True,,ctrl_SPY_iid_b0.1_s4_4e9528,17.89
+SPY,iid,0.0,5,1,ctrl_SPY_iid_b0_s5,FAIL,FAIL,-0.0157,0.1397,0.13972055888223553,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s5_235017,17.63
+SPY,iid,0.0,5,5,ctrl_SPY_iid_b0_s5,FAIL,FAIL,-0.0048,0.6607,0.6606786427145709,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s5_235017,17.63
+SPY,iid,0.0,5,20,ctrl_SPY_iid_b0_s5,FAIL,FAIL,-0.0071,0.525,0.5249500998003992,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s5_235017,17.63
+SPY,iid,0.02,5,1,ctrl_SPY_iid_b0.02_s5,FAIL,FAIL,0.0109,0.3194,0.3193612774451098,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s5_6397b4,17.58
+SPY,iid,0.02,5,5,ctrl_SPY_iid_b0.02_s5,FAIL,FAIL,0.0071,0.497,0.49700598802395207,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s5_6397b4,17.58
+SPY,iid,0.02,5,20,ctrl_SPY_iid_b0.02_s5,FAIL,FAIL,-0.0008,0.9321,0.9321357285429142,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s5_6397b4,17.58
+SPY,iid,0.04,5,1,ctrl_SPY_iid_b0.04_s5,PASS,PASS,0.0373,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s5_86affb,17.62
+SPY,iid,0.04,5,5,ctrl_SPY_iid_b0.04_s5,FAIL,FAIL,0.0189,0.0858,0.08582834331337326,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s5_86affb,17.62
+SPY,iid,0.04,5,20,ctrl_SPY_iid_b0.04_s5,FAIL,FAIL,0.0055,0.6248,0.624750499001996,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s5_86affb,17.62
+SPY,iid,0.06,5,1,ctrl_SPY_iid_b0.06_s5,PASS,PASS,0.0635,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s5_ed9ea7,17.56
+SPY,iid,0.06,5,5,ctrl_SPY_iid_b0.06_s5,PASS,PASS,0.0305,0.006,0.005988023952095809,True,True,,ctrl_SPY_iid_b0.06_s5_ed9ea7,17.56
+SPY,iid,0.06,5,20,ctrl_SPY_iid_b0.06_s5,FAIL,FAIL,0.0118,0.3134,0.313373253493014,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s5_ed9ea7,17.56
+SPY,iid,0.1,5,1,ctrl_SPY_iid_b0.1_s5,PASS,PASS,0.1149,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s5_e0d4c9,17.52
+SPY,iid,0.1,5,5,ctrl_SPY_iid_b0.1_s5,PASS,PASS,0.0535,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s5_e0d4c9,17.52
+SPY,iid,0.1,5,20,ctrl_SPY_iid_b0.1_s5,FAIL,FAIL,0.0242,0.0339,0.033932135728542916,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.1_s5_e0d4c9,17.52
+SPY,iid,0.0,6,1,ctrl_SPY_iid_b0_s6,FAIL,FAIL,0.0076,0.4671,0.46706586826347307,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s6_235017,17.61
+SPY,iid,0.0,6,5,ctrl_SPY_iid_b0_s6,FAIL,FAIL,0.0067,0.5569,0.5568862275449101,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s6_235017,17.61
+SPY,iid,0.0,6,20,ctrl_SPY_iid_b0_s6,FAIL,FAIL,0.0,0.996,0.9960079840319361,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s6_235017,17.61
+SPY,iid,0.02,6,1,ctrl_SPY_iid_b0.02_s6,PASS,PASS,0.034,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.02_s6_7f7a20,17.61
+SPY,iid,0.02,6,5,ctrl_SPY_iid_b0.02_s6,FAIL,FAIL,0.0179,0.0978,0.09780439121756487,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s6_7f7a20,17.61
+SPY,iid,0.02,6,20,ctrl_SPY_iid_b0.02_s6,FAIL,FAIL,0.0055,0.5768,0.5768463073852296,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s6_7f7a20,17.61
+SPY,iid,0.04,6,1,ctrl_SPY_iid_b0.04_s6,PASS,PASS,0.0604,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s6_7e1e37,17.58
+SPY,iid,0.04,6,5,ctrl_SPY_iid_b0.04_s6,FAIL,FAIL,0.0291,0.008,0.007984031936127744,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.04_s6_7e1e37,17.58
+SPY,iid,0.04,6,20,ctrl_SPY_iid_b0.04_s6,FAIL,FAIL,0.011,0.2435,0.2435129740518962,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s6_7e1e37,17.58
+SPY,iid,0.06,6,1,ctrl_SPY_iid_b0.06_s6,PASS,PASS,0.0866,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s6_040b2c,17.74
+SPY,iid,0.06,6,5,ctrl_SPY_iid_b0.06_s6,FAIL,FAIL,0.0402,0.002,0.001996007984031936,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.06_s6_040b2c,17.74
+SPY,iid,0.06,6,20,ctrl_SPY_iid_b0.06_s6,FAIL,FAIL,0.0165,0.1038,0.10379241516966067,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s6_040b2c,17.74
+SPY,iid,0.1,6,1,ctrl_SPY_iid_b0.1_s6,PASS,PASS,0.1377,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s6_cf4549,17.91
+SPY,iid,0.1,6,5,ctrl_SPY_iid_b0.1_s6,PASS,PASS,0.062,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s6_cf4549,17.91
+SPY,iid,0.1,6,20,ctrl_SPY_iid_b0.1_s6,FAIL,FAIL,0.0273,0.01,0.00998003992015968,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.1_s6_cf4549,17.91
+SPY,iid,0.0,7,1,ctrl_SPY_iid_b0_s7,FAIL,FAIL,0.0004,0.9681,0.9680638722554891,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s7_235017,17.85
+SPY,iid,0.0,7,5,ctrl_SPY_iid_b0_s7,FAIL,FAIL,0.0048,0.6427,0.6427145708582834,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s7_235017,17.85
+SPY,iid,0.0,7,20,ctrl_SPY_iid_b0_s7,FAIL,FAIL,-0.0002,0.994,0.9940119760479041,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s7_235017,17.85
+SPY,iid,0.02,7,1,ctrl_SPY_iid_b0.02_s7,PASS,PASS,0.0262,0.014,0.013972055888223553,True,True,,ctrl_SPY_iid_b0.02_s7_03ce91,18.22
+SPY,iid,0.02,7,5,ctrl_SPY_iid_b0.02_s7,FAIL,FAIL,0.0164,0.1377,0.1377245508982036,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s7_03ce91,18.22
+SPY,iid,0.02,7,20,ctrl_SPY_iid_b0.02_s7,FAIL,FAIL,0.0058,0.5888,0.5888223552894212,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s7_03ce91,18.22
+SPY,iid,0.04,7,1,ctrl_SPY_iid_b0.04_s7,PASS,PASS,0.0518,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s7_4ea314,17.83
+SPY,iid,0.04,7,5,ctrl_SPY_iid_b0.04_s7,PASS,PASS,0.0279,0.006,0.005988023952095809,True,True,,ctrl_SPY_iid_b0.04_s7_4ea314,17.83
+SPY,iid,0.04,7,20,ctrl_SPY_iid_b0.04_s7,FAIL,FAIL,0.0117,0.2934,0.2934131736526946,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s7_4ea314,17.83
+SPY,iid,0.06,7,1,ctrl_SPY_iid_b0.06_s7,PASS,PASS,0.0772,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s7_0cc66d,18.23
+SPY,iid,0.06,7,5,ctrl_SPY_iid_b0.06_s7,PASS,PASS,0.0394,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s7_0cc66d,18.23
+SPY,iid,0.06,7,20,ctrl_SPY_iid_b0.06_s7,FAIL,FAIL,0.0175,0.0958,0.09580838323353294,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s7_0cc66d,18.23
+SPY,iid,0.1,7,1,ctrl_SPY_iid_b0.1_s7,PASS,PASS,0.1272,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s7_cf6e07,17.81
+SPY,iid,0.1,7,5,ctrl_SPY_iid_b0.1_s7,PASS,PASS,0.0621,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s7_cf6e07,17.81
+SPY,iid,0.1,7,20,ctrl_SPY_iid_b0.1_s7,FAIL,FAIL,0.029,0.008,0.007984031936127744,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.1_s7_cf6e07,17.81
+SPY,iid,0.0,8,1,ctrl_SPY_iid_b0_s8,FAIL,FAIL,-0.0058,0.6307,0.6307385229540918,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s8_235017,18.43
+SPY,iid,0.0,8,5,ctrl_SPY_iid_b0_s8,FAIL,FAIL,-0.0078,0.475,0.4750499001996008,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s8_235017,18.43
+SPY,iid,0.0,8,20,ctrl_SPY_iid_b0_s8,FAIL,FAIL,0.0033,0.7764,0.7764471057884231,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s8_235017,18.43
+SPY,iid,0.02,8,1,ctrl_SPY_iid_b0.02_s8,FAIL,FAIL,0.0202,0.0719,0.0718562874251497,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s8_f05479,17.66
+SPY,iid,0.02,8,5,ctrl_SPY_iid_b0.02_s8,FAIL,FAIL,0.0036,0.7405,0.7405189620758483,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s8_f05479,17.66
+SPY,iid,0.02,8,20,ctrl_SPY_iid_b0.02_s8,FAIL,FAIL,0.0097,0.3513,0.35129740518962077,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s8_f05479,17.66
+SPY,iid,0.04,8,1,ctrl_SPY_iid_b0.04_s8,PASS,PASS,0.0459,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s8_d6d83f,17.95
+SPY,iid,0.04,8,5,ctrl_SPY_iid_b0.04_s8,FAIL,FAIL,0.0149,0.1597,0.1596806387225549,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s8_d6d83f,17.95
+SPY,iid,0.04,8,20,ctrl_SPY_iid_b0.04_s8,FAIL,FAIL,0.0161,0.1597,0.1596806387225549,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.04_s8_d6d83f,17.95
+SPY,iid,0.06,8,1,ctrl_SPY_iid_b0.06_s8,PASS,PASS,0.0716,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s8_5dc137,17.63
+SPY,iid,0.06,8,5,ctrl_SPY_iid_b0.06_s8,FAIL,FAIL,0.0263,0.016,0.015968063872255488,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.06_s8_5dc137,17.63
+SPY,iid,0.06,8,20,ctrl_SPY_iid_b0.06_s8,FAIL,FAIL,0.0224,0.0599,0.059880239520958084,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.06_s8_5dc137,17.63
+SPY,iid,0.1,8,1,ctrl_SPY_iid_b0.1_s8,PASS,PASS,0.1218,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s8_87ddea,17.68
+SPY,iid,0.1,8,5,ctrl_SPY_iid_b0.1_s8,FAIL,FAIL,0.0486,0.002,0.001996007984031936,True,True,IC sign not consistent across folds (0.50),ctrl_SPY_iid_b0.1_s8_87ddea,17.68
+SPY,iid,0.1,8,20,ctrl_SPY_iid_b0.1_s8,FAIL,FAIL,0.0349,0.002,0.001996007984031936,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.1_s8_87ddea,17.68
+SPY,iid,0.0,9,1,ctrl_SPY_iid_b0_s9,FAIL,FAIL,0.0113,0.2894,0.2894211576846307,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s9_235017,17.72
+SPY,iid,0.0,9,5,ctrl_SPY_iid_b0_s9,FAIL,FAIL,0.0151,0.1677,0.16766467065868262,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s9_235017,17.72
+SPY,iid,0.0,9,20,ctrl_SPY_iid_b0_s9,FAIL,FAIL,0.014,0.1996,0.1996007984031936,False,False,IC not significant after FDR,ctrl_SPY_iid_b0_s9_235017,17.72
+SPY,iid,0.02,9,1,ctrl_SPY_iid_b0.02_s9,PASS,PASS,0.0377,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.02_s9_e34f63,17.73
+SPY,iid,0.02,9,5,ctrl_SPY_iid_b0.02_s9,FAIL,FAIL,0.0268,0.0399,0.03992015968063872,True,False,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.02_s9_e34f63,17.73
+SPY,iid,0.02,9,20,ctrl_SPY_iid_b0.02_s9,FAIL,FAIL,0.0198,0.0778,0.07784431137724551,False,False,IC not significant after FDR,ctrl_SPY_iid_b0.02_s9_e34f63,17.73
+SPY,iid,0.04,9,1,ctrl_SPY_iid_b0.04_s9,PASS,PASS,0.0639,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.04_s9_e98854,17.66
+SPY,iid,0.04,9,5,ctrl_SPY_iid_b0.04_s9,PASS,PASS,0.0385,0.004,0.003992015968063872,True,True,,ctrl_SPY_iid_b0.04_s9_e98854,17.66
+SPY,iid,0.04,9,20,ctrl_SPY_iid_b0.04_s9,FAIL,FAIL,0.0255,0.024,0.023952095808383235,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.04_s9_e98854,17.66
+SPY,iid,0.06,9,1,ctrl_SPY_iid_b0.06_s9,PASS,PASS,0.0899,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s9_851a6f,17.66
+SPY,iid,0.06,9,5,ctrl_SPY_iid_b0.06_s9,PASS,PASS,0.0501,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.06_s9_851a6f,17.66
+SPY,iid,0.06,9,20,ctrl_SPY_iid_b0.06_s9,FAIL,FAIL,0.0311,0.006,0.005988023952095809,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_iid_b0.06_s9_851a6f,17.66
+SPY,iid,0.1,9,1,ctrl_SPY_iid_b0.1_s9,PASS,PASS,0.141,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s9_ac3485,17.71
+SPY,iid,0.1,9,5,ctrl_SPY_iid_b0.1_s9,PASS,PASS,0.0727,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s9_ac3485,17.71
+SPY,iid,0.1,9,20,ctrl_SPY_iid_b0.1_s9,PASS,PASS,0.0422,0.002,0.001996007984031936,True,True,,ctrl_SPY_iid_b0.1_s9_ac3485,17.71
+SPY,ar1,0.0,0,1,ctrl_SPY_ar1_b0_s0,FAIL,FAIL,0.0092,0.3573,0.35728542914171657,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s0_235017,17.58
+SPY,ar1,0.0,0,5,ctrl_SPY_ar1_b0_s0,FAIL,FAIL,0.0312,0.1317,0.1317365269461078,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s0_235017,17.58
+SPY,ar1,0.0,0,20,ctrl_SPY_ar1_b0_s0,FAIL,FAIL,0.0692,0.0339,0.033932135728542916,True,False,IC sign not consistent across folds (0.62),ctrl_SPY_ar1_b0_s0_235017,17.58
+SPY,ar1,0.02,0,1,ctrl_SPY_ar1_b0.02_s0,PASS,PASS,0.036,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s0_49aa50,17.66
+SPY,ar1,0.02,0,5,ctrl_SPY_ar1_b0.02_s0,PASS,PASS,0.0795,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s0_49aa50,17.66
+SPY,ar1,0.02,0,20,ctrl_SPY_ar1_b0.02_s0,PASS,PASS,0.1223,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s0_49aa50,17.66
+SPY,ar1,0.04,0,1,ctrl_SPY_ar1_b0.04_s0,PASS,PASS,0.0626,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s0_004a36,17.55
+SPY,ar1,0.04,0,5,ctrl_SPY_ar1_b0.04_s0,PASS,PASS,0.127,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s0_004a36,17.55
+SPY,ar1,0.04,0,20,ctrl_SPY_ar1_b0.04_s0,PASS,PASS,0.1733,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s0_004a36,17.55
+SPY,ar1,0.06,0,1,ctrl_SPY_ar1_b0.06_s0,PASS,PASS,0.089,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s0_febce5,17.37
+SPY,ar1,0.06,0,5,ctrl_SPY_ar1_b0.06_s0,PASS,PASS,0.1732,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s0_febce5,17.37
+SPY,ar1,0.06,0,20,ctrl_SPY_ar1_b0.06_s0,PASS,PASS,0.2207,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s0_febce5,17.39
+SPY,ar1,0.1,0,1,ctrl_SPY_ar1_b0.1_s0,PASS,PASS,0.1408,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s0_bcdbf7,17.59
+SPY,ar1,0.1,0,5,ctrl_SPY_ar1_b0.1_s0,PASS,PASS,0.2596,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s0_bcdbf7,17.59
+SPY,ar1,0.1,0,20,ctrl_SPY_ar1_b0.1_s0,PASS,PASS,0.3008,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s0_bcdbf7,17.59
+SPY,ar1,0.0,1,1,ctrl_SPY_ar1_b0_s1,FAIL,FAIL,0.0029,0.7824,0.782435129740519,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s1_235017,17.64
+SPY,ar1,0.0,1,5,ctrl_SPY_ar1_b0_s1,FAIL,FAIL,0.0146,0.4671,0.46706586826347307,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s1_235017,17.64
+SPY,ar1,0.0,1,20,ctrl_SPY_ar1_b0_s1,FAIL,FAIL,0.0486,0.1198,0.11976047904191617,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s1_235017,17.64
+SPY,ar1,0.02,1,1,ctrl_SPY_ar1_b0.02_s1,PASS,PASS,0.0286,0.004,0.003992015968063872,True,True,,ctrl_SPY_ar1_b0.02_s1_ca3959,17.34
+SPY,ar1,0.02,1,5,ctrl_SPY_ar1_b0.02_s1,PASS,PASS,0.0609,0.004,0.003992015968063872,True,True,,ctrl_SPY_ar1_b0.02_s1_ca3959,17.34
+SPY,ar1,0.02,1,20,ctrl_SPY_ar1_b0.02_s1,PASS,PASS,0.0974,0.006,0.005988023952095809,True,True,,ctrl_SPY_ar1_b0.02_s1_ca3959,17.34
+SPY,ar1,0.04,1,1,ctrl_SPY_ar1_b0.04_s1,PASS,PASS,0.0544,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s1_591310,17.33
+SPY,ar1,0.04,1,5,ctrl_SPY_ar1_b0.04_s1,PASS,PASS,0.1067,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s1_591310,17.33
+SPY,ar1,0.04,1,20,ctrl_SPY_ar1_b0.04_s1,PASS,PASS,0.1435,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s1_591310,17.33
+SPY,ar1,0.06,1,1,ctrl_SPY_ar1_b0.06_s1,PASS,PASS,0.0801,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s1_5dbb1d,17.55
+SPY,ar1,0.06,1,5,ctrl_SPY_ar1_b0.06_s1,PASS,PASS,0.1517,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s1_5dbb1d,17.55
+SPY,ar1,0.06,1,20,ctrl_SPY_ar1_b0.06_s1,PASS,PASS,0.1858,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s1_5dbb1d,17.55
+SPY,ar1,0.1,1,1,ctrl_SPY_ar1_b0.1_s1,PASS,PASS,0.1306,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s1_91dc54,17.44
+SPY,ar1,0.1,1,5,ctrl_SPY_ar1_b0.1_s1,PASS,PASS,0.2364,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s1_91dc54,17.44
+SPY,ar1,0.1,1,20,ctrl_SPY_ar1_b0.1_s1,PASS,PASS,0.2573,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s1_91dc54,17.44
+SPY,ar1,0.0,2,1,ctrl_SPY_ar1_b0_s2,FAIL,FAIL,-0.0087,0.3613,0.36127744510978044,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s2_235017,17.38
+SPY,ar1,0.0,2,5,ctrl_SPY_ar1_b0_s2,FAIL,FAIL,0.0179,0.3752,0.37524950099800397,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s2_235017,17.38
+SPY,ar1,0.0,2,20,ctrl_SPY_ar1_b0_s2,FAIL,FAIL,0.0448,0.1277,0.1277445109780439,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s2_235017,17.38
+SPY,ar1,0.02,2,1,ctrl_SPY_ar1_b0.02_s2,FAIL,FAIL,0.0182,0.0679,0.06786427145708583,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s2_c89e63,17.38
+SPY,ar1,0.02,2,5,ctrl_SPY_ar1_b0.02_s2,PASS,PASS,0.066,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s2_c89e63,17.38
+SPY,ar1,0.02,2,20,ctrl_SPY_ar1_b0.02_s2,PASS,PASS,0.0974,0.006,0.005988023952095809,True,True,,ctrl_SPY_ar1_b0.02_s2_c89e63,17.38
+SPY,ar1,0.04,2,1,ctrl_SPY_ar1_b0.04_s2,PASS,PASS,0.0449,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s2_5f5449,17.47
+SPY,ar1,0.04,2,5,ctrl_SPY_ar1_b0.04_s2,PASS,PASS,0.1132,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s2_5f5449,17.47
+SPY,ar1,0.04,2,20,ctrl_SPY_ar1_b0.04_s2,PASS,PASS,0.147,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s2_5f5449,17.47
+SPY,ar1,0.06,2,1,ctrl_SPY_ar1_b0.06_s2,PASS,PASS,0.0715,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s2_e8be1b,17.43
+SPY,ar1,0.06,2,5,ctrl_SPY_ar1_b0.06_s2,PASS,PASS,0.1589,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s2_e8be1b,17.43
+SPY,ar1,0.06,2,20,ctrl_SPY_ar1_b0.06_s2,PASS,PASS,0.1921,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s2_e8be1b,17.43
+SPY,ar1,0.1,2,1,ctrl_SPY_ar1_b0.1_s2,PASS,PASS,0.1238,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s2_2e3353,17.38
+SPY,ar1,0.1,2,5,ctrl_SPY_ar1_b0.1_s2,PASS,PASS,0.2445,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s2_2e3353,17.38
+SPY,ar1,0.1,2,20,ctrl_SPY_ar1_b0.1_s2,PASS,PASS,0.2672,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s2_2e3353,17.38
+SPY,ar1,0.0,3,1,ctrl_SPY_ar1_b0_s3,FAIL,FAIL,0.0078,0.4411,0.4411177644710579,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s3_235017,17.4
+SPY,ar1,0.0,3,5,ctrl_SPY_ar1_b0_s3,FAIL,FAIL,0.0065,0.6886,0.688622754491018,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s3_235017,17.4
+SPY,ar1,0.0,3,20,ctrl_SPY_ar1_b0_s3,FAIL,FAIL,0.01,0.7505,0.7504990019960079,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s3_235017,17.4
+SPY,ar1,0.02,3,1,ctrl_SPY_ar1_b0.02_s3,FAIL,FAIL,0.0349,0.002,0.001996007984031936,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_ar1_b0.02_s3_3f3fac,17.48
+SPY,ar1,0.02,3,5,ctrl_SPY_ar1_b0.02_s3,FAIL,FAIL,0.0558,0.002,0.001996007984031936,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_ar1_b0.02_s3_3f3fac,17.48
+SPY,ar1,0.02,3,20,ctrl_SPY_ar1_b0.02_s3,PASS,PASS,0.0692,0.0299,0.029940119760479042,True,True,,ctrl_SPY_ar1_b0.02_s3_3f3fac,17.48
+SPY,ar1,0.04,3,1,ctrl_SPY_ar1_b0.04_s3,PASS,PASS,0.062,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s3_dee821,17.39
+SPY,ar1,0.04,3,5,ctrl_SPY_ar1_b0.04_s3,PASS,PASS,0.1044,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s3_dee821,17.39
+SPY,ar1,0.04,3,20,ctrl_SPY_ar1_b0.04_s3,PASS,PASS,0.1252,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s3_dee821,17.39
+SPY,ar1,0.06,3,1,ctrl_SPY_ar1_b0.06_s3,PASS,PASS,0.0886,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s3_58a307,17.42
+SPY,ar1,0.06,3,5,ctrl_SPY_ar1_b0.06_s3,PASS,PASS,0.1518,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s3_58a307,17.43
+SPY,ar1,0.06,3,20,ctrl_SPY_ar1_b0.06_s3,PASS,PASS,0.1764,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s3_58a307,17.43
+SPY,ar1,0.1,3,1,ctrl_SPY_ar1_b0.1_s3,PASS,PASS,0.1409,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s3_64249d,17.48
+SPY,ar1,0.1,3,5,ctrl_SPY_ar1_b0.1_s3,PASS,PASS,0.241,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s3_64249d,17.48
+SPY,ar1,0.1,3,20,ctrl_SPY_ar1_b0.1_s3,PASS,PASS,0.2627,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s3_64249d,17.48
+SPY,ar1,0.0,4,1,ctrl_SPY_ar1_b0_s4,FAIL,FAIL,0.0123,0.2375,0.2375249500998004,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s4_235017,17.4
+SPY,ar1,0.0,4,5,ctrl_SPY_ar1_b0_s4,FAIL,FAIL,0.0321,0.1058,0.10578842315369262,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s4_235017,17.4
+SPY,ar1,0.0,4,20,ctrl_SPY_ar1_b0_s4,FAIL,FAIL,0.0292,0.3812,0.3812375249500998,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s4_235017,17.4
+SPY,ar1,0.02,4,1,ctrl_SPY_ar1_b0.02_s4,PASS,PASS,0.0384,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s4_9bceb9,17.51
+SPY,ar1,0.02,4,5,ctrl_SPY_ar1_b0.02_s4,PASS,PASS,0.0784,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s4_9bceb9,17.51
+SPY,ar1,0.02,4,20,ctrl_SPY_ar1_b0.02_s4,FAIL,FAIL,0.0759,0.02,0.01996007984031936,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_ar1_b0.02_s4_9bceb9,17.51
+SPY,ar1,0.04,4,1,ctrl_SPY_ar1_b0.04_s4,PASS,PASS,0.0643,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s4_b6027e,17.54
+SPY,ar1,0.04,4,5,ctrl_SPY_ar1_b0.04_s4,PASS,PASS,0.1237,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s4_b6027e,17.54
+SPY,ar1,0.04,4,20,ctrl_SPY_ar1_b0.04_s4,PASS,PASS,0.1201,0.004,0.003992015968063872,True,True,,ctrl_SPY_ar1_b0.04_s4_b6027e,17.54
+SPY,ar1,0.06,4,1,ctrl_SPY_ar1_b0.06_s4,PASS,PASS,0.09,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s4_6e3652,17.43
+SPY,ar1,0.06,4,5,ctrl_SPY_ar1_b0.06_s4,PASS,PASS,0.1678,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s4_6e3652,17.43
+SPY,ar1,0.06,4,20,ctrl_SPY_ar1_b0.06_s4,PASS,PASS,0.161,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s4_6e3652,17.43
+SPY,ar1,0.1,4,1,ctrl_SPY_ar1_b0.1_s4,PASS,PASS,0.1404,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s4_829d65,17.35
+SPY,ar1,0.1,4,5,ctrl_SPY_ar1_b0.1_s4,PASS,PASS,0.2507,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s4_829d65,17.35
+SPY,ar1,0.1,4,20,ctrl_SPY_ar1_b0.1_s4,PASS,PASS,0.2311,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s4_829d65,17.35
+SPY,ar1,0.0,5,1,ctrl_SPY_ar1_b0_s5,PASS,PASS(weak),-0.0228,0.0299,0.029940119760479042,True,False,,ctrl_SPY_ar1_b0_s5_235017,17.41
+SPY,ar1,0.0,5,5,ctrl_SPY_ar1_b0_s5,FAIL,FAIL,-0.0263,0.1916,0.19161676646706588,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s5_235017,17.41
+SPY,ar1,0.0,5,20,ctrl_SPY_ar1_b0_s5,FAIL,FAIL,-0.039,0.2076,0.20758483033932135,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s5_235017,17.41
+SPY,ar1,0.02,5,1,ctrl_SPY_ar1_b0.02_s5,FAIL,FAIL,0.0026,0.8104,0.810379241516966,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s5_4a7de0,17.51
+SPY,ar1,0.02,5,5,ctrl_SPY_ar1_b0.02_s5,FAIL,FAIL,0.0204,0.2914,0.29141716566866266,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s5_4a7de0,17.51
+SPY,ar1,0.02,5,20,ctrl_SPY_ar1_b0.02_s5,FAIL,FAIL,0.0129,0.6667,0.6666666666666666,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s5_4a7de0,17.51
+SPY,ar1,0.04,5,1,ctrl_SPY_ar1_b0.04_s5,PASS,PASS,0.0279,0.012,0.011976047904191617,True,True,,ctrl_SPY_ar1_b0.04_s5_b268f9,17.57
+SPY,ar1,0.04,5,5,ctrl_SPY_ar1_b0.04_s5,PASS,PASS,0.0669,0.006,0.005988023952095809,True,True,,ctrl_SPY_ar1_b0.04_s5_b268f9,17.57
+SPY,ar1,0.04,5,20,ctrl_SPY_ar1_b0.04_s5,PASS,PASS,0.0642,0.0359,0.03592814371257485,True,True,,ctrl_SPY_ar1_b0.04_s5_b268f9,17.57
+SPY,ar1,0.06,5,1,ctrl_SPY_ar1_b0.06_s5,PASS,PASS,0.0531,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s5_7df809,17.39
+SPY,ar1,0.06,5,5,ctrl_SPY_ar1_b0.06_s5,PASS,PASS,0.1126,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s5_7df809,17.39
+SPY,ar1,0.06,5,20,ctrl_SPY_ar1_b0.06_s5,PASS,PASS,0.1129,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s5_7df809,17.39
+SPY,ar1,0.1,5,1,ctrl_SPY_ar1_b0.1_s5,PASS,PASS,0.1028,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s5_0834ae,17.46
+SPY,ar1,0.1,5,5,ctrl_SPY_ar1_b0.1_s5,PASS,PASS,0.1994,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s5_0834ae,17.46
+SPY,ar1,0.1,5,20,ctrl_SPY_ar1_b0.1_s5,PASS,PASS,0.199,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s5_0834ae,17.46
+SPY,ar1,0.0,6,1,ctrl_SPY_ar1_b0_s6,FAIL,FAIL,-0.0096,0.3194,0.3193612774451098,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s6_235017,17.47
+SPY,ar1,0.0,6,5,ctrl_SPY_ar1_b0_s6,FAIL,FAIL,-0.0069,0.7345,0.7345309381237525,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s6_235017,17.47
+SPY,ar1,0.0,6,20,ctrl_SPY_ar1_b0_s6,FAIL,FAIL,0.0203,0.4451,0.44510978043912175,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s6_235017,17.47
+SPY,ar1,0.02,6,1,ctrl_SPY_ar1_b0.02_s6,FAIL,FAIL,0.0154,0.1317,0.1317365269461078,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s6_b285fe,17.35
+SPY,ar1,0.02,6,5,ctrl_SPY_ar1_b0.02_s6,FAIL,FAIL,0.0382,0.0519,0.05189620758483034,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s6_b285fe,17.35
+SPY,ar1,0.02,6,20,ctrl_SPY_ar1_b0.02_s6,PASS,PASS(weak),0.0684,0.024,0.023952095808383235,True,False,,ctrl_SPY_ar1_b0.02_s6_b285fe,17.35
+SPY,ar1,0.04,6,1,ctrl_SPY_ar1_b0.04_s6,PASS,PASS,0.0405,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s6_80bc28,17.41
+SPY,ar1,0.04,6,5,ctrl_SPY_ar1_b0.04_s6,PASS,PASS,0.0828,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s6_80bc28,17.41
+SPY,ar1,0.04,6,20,ctrl_SPY_ar1_b0.04_s6,PASS,PASS,0.1147,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s6_80bc28,17.41
+SPY,ar1,0.06,6,1,ctrl_SPY_ar1_b0.06_s6,PASS,PASS,0.0656,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s6_2fe5bc,17.48
+SPY,ar1,0.06,6,5,ctrl_SPY_ar1_b0.06_s6,PASS,PASS,0.1265,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s6_2fe5bc,17.48
+SPY,ar1,0.06,6,20,ctrl_SPY_ar1_b0.06_s6,PASS,PASS,0.1578,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s6_2fe5bc,17.48
+SPY,ar1,0.1,6,1,ctrl_SPY_ar1_b0.1_s6,PASS,PASS,0.1149,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s6_065a4b,17.33
+SPY,ar1,0.1,6,5,ctrl_SPY_ar1_b0.1_s6,PASS,PASS,0.209,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s6_065a4b,17.33
+SPY,ar1,0.1,6,20,ctrl_SPY_ar1_b0.1_s6,PASS,PASS,0.2316,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s6_065a4b,17.33
+SPY,ar1,0.0,7,1,ctrl_SPY_ar1_b0_s7,FAIL,FAIL,0.0162,0.1178,0.11776447105788423,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s7_235017,17.47
+SPY,ar1,0.0,7,5,ctrl_SPY_ar1_b0_s7,FAIL,FAIL,0.0014,0.9381,0.93812375249501,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s7_235017,17.47
+SPY,ar1,0.0,7,20,ctrl_SPY_ar1_b0_s7,FAIL,FAIL,-0.0028,0.9361,0.936127744510978,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s7_235017,17.47
+SPY,ar1,0.02,7,1,ctrl_SPY_ar1_b0.02_s7,PASS,PASS,0.0421,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s7_dd582c,17.51
+SPY,ar1,0.02,7,5,ctrl_SPY_ar1_b0.02_s7,FAIL,FAIL,0.0475,0.014,0.013972055888223553,True,True,IC sign not consistent across folds (0.62),ctrl_SPY_ar1_b0.02_s7_dd582c,17.51
+SPY,ar1,0.02,7,20,ctrl_SPY_ar1_b0.02_s7,FAIL,FAIL,0.0452,0.1317,0.1317365269461078,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s7_dd582c,17.51
+SPY,ar1,0.04,7,1,ctrl_SPY_ar1_b0.04_s7,PASS,PASS,0.0679,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s7_e69087,17.42
+SPY,ar1,0.04,7,5,ctrl_SPY_ar1_b0.04_s7,PASS,PASS,0.093,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s7_e69087,17.42
+SPY,ar1,0.04,7,20,ctrl_SPY_ar1_b0.04_s7,PASS,PASS,0.0902,0.006,0.005988023952095809,True,True,,ctrl_SPY_ar1_b0.04_s7_e69087,17.42
+SPY,ar1,0.06,7,1,ctrl_SPY_ar1_b0.06_s7,PASS,PASS,0.0934,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s7_b1d862,17.42
+SPY,ar1,0.06,7,5,ctrl_SPY_ar1_b0.06_s7,PASS,PASS,0.1372,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s7_b1d862,17.42
+SPY,ar1,0.06,7,20,ctrl_SPY_ar1_b0.06_s7,PASS,PASS,0.1319,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s7_b1d862,17.42
+SPY,ar1,0.1,7,1,ctrl_SPY_ar1_b0.1_s7,PASS,PASS,0.1434,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s7_4f8eb4,17.53
+SPY,ar1,0.1,7,5,ctrl_SPY_ar1_b0.1_s7,PASS,PASS,0.2206,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s7_4f8eb4,17.53
+SPY,ar1,0.1,7,20,ctrl_SPY_ar1_b0.1_s7,PASS,PASS,0.2038,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s7_4f8eb4,17.53
+SPY,ar1,0.0,8,1,ctrl_SPY_ar1_b0_s8,FAIL,FAIL,0.0076,0.4132,0.41317365269461076,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s8_235017,17.69
+SPY,ar1,0.0,8,5,ctrl_SPY_ar1_b0_s8,FAIL,FAIL,0.0155,0.4152,0.4151696606786427,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s8_235017,17.69
+SPY,ar1,0.0,8,20,ctrl_SPY_ar1_b0_s8,FAIL,FAIL,-0.0111,0.7685,0.7684630738522954,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s8_235017,17.69
+SPY,ar1,0.02,8,1,ctrl_SPY_ar1_b0.02_s8,PASS,PASS,0.0336,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s8_20dd93,17.41
+SPY,ar1,0.02,8,5,ctrl_SPY_ar1_b0.02_s8,PASS,PASS,0.063,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.02_s8_20dd93,17.41
+SPY,ar1,0.02,8,20,ctrl_SPY_ar1_b0.02_s8,FAIL,FAIL,0.0479,0.1277,0.1277445109780439,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s8_20dd93,17.41
+SPY,ar1,0.04,8,1,ctrl_SPY_ar1_b0.04_s8,PASS,PASS,0.0594,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s8_0d65ba,17.41
+SPY,ar1,0.04,8,5,ctrl_SPY_ar1_b0.04_s8,PASS,PASS,0.1099,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s8_0d65ba,17.41
+SPY,ar1,0.04,8,20,ctrl_SPY_ar1_b0.04_s8,PASS,PASS,0.1055,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s8_0d65ba,17.41
+SPY,ar1,0.06,8,1,ctrl_SPY_ar1_b0.06_s8,PASS,PASS,0.0849,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s8_ed798b,17.5
+SPY,ar1,0.06,8,5,ctrl_SPY_ar1_b0.06_s8,PASS,PASS,0.1557,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s8_ed798b,17.5
+SPY,ar1,0.06,8,20,ctrl_SPY_ar1_b0.06_s8,PASS,PASS,0.1585,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s8_ed798b,17.5
+SPY,ar1,0.1,8,1,ctrl_SPY_ar1_b0.1_s8,PASS,PASS,0.135,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s8_63c620,17.34
+SPY,ar1,0.1,8,5,ctrl_SPY_ar1_b0.1_s8,PASS,PASS,0.2423,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s8_63c620,17.34
+SPY,ar1,0.1,8,20,ctrl_SPY_ar1_b0.1_s8,PASS,PASS,0.2487,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s8_63c620,17.34
+SPY,ar1,0.0,9,1,ctrl_SPY_ar1_b0_s9,FAIL,FAIL,-0.0125,0.2056,0.2055888223552894,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s9_235017,17.55
+SPY,ar1,0.0,9,5,ctrl_SPY_ar1_b0_s9,FAIL,FAIL,0.0036,0.8623,0.8622754491017964,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s9_235017,17.55
+SPY,ar1,0.0,9,20,ctrl_SPY_ar1_b0_s9,FAIL,FAIL,-0.005,0.8942,0.8942115768463074,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0_s9_235017,17.55
+SPY,ar1,0.02,9,1,ctrl_SPY_ar1_b0.02_s9,FAIL,FAIL,0.0142,0.1597,0.1596806387225549,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s9_bb1f7c,17.36
+SPY,ar1,0.02,9,5,ctrl_SPY_ar1_b0.02_s9,PASS,PASS(weak),0.0536,0.018,0.017964071856287425,True,False,,ctrl_SPY_ar1_b0.02_s9_bb1f7c,17.36
+SPY,ar1,0.02,9,20,ctrl_SPY_ar1_b0.02_s9,FAIL,FAIL,0.0536,0.0798,0.07984031936127745,False,False,IC not significant after FDR,ctrl_SPY_ar1_b0.02_s9_bb1f7c,17.36
+SPY,ar1,0.04,9,1,ctrl_SPY_ar1_b0.04_s9,PASS,PASS,0.0408,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s9_a8fe48,17.37
+SPY,ar1,0.04,9,5,ctrl_SPY_ar1_b0.04_s9,PASS,PASS,0.1028,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s9_a8fe48,17.37
+SPY,ar1,0.04,9,20,ctrl_SPY_ar1_b0.04_s9,PASS,PASS,0.1094,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.04_s9_a8fe48,17.37
+SPY,ar1,0.06,9,1,ctrl_SPY_ar1_b0.06_s9,PASS,PASS,0.0673,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s9_481413,17.38
+SPY,ar1,0.06,9,5,ctrl_SPY_ar1_b0.06_s9,PASS,PASS,0.1503,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s9_481413,17.38
+SPY,ar1,0.06,9,20,ctrl_SPY_ar1_b0.06_s9,PASS,PASS,0.1611,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.06_s9_481413,17.38
+SPY,ar1,0.1,9,1,ctrl_SPY_ar1_b0.1_s9,PASS,PASS,0.1192,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s9_8ac57b,17.33
+SPY,ar1,0.1,9,5,ctrl_SPY_ar1_b0.1_s9,PASS,PASS,0.2388,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s9_8ac57b,17.33
+SPY,ar1,0.1,9,20,ctrl_SPY_ar1_b0.1_s9,PASS,PASS,0.2501,0.002,0.001996007984031936,True,True,,ctrl_SPY_ar1_b0.1_s9_8ac57b,17.33

@@ -1,0 +1,50 @@
+{
+  "top10_countries": {
+    "mean_pairwise": 0.10985388892260303,
+    "pc1_share_pct": 28.022112913830625,
+    "effective_directions": 6.733592941881878,
+    "n": 10,
+    "overlapping_bars": 103,
+    "dropped_zero_variance": [],
+    "reaches_min_directions_3": true
+  },
+  "top30_products": {
+    "mean_pairwise": 0.3694721284818333,
+    "pc1_share_pct": 44.19763352311043,
+    "effective_directions": 4.687723582758303,
+    "n": 29,
+    "overlapping_bars": 103,
+    "dropped_zero_variance": [
+      "23843"
+    ],
+    "reaches_min_directions_3": true
+  },
+  "top30_products_refilled": {
+    "mean_pairwise": 0.37265797187400723,
+    "pc1_share_pct": 44.38406821576758,
+    "effective_directions": 4.664485139736294,
+    "n": 30,
+    "overlapping_bars": 103,
+    "dropped_zero_variance": [
+      "23843"
+    ],
+    "reaches_min_directions_3": true
+  },
+  "control_10_independent_noise": {
+    "mean_pairwise": 0.003286168761304321,
+    "pc1_share_pct": 16.172474637089813,
+    "effective_directions": 8.903550686014533,
+    "n": 10,
+    "overlapping_bars": 103,
+    "reaches_min_directions_3": true
+  },
+  "control_1_real_plus_9_near_copies": {
+    "mean_pairwise": 0.9977101759877284,
+    "pc1_share_pct": 99.79392601202295,
+    "effective_directions": 1.004133687685479,
+    "n": 10,
+    "overlapping_bars": 103,
+    "reaches_min_directions_3": false
+  },
+  "control_copy_base_column": "United Kingdom"
+}

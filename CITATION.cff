@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+type: software
+title: "Decision Rehearsal Lab"
+abstract: >-
+  Statistical tools that check whether data is strong enough to act on: Feature Lab (is an input informative,
+  or does it leak the future?), Decision Lab (package deal_lab: does a decision rule pay after costs, and is
+  there enough data to say so?), leakcheck (a line scanner for look-ahead patterns in code), and a pre-registered
+  benchmark on US, Japanese, German and British index data, with a café and online-shop study.
+authors:
+  - family-names: Klementev
+    given-names: Mark
+repository-code: "https://github.com/markkturkk-a11y/portfolio/tree/decision-rehearsal-lab"
+url: "https://markklementev01.vercel.app"
+license: MIT
+date-released: 2026-12-04
+keywords:
+  - pre-registration
+  - look-ahead bias
+  - multiple testing
+  - backtesting
+  - statistics

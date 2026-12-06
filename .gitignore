@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+catboost_info/
+# downloaded data is never committed; the fetchers write SHA-256 snapshots instead
+bench/data/
+generalize/data/
+bench/tests/fixtures/*.parquet
+bench/results/**/cache/
+bench/results/dev/
+bench/results/*/run_feature_lab/fl_data/
+bench/results/*/run_feature_lab/fl_runs/
+# build and run leftovers (pip install -e, examples, local runs)
+*.egg-info/
+build/
+runs_example/
+runs/
+.venv/
+.ipynb_checkpoints/
+# run_bugs.py --skip-i7 writes here; scanner hit lists are never published
+bench/results/*/run_bugs_no_i7/
+bench/results/*/run_bugs*/scanner.csv
+bench/results/*/run2.log

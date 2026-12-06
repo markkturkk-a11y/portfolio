@@ -1,0 +1,253 @@
+{
+ "run": "run2",
+ "assets": [
+  "N225",
+  "GDAXI",
+  "FTSE"
+ ],
+ "primary": [
+  "N225",
+  "GDAXI",
+  "FTSE"
+ ],
+ "horizons": [
+  1,
+  5,
+  20
+ ],
+ "vol_horizons": [
+  5,
+  20
+ ],
+ "costs_bp": [
+  0,
+  1,
+  2,
+  5,
+  10
+ ],
+ "base_cost_bp": 2.0,
+ "bootstrap_reps": 2000,
+ "settings": {
+  "fl_leak_samples": 5000,
+  "fl_permutation_n": 5000,
+  "fl_folds": 8,
+  "bootstrap_reps": 2000
+ },
+ "runtime_s": {
+  "N225": {
+   "total": 553.5,
+   "strategies": 25.9
+  },
+  "GDAXI": {
+   "total": 468.0,
+   "strategies": 22.0
+  },
+  "FTSE": {
+   "total": 583.3,
+   "strategies": 25.8
+  }
+ },
+ "total_runtime_s": 1604.8,
+ "n_test_rows": {
+  "N225": 7316,
+  "GDAXI": 6317,
+  "FTSE": 8556
+ },
+ "n_splits": {
+  "N225": 30,
+  "GDAXI": 25,
+  "FTSE": 34
+ },
+ "n_variants": {
+  "N225": 64,
+  "GDAXI": 64,
+  "FTSE": 64
+ },
+ "strategy_skipped_partial_coverage": {
+  "N225": [],
+  "GDAXI": [],
+  "FTSE": []
+ },
+ "causality": {
+  "N225": {
+   "checked_cuts": 40,
+   "F1": 0,
+   "F2": 0,
+   "F3": 0,
+   "rules": 0,
+   "ewma": 0,
+   "HMM2": 0
+  },
+  "GDAXI": {
+   "checked_cuts": 40,
+   "F1": 0,
+   "F2": 0,
+   "F3": 0,
+   "rules": 0,
+   "ewma": 0,
+   "HMM2": 0
+  },
+  "FTSE": {
+   "checked_cuts": 40,
+   "F1": 0,
+   "F2": 0,
+   "F3": 0,
+   "rules": 0,
+   "ewma": 0,
+   "HMM2": 0
+  }
+ },
+ "feature_lab_failed_count": {
+  "N225": 0,
+  "GDAXI": 0,
+  "FTSE": 0
+ },
+ "chronos_present": {
+  "N225": false,
+  "GDAXI": false,
+  "FTSE": false
+ },
+ "H4": {
+  "ic_bh_significant": {
+   "N225": [
+    "return:M1b:h1",
+    "return:M1b:h5",
+    "return:M1b:h20",
+    "sign:M3:h1"
+   ],
+   "GDAXI": [
+    "return:M1b:h1",
+    "return:M1b:h5",
+    "return:M1b:h20",
+    "sign:M2:h1",
+    "return:M2:h5",
+    "sign:M2:h5",
+    "sign:M3:h5",
+    "return:M3:h20"
+   ],
+   "FTSE": [
+    "return:M1b:h1",
+    "return:M1b:h5",
+    "return:M1b:h20",
+    "return:M2:h1",
+    "sign:M2:h1",
+    "sign:M3:h1",
+    "return:M2:h5",
+    "sign:M2:h5",
+    "return:M3:h5",
+    "sign:M3:h5",
+    "return:M2:h20",
+    "sign:M2:h20",
+    "return:M3:h20",
+    "sign:M3:h20"
+   ]
+  },
+  "dm_bh_significant": {
+   "N225": [],
+   "GDAXI": [],
+   "FTSE": []
+  },
+  "violations": [
+   {
+    "family": "IC",
+    "task": "return",
+    "model": "M1b",
+    "h": 1,
+    "assets": [
+     "N225",
+     "GDAXI",
+     "FTSE"
+    ]
+   },
+   {
+    "family": "IC",
+    "task": "return",
+    "model": "M1b",
+    "h": 20,
+    "assets": [
+     "N225",
+     "GDAXI",
+     "FTSE"
+    ]
+   },
+   {
+    "family": "IC",
+    "task": "return",
+    "model": "M1b",
+    "h": 5,
+    "assets": [
+     "N225",
+     "GDAXI",
+     "FTSE"
+    ]
+   }
+  ],
+  "pass": false,
+  "primary_evaluated": [
+   "N225",
+   "GDAXI",
+   "FTSE"
+  ]
+ },
+ "H5": {
+  "bh_sharpe": {
+   "N225": 0.1698662320160969,
+   "GDAXI": 0.2954124830343743,
+   "FTSE": 0.23074655983425493
+  },
+  "dsr_gt_095_2bp": {
+   "N225": [],
+   "GDAXI": [],
+   "FTSE": []
+  },
+  "violations": [],
+  "pass": true,
+  "primary_evaluated": [
+   "N225",
+   "GDAXI",
+   "FTSE"
+  ]
+ },
+ "H6": {
+  "per_asset": {
+   "N225": {
+    "har_ic_h5": 0.45059547612545975,
+    "har_ic_h20": 0.33573062588652897,
+    "ridge_ic_h5": 0.45135993987859746,
+    "ridge_ic_h20": 0.3391592247201625,
+    "diff_h5": 0.0007644637531377119,
+    "diff_h20": 0.003428598833633556,
+    "pass": true
+   },
+   "GDAXI": {
+    "har_ic_h5": 0.5251823853369111,
+    "har_ic_h20": 0.3885446065483694,
+    "ridge_ic_h5": 0.5250150115747788,
+    "ridge_ic_h20": 0.38856301866960075,
+    "diff_h5": -0.0001673737621322724,
+    "diff_h20": 1.8412121231325962e-05,
+    "pass": true
+   },
+   "FTSE": {
+    "har_ic_h5": 0.46424572422308513,
+    "har_ic_h20": 0.3609087109310675,
+    "ridge_ic_h5": 0.4640998144372136,
+    "ridge_ic_h20": 0.360838347548651,
+    "diff_h5": -0.00014590978587153414,
+    "diff_h20": -7.036338241650508e-05,
+    "pass": true
+   }
+  },
+  "pass": true,
+  "benchmark_void": false
+ },
+ "H8": {
+  "present": false,
+  "per_asset": {},
+  "post_release_bh_significant": [],
+  "testable_post_release": [],
+  "note": null,
+  "pass": null
+ }
+}

@@ -1,0 +1,20 @@
+shared:
+  horizons: [1, 4, 24]
+  block: 24              # block size (bars) for permutation + non-overlap awareness
+  alpha: 0.05            # FDR / significance level
+  ic_min: 0.02           # |mean IC| floor to be interesting
+  sign_consistency_min: 0.66   # fraction of folds agreeing on sign
+  max_nan_frac: 0.30     # reject features that are mostly NaN
+  redundancy_max: 0.95   # |corr| ceiling vs reference set before WARN
+  regime_min: 0.5        # min fraction of regime buckets with strong same-sign IC before WARN
+fast:
+  horizons: [4]          # single primary horizon
+  folds: 3
+  embargo: 24
+  leak_samples: 200
+  permutation_n: 0       # no null in fast
+full:
+  folds: 8
+  embargo: 24
+  leak_samples: 5000
+  permutation_n: 500

@@ -1,0 +1,26 @@
+check,asset,T_rows,events_equal,h3_H3_rows_equal,ok,value,definition
+events+h3 rebuilt from bench/data,SPY,8497.0,True,True,,,
+events+h3 rebuilt from bench/data,QQQ,6955.0,True,True,,,
+events+h3 rebuilt from bench/data,GSPC62,7820.0,True,True,,,
+events+h3 rebuilt from bench/data,N225,9292.0,True,True,,,
+events+h3 rebuilt from bench/data,GDAXI,8331.0,True,True,,,
+events+h3 rebuilt from bench/data,FTSE,10577.0,True,True,,,
+P1 flag b CI vs published (2 dp),SPY,,,,True,"1.4917 [0.7510, 2.7805]",
+P1 flag b CI vs published (2 dp),QQQ,,,,True,"1.8501 [1.1328, 3.1662]",
+P1 flag b CI vs published (2 dp),GSPC62,,,,True,"1.6299 [0.6482, 3.7582]",
+point estimate vs published,SPY,,,,True,5.179856115107913,a
+point estimate vs published,SPY,,,,True,1.4916666666666665,b
+point estimate vs published,QQQ,,,,True,5.107142857142858,a
+point estimate vs published,QQQ,,,,True,1.850126582278481,b
+point estimate vs published,GSPC62,,,,True,20.873239436619716,a
+point estimate vs published,GSPC62,,,,True,1.62993762993763,b
+point estimate vs published,N225,,,,True,6.713333333333334,a
+point estimate vs published,N225,,,,True,1.4761904761904763,b
+point estimate vs published,GDAXI,,,,True,6.413173652694611,a
+point estimate vs published,GDAXI,,,,True,1.0690778755294885,b
+point estimate vs published,FTSE,,,,True,29.905759162303664,a
+point estimate vs published,FTSE,,,,True,1.4115783410138247,b
+Katz CI vs published (2 dp),N225,,,,True,"1.4762 [0.9221, 2.3634]",
+Katz CI vs published (2 dp),GDAXI,,,,True,"1.0691 [0.6291, 1.8167]",
+Katz CI vs published (2 dp),FTSE,,,,True,"1.4116 [0.8869, 2.2466]",
+Katz CI vs published (2 dp),POOLED_RUN2,,,,True,"1.3365 [1.0147, 1.7603]",

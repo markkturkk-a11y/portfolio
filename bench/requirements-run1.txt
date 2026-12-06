@@ -1,0 +1,17 @@
+# Exact library versions of the pre-registered run 1, copied from bench/RUN.md ("environment" row).
+# Run 1 used Python 3.12 on Windows 11. Use this file for a bit-for-bit reproduction attempt;
+# bench/requirements.txt (lower bounds only) is what CI tests against.
+#
+#   pip install -r bench/requirements-run1.txt -e packages/feature_lab -e packages/deal_lab
+#
+# RUN.md does not record the versions of pyarrow, PyYAML or pytest, so those keep lower bounds.
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+scikit-learn==1.9.1
+catboost==1.2.10
+hmmlearn==0.3.3
+matplotlib==3.11.2
+pyarrow>=14
+PyYAML>=6.0
+pytest>=7.4

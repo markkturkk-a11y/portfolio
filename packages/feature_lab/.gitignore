@@ -1,0 +1,4 @@
+# local data and lock file: never part of the repository
+data/
+data.lock.json
+runs/
