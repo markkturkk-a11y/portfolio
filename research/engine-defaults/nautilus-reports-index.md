@@ -1,7 +1,7 @@
 # Platform (algoplat / Nautilus) run reports — index
 
-Index of all 64 tick-level backtest reports from the private research platform `algotrading-platform`
-(engine: NautilusTrader), with the numbers copied verbatim from each report. The report folders themselves
+Index of all 64 tick-level backtest reports from the research platform (engine: NautilusTrader; its code is public in
+[`platform/`](../../platform), the report folders stay private), with the numbers copied verbatim from each report. The report folders themselves
 (`report.md`, `dashboard.html` with every trade) stay in the private repository. Sorted by Sharpe, best first; runs with `—` had
 zero/near-zero trades (debug or over-filtered configs).
 

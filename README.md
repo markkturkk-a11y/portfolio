@@ -346,7 +346,8 @@ committed and the figures are drawn from them.
   collector's design notes and decision log). They are working notes, not results; the folder READMEs describe the
   code, and the Moscow Exchange README summarises three decisions from the log.
 - **The full history.** This branch was copied in December 2026 from a private research repository with 514 commits
-  on 18 branches between 17 July and 1 December 2026. Commit hashes and timestamps of that history are available on
+  on 18 branches between 17 July and 1 December 2026. `platform/`, `infra/mt5-docker/` and `research/early-engine/` come from
+  separate private repositories (February to June 2026). Commit hashes and timestamps of that history are available on
   request.
 
 ## Repository map

@@ -7,6 +7,10 @@ sells at observed prices and had no code that placed orders. A "bank" in those e
 each one at $500). One entry used to say "the competition"; it meant v2 and v3 of the duck bot running side by side
 on the same signals, each with its own simulated bank, and now reads "the side-by-side paper test".
 
+"live" in the tables below means a bot running on the Bybit demo account, not real money. Phrases such as "we
+collect it" or "we make money" are the expectations written at the time, not results; no strategy here was
+shown to make money after costs.
+
 # What was tested, and the outcome
 
 A register of tested hypotheses. Read it FIRST before any new idea, so that

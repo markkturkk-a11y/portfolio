@@ -121,7 +121,7 @@ Copy `docker/env.example` to `docker/.env` and fill in the placeholders first. T
 ## Tests
 
 `python -m pytest -q` inside `platform/` collects 144 tests from 28 files. On 6 December 2026 they gave
-**144 passed** on macOS (Python 3.12, NautilusTrader 1.226.0). CI is configured to run them on Linux (job
+**144 passed** on macOS (Python 3.12, NautilusTrader 1.226.0). CI runs them on Linux too (job
 `platform` in the branch's workflow). They cover
 the config schema, warm-up planning, report folder names, the Russian report and dashboard (including a run with
 no trades), Bybit candle download and catalog ingest with a fake HTTP layer, symbol-to-category inference, chunked
