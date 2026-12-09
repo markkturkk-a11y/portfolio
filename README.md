@@ -1,6 +1,8 @@
 # Web apps for student startup teams
 
-Twelve web apps for early-stage student teams, eleven of them built on one reusable core, described here as engineering case studies.
+An engineering checker was validated against hand-worked calculations and by comparing its results with a second, more detailed engine on randomised inputs. I set the specifications, chose the designs, defined the checks and reviewed the results; AI coding agents wrote most of the code.
+
+Across 14 weeks I built 12 web apps for student startup teams: 11 were delivered as live sites and one remained a demo. Separately, 11 of the 12 share a reusable core.
 
 ![stack](https://img.shields.io/badge/stack-Next.js%20%7C%20TypeScript%20%7C%20Supabase-black)
 ![code](https://img.shields.io/badge/code-private%2C%20owned%20by%20the%20teams-lightgrey)
@@ -34,6 +36,8 @@ flowchart LR
   Eleven were deployed as live sites for their teams, and #9 stayed a demo ([the twelve apps](#the-twelve-apps)).
 - About 2,600 automated test definitions are written for ten of the apps ([results and validation](#results-and-validation)).
 - Scores come from deterministic engines and never from the language model ([why](#why-scores-never-come-from-the-language-model)).
+
+**Try a public example:** [run the synthetic inventory-rule example](https://markklementev01.vercel.app/demos/inventory-rule/) · [view its source](https://github.com/markkturkk-a11y/inventory-rule-demo). This standalone example uses synthetic material and is distinct from the private team products.
 
 **Start here (3 minutes):** [the twelve apps](#the-twelve-apps) · [the shared core](#the-shared-core) ·
 [why scores never come from the model](#why-scores-never-come-from-the-language-model) · [who did what](#credits-and-ai)
@@ -189,13 +193,11 @@ had to follow for the rest:
 
 ## Reproduce
 
-The code is private (see below), so nothing on this page can be re-run from this branch. The test counts were
-made by counting `it(` and `test(` calls in each app's source, as described under [Results and validation](#results-and-validation).
+The team products are private, so their results cannot be re-run from this branch. A separate [synthetic inventory-rule example](https://markklementev01.vercel.app/demos/inventory-rule/) is runnable, with [source available](https://github.com/markkturkk-a11y/inventory-rule-demo); it is not one of the private team products. The test counts were made by counting `it(` and `test(` calls in each app's source, as described under [Results and validation](#results-and-validation).
 
 ## Limitations
 
-- No code is published here, so a reader has to take the test counts and the descriptions on trust, or ask to see the
-  code privately (see below).
+- The team products' code is not public, so their test counts and descriptions cannot be independently checked from this page. The separate synthetic example does not validate those private products.
 - Test counts measure test definitions, not coverage or assertions. A parametrised test counts once, which
   undercounts cases; a trivial test counts the same as a hard one.
 - The audio analysis in #7 has been tested only on synthetic signals, and the speech recogniser in #7 and #8 is a
@@ -211,7 +213,7 @@ made by counting `it(` and `test(` calls in each app's source, as described unde
 ## What is not public, and why
 
 Each product belongs to the team it was built for, so product names, links, screenshots and code stay private.
-This page is written to show the engineering without revealing any of them. The code and the deployed apps can be shown privately on request.
+This page is written to show the engineering without revealing any of them. Access to the private code or deployed apps is not offered here.
 
 ## Timeline
 
