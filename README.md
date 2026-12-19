@@ -1,53 +1,26 @@
 # Trading bot system
 
-Automated trading bots on demo accounts, the software that tested them, and the checks that kept them honest.
-
 [![tests](https://github.com/markkturkk-a11y/portfolio/actions/workflows/ci.yml/badge.svg?branch=trading-bot-system)](https://github.com/markkturkk-a11y/portfolio/actions/workflows/ci.yml?query=branch%3Atrading-bot-system) [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) ![python 3.11 | 3.12](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 
-> **Three projects, one per branch:**
-> [Decision Rehearsal Lab](https://github.com/markkturkk-a11y/portfolio/tree/decision-rehearsal-lab) ·
-> **Trading bot system** (this branch) ·
-> [Web apps for student startup teams](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products)
-
-## At a glance
-
-This branch holds trading bots I built, the software I built to test them on past prices, and the checks that
-caught their mistakes. No real money was traded: the bots ran on demo accounts, and the gold bots WinBot6 to
-WinBot8 had not traded live. The branch exists because a trading idea can look profitable for many wrong reasons, and I wanted each
-result to survive trading costs, data the strategy had never seen, and a real trading terminal before I believed it.
-
-The most interesting result: a gold bot's own code and my research simulator made exactly the same trades over
-about 94.7 million price updates, so the bot did what the research said. That proves the code matches the
-research. It does not prove that a strategy makes money. That question belongs to a separate benchmark in
-[Decision Rehearsal Lab](https://github.com/markkturkk-a11y/portfolio/tree/decision-rehearsal-lab), whose rules
-were written down before it ran: there, no strategy was shown to beat simply holding the index after costs.
-
-My older brother, a trader, described the trading strategies. I turned their rules into algorithms and features
-for the machine-learning models, chose the questions, the statistical tests and the pass/fail rules, and built the bots with an
-AI coding assistant (Claude Code), which wrote much of the code, tests and documentation.
+How much of a backtest survives trading costs? I tested 4,664 configurations under two position-sizing rules. Of the 9,328 runs, 4,763 had a positive Sharpe ratio before costs. That fell to 3,068 after costs.
 
 ![Histogram of 9,328 backtests: 4,763 made money before trading costs, 3,068 after](evidence/figures/costs_shift.png)
 
-*Each bar counts tests of a trading rule on past prices (2005–2017) by their score, return per unit of risk. Right
-of the vertical line, the test made money. Trading costs push the whole shape to the left: about half of the tests
-made money before costs, one in three after. Data: [`sweep_design.csv`](research/sweep/xlab/out/sweep_design.csv);
-script: [`make_figures.py`](evidence/figures/make_figures.py).*
+Each bar counts backtests from 2005–2017. The horizontal axis measures return relative to risk. Values to the right of zero indicate a positive average return. [Source data](research/sweep/xlab/out/sweep_design.csv) and [plotting code](evidence/figures/make_figures.py).
 
-**Key results**
+## At a glance
 
-- A gold bot's own code and my research simulator made exactly the same 1,543 trades on the same gold price
-  history, with zero difference in the final result ([parity log](evidence/tick-parity/winbot6-parity-excerpt.md)).
-- An automated search picked the ten best trading systems on 2005–2017 prices. All ten did worse on 2018–2021:
-  a winner picked from many tries keeps only part of its score ([sweep](research/sweep), [Results](#results)).
-- A fake trading terminal that misbehaves on purpose exposed two real bugs in a bot. Both were fixed and retested
-  ([fault-injection log](evidence/fault-injection/winbot3-fault-excerpts.md)).
+My older brother described the trading rules. I translated them into algorithms, chose the model inputs and set the checks. I used separate tests to answer three questions.
 
-**Start here (3 minutes):** [parity log](evidence/tick-parity/winbot6-parity-excerpt.md) ·
-[audit of my own "71% win rate" model](research/ml-audit) · [the kill switch](infra/desk) · [the sweep](research/sweep) ·
-[my backtesting platform](platform)
+| Question | What the record shows |
+| --- | --- |
+| Did the best systems hold up on later data? | All ten portfolio systems with the highest design-period scores did worse in 2018–2021. [Backtest results](#results) |
+| Did the bot and simulator agree? | Over 94,675,136 gold price updates, WinBot6 and the simulator reported the same final total and the same counts of trades (1,543), stops (434), baskets (303) and daily stops (10). The [log](evidence/tick-parity/winbot6-parity-excerpt.md) gives no trade-by-trade comparison. |
+| What if a terminal reports an order late? | A fake terminal exposed two bugs. The [test records](evidence/fault-injection/winbot3-fault-excerpts.md) show how the bot responded before and after each fix. |
 
-**Not here:** the strategies' rules, parameters and trained models, and all broker data, stay private
-([why](#what-is-not-public-and-why)). Unfamiliar terms are explained in the [glossary](docs/glossary.md).
+MetaTrader 5 and Bybit bots ran on demo accounts. The later gold bots had separate simulation tests. The results here concern historical tests and software behavior. No real money was traded.
+
+[Case study](https://markklementev01.vercel.app/projects/trading-bot-system/) / [Platform and data pipeline](platform) / [Model audit](research/ml-audit) / [Decision Rehearsal Lab](https://github.com/markkturkk-a11y/portfolio/tree/decision-rehearsal-lab) / [Student apps](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products)
 
 ## Contents
 
@@ -61,7 +34,7 @@ script: [`make_figures.py`](evidence/figures/make_figures.py).*
 8. [What is not public, and why](#what-is-not-public-and-why)
 9. [Repository map](#repository-map)
 10. [Timeline](#timeline)
-11. [Credits and AI](#credits-and-ai)
+11. [Contributions](#contributions)
 12. [License and how to cite](#license-and-how-to-cite)
 
 ## Motivation
@@ -69,7 +42,7 @@ script: [`make_figures.py`](evidence/figures/make_figures.py).*
 My first research, from February to April 2026, produced numbers that were too good: one experiment reported an
 impossible simulated profit of $2,997,115 on $100,000 (about $3.1 million at the end), because it was tested on the
 same period the model had been trained on ([archive](research/archive)). Walk-forward tests of five related configurations lost money in all 20 test windows.
-Each part of this branch guards against a specific mistake of that kind:
+I used the following checks to catch similar problems.
 
 | Mistake | What catches it here |
 |---|---|
@@ -84,21 +57,21 @@ Each part of this branch guards against a specific mistake of that kind:
 
 ## Approach and architecture
 
+The diagram separates the research models from the order path. Different bot versions used different parts of the system.
+
 ```mermaid
 flowchart LR
-    S["Market data<br/>MOEX collector, minute bars,<br/>public daily prices"] --> R["Research<br/>Feature Lab, Decision Lab,<br/>sweep, archive"]
-    R --> P["Backtesting platforms<br/>simple engine, then NautilusTrader"]
-    P --> B["Bots<br/>rules + ML layers"]
-    B --> X["Execution<br/>MT5 adapter, Bybit API"]
-    X --> K["Risk<br/>watchdog and kill switch,<br/>real-account guard, model expiry"]
-    K --> M["Monitoring<br/>Telegram, statistics<br/>from broker deals"]
-    M -. "audit" .-> R
-    P -. "tick parity:<br/>same trades?" .- B
-    F["Fake terminals<br/>injected faults"] -. "tests" .-> X
-    D["Data checks<br/>daily totals"] -. "verifies" .-> S
+    S["Market data"] --> R["Historical tests and model research"]
+    R --> H["Five-timeframe XGBoost ensemble<br/>Research only"]
+    R --> P["Backtesting platforms"]
+    P --> G["Gold bot simulation<br/>Compare totals and counts"]
+    B["Demo bots<br/>Rules and bot-specific models"] --> X["MT5 demo or Bybit demo"]
+    X --> M["Broker records and monitoring"]
+    M -. "account risk" .-> K["Watchdog and kill switch"]
+    F["Simulated terminal faults"] -. "tests" .-> X
 ```
 
-Two backtesting setups came before the bots:
+I used two backtesting setups before testing orders on demo accounts.
 
 - **The early engine, February and March 2026** ([`research/early-engine`](research/early-engine)). Chronos-2
   forecasts, a backtrader engine and an experiment registry that hashed every config and data file. Its Sharpe
@@ -110,7 +83,13 @@ Two backtesting setups came before the bots:
   seed and input hash so it can be replayed. Its MetaTrader 5 terminals ran under Wine in Docker
   ([`infra/mt5-docker`](infra/mt5-docker)).
 
-The bots came in three groups:
+### Data pipeline
+
+The [Dukascopy loader](platform/src/algotrading_platform/data/dukascopy.py) requests ticks in weekly batches. It checks the number of files, merges each month in timestamp order and removes duplicate timestamps. The [runner](platform/src/algotrading_platform/runners/backtest.py) streams monthly data for backtests longer than 180 days.
+
+For 51 months of EUR/USD ticks, the [platform changelog](platform/CHANGELOG.md#L18) reports memory use falling from 22 GB to 1.4 GB, a 93.6% reduction. The original memory trace is unavailable. The six-month windows in the [model audit](research/ml-audit) were evaluation periods.
+
+### Trading models and execution
 
 - **MetaTrader 5 bots, July and August 2026.** Rule-based bots traded on a MetaTrader 5 demo account, one line with
   an XGBoost trade filter and one driven by a Chronos forecasting model. Every trade went to Telegram.
@@ -183,10 +162,9 @@ number of trades, and candles with daily volume within 0.1%. A day that does not
 Five strategy lines traded on a MetaTrader 5 demo account from mid-July to late August 2026. The statistics report
 from that time and the raw trade files were not kept, so no demo-trading result is claimed here.
 
-### The sweep: what search finds when nothing is there
+### What changed after costs and on later data
 
-One automated run on 26 August 2026: 4,664 configurations from 18 signal families on 32 markets, each under two
-sizing rules, so 9,328 backtests, all with costs ([`research/sweep`](research/sweep)).
+One automated run on 26 August 2026 tested 4,664 configurations across 18 signal families and 32 markets. Each ran under two sizing rules, giving [9,328 backtests](research/sweep). The counts below refer to the 2005–2017 design period.
 
 | Measure | Value |
 |---|---|
@@ -196,8 +174,7 @@ sizing rules, so 9,328 backtests, all with costs ([`research/sweep`](research/sw
 
 The distribution of these Sharpe ratios before and after costs is the chart at the top of this page.
 
-The 102 portfolio systems (the same signals combined into portfolios across markets), followed through all three
-periods:
+A separate comparison combined signals across markets into 102 portfolio systems. I ranked the systems by their 2005–2017 results and followed those same ten through the two later periods.
 
 | The ten best systems of 2005–2017 | 2005–2017 | 2018–2021 | 2022–2026 hold-out |
 |---|---|---|---|
@@ -243,11 +220,9 @@ NautilusTrader report. All 64 NautilusTrader reports collected by 17 July 2026 h
 | B: walk-forward, no fees | 29.8% | 0.89 | −1.76 pips |
 | C: walk-forward with costs | 29.8% | 0.86 | −2.21 pips |
 
-The documented 71.2% win rate came from a shuffled train/test split, evaluation on the training period and an
-"out-of-sample" slice that the model had trained on. A row-alignment bug in the original simulation was a second
-look-ahead. Out of sample, the XGBoost filter picked trades that won less often than taking every signal (29.8%
-against 31.7%), and the base rules were below the 33.3% breakeven of a 2:1 bracket
-([full report](research/ml-audit/71-percent-model-audit.md)).
+The earlier 71.2% figure used a shuffled split and included training dates in evaluation. After rows with missing data had been dropped, matching by row number also paired prices with later features. The audit corrected the alignment and used a longer history. The 76.8% control above used that longer sample, so the change from 71.2% to 29.8% cannot be assigned to a single fix.
+
+The more useful comparison holds the evaluation dates fixed. Across 25 six-month windows, taking all 3,987 signals gave a 31.7% win rate. XGBoost kept 1,358 trades and won 29.8%. Even before costs, average return fell from −0.83 to −1.76 pips per trade. [Full audit](research/ml-audit/71-percent-model-audit.md#L131-L140).
 
 ### Backtests that justified a bot
 
@@ -322,12 +297,9 @@ committed and the figures are drawn from them.
 - **Outputs without inputs.** The sweep's price data and the 71% audit's harness stay private, and the audit's printed
   output was not saved; its figures are those recorded in the report.
 - **Dates from file timestamps.** The sweep and the 71% audit were kept in a local folder outside version control.
-- **Parity is a test of the code.** The bot matched the simulator; that says nothing about whether the strategy makes
-  money. In the WinBot7 run the intermediate lot-multiplier check disagreed on 617,959 ticks without changing any
-  trade.
+- **Matching totals can hide different decisions.** In the [WinBot7 comparison](evidence/tick-parity/winbot6-parity-excerpt.md), the position-size multiplier differed on 617,959 ticks despite matching final totals and trade counts. A replay says nothing about future profitability.
 - **Small samples.** The XGBoost filter was trained on 44 trades.
-- **AI-assisted checks are not independent.** Reviews run by the AI assistant read the same output files that
-  produced the numbers.
+- **Checking the arithmetic.** The reviews used the same saved files as the original reports. Independent replication would require the original inputs.
 - **The public code is a lightly edited copy.** Comments were translated, placeholders replace account numbers and
   paths, test helpers were added, the kill-switch comparison was fixed, one adapter check was changed after a CI
   failure, and the MetaTrader 5 fleet's ports were locked to localhost again (each folder's README lists its
@@ -335,16 +307,13 @@ committed and the figures are drawn from them.
 
 ## What is not public, and why
 
-- **Strategy code, rules, parameters and trained models.** They are the bots' substance, and no claim in this branch
-  depends on them.
+- **Strategy code, rules, parameters and trained models.** The public record covers platform behavior and selected results. Reconstructing the private strategies from these files alone is impossible.
 - **Broker and exchange data**, account numbers, balances and order IDs.
 - **The strategies that ran on the platforms**, including the platform's production-tuned example strategy and
   the early engine's Chronos strategy. The London Breakout strategy (S04) also had its own repository, April to May
   2026; its code, rules and parameters stay private. The platform's individual run reports stay private too; they are
   summarised in [`research/engine-defaults`](research/engine-defaults).
-- **Working documents written with AI coding agents** (the operations layer's specs and plans, the Moscow Exchange
-  collector's design notes and decision log). They are working notes, not results; the folder READMEs describe the
-  code, and the Moscow Exchange README summarises three decisions from the log.
+- **Working documents** include the operations specifications and the Moscow Exchange collector’s design notes. The collector’s README summarizes three decisions from its log.
 - **The full history.** This branch was copied in December 2026 from a private research repository with 514 commits
   on 18 branches between 17 July and 1 December 2026. `platform/`, `infra/mt5-docker/` and `research/early-engine/` come from
   separate private repositories (February to June 2026). Commit hashes and timestamps of that history are available on
@@ -386,14 +355,11 @@ docs/glossary.md      terms used in this branch
 | Oct–Nov 2026 | gold bot family (WinBot2–11), tested tick by tick against the research simulator and on a fake terminal |
 | Dec 2026 | public copy; kill-switch tests and figures added |
 
-## Credits and AI
+<a id="credits-and-ai"></a>
 
-Research design and analysis: Mark Klementev. Code: Mark Klementev with an AI coding assistant. I chose the questions, the hypotheses, the tests and the
-pass/fail rules, and decided what counted as a failure. An AI coding assistant (Claude Code) wrote much of the code,
-tests and documentation; how it was used across the project is described in Decision Rehearsal Lab's
-[credits](https://github.com/markkturkk-a11y/portfolio/blob/decision-rehearsal-lab/docs/credits-and-ai.md). The
-trading strategies, including the Dealing Range rules, were described by my older brother, a trader; I turned them
-into algorithms and tested them.
+## Contributions
+
+I chose the hypotheses, tests and pass criteria. My older brother supplied the trading rules, including Dealing Range. The [project record](https://github.com/markkturkk-a11y/portfolio/blob/decision-rehearsal-lab/docs/credits-and-ai.md) describes how we divided the research, implementation and review.
 
 Comments, the evidence excerpts and the desk's research log were translated from Russian for publication. The code
 is unchanged except for what each folder's README lists: translated comments and messages, a few shortened comments,

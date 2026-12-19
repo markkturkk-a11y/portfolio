@@ -6,7 +6,7 @@ Records copied from the private research repository where the code itself stays 
 
 | File or folder | What it shows |
 |---|---|
-| [`tick-parity/`](tick-parity) | a gold bot's decision code and the research simulator produced the same 1,543 trades and 434 stops over 94,675,136 ticks, with a difference of 0.000000 in the result |
+| [`tick-parity/`](tick-parity) | WinBot6 and the simulator agreed on the final total and counts of trades (1,543), stops (434), baskets (303) and daily stops (10) across 94,675,136 ticks. The excerpt reports aggregate comparisons |
 | [`fault-injection/`](fault-injection) | a fake terminal exposed two real bugs: an order race that let 8 positions open under a limit of 6, and late trade history that misstated a basket's profit by up to 496.76 in account currency; both tests pass after the fix |
 | [`lightgbm-switcher.md`](lightgbm-switcher.md) | what the LightGBM "switcher" in a gold bot decides (normal trading, one position or a pause), and the check of the bot's switcher code against the research |
 | [`filter-trained-on-44-trades/`](filter-trained-on-44-trades) | how an in-sample backtest justified a bot, and how other backtests in the same folder already contradicted it |

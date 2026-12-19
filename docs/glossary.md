@@ -19,7 +19,7 @@ Terms used in this branch, in plain words.
 | kill switch | the watchdog's emergency stop: at a 45% drawdown it stops the trading bots, closes every position and blocks restarts until a person removes a flag file |
 | look-ahead (leak) | a backtest using information that would not have been available at the moment of the decision |
 | magic number | the tag MetaTrader 5 attaches to each order so that a bot can tell its own positions from another bot's |
-| parity check | running the bot's code and the research simulator over the same data and checking that they make the same trades |
+| parity check | running the bot's code and the research simulator over the same data and comparing the final total and event counts. Matching counts alone cannot establish that every trade was identical |
 | pip | the standard small price step of a currency pair, 0.0001 for EUR/USD |
 | positive control | a test run on a case where the answer is known in advance, to show the test can find it |
 | probabilistic Sharpe ratio | the probability that the true Sharpe ratio is above a benchmark, given how many returns were measured and how skewed and fat-tailed they are |

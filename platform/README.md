@@ -84,8 +84,7 @@ A few design decisions, each visible in the code:
   calendar-year figure of the first setup. It has its own flaw, listed under [Limitations](#limitations). The
   changelog records why the earlier QuantStats report was dropped: its chart started in 1970 because the
   tick-level returns had no timestamps.
-- **Month-by-month tick feed.** For backtests longer than 180 days the runner streams ticks one month at a time.
-  The changelog records the effect on 51 months of EUR/USD: 22 GB of memory without it, 1.4 GB with it.
+- **Tick data and memory use.** The [loader](src/algotrading_platform/data/dukascopy.py) collects weekly batches into monthly Parquet files. For spans over 180 days, the [runner](src/algotrading_platform/runners/backtest.py) reads ticks one month at a time. For a 51-month EUR/USD backtest, the [changelog](CHANGELOG.md#L18) reports 22 GB before streaming and 1.4 GB after, about 94% less. The public copy contains the implementation and the recorded figures. It lacks the original memory trace and machine configuration.
 - **Account reservation.** The control plane reserves a free account with `SELECT … FOR UPDATE SKIP LOCKED`, so
   two runs cannot take the same account, and releases it when a run stops or fails.
 - **Supervision.** A crashed strategy process is restarted after 30, 60 and 120 seconds; after the third failure
@@ -149,7 +148,7 @@ supervisor's retry and failure path, the Telegram digest, templates and event su
   research. The examples left
   are textbook demos: an RSI mean-reversion strategy with an optional ML hook, a parameter-recalculation demo and
   a one-trade execution check.
-- **The developer documentation** (`docs/`, in Russian) and the AI coding assistant's specs and plans for the live
+- **The developer documentation** (`docs/`, in Russian) and the specifications and plans for the live
   runtime. This README replaces them.
 - **Market data**, S3 buckets, credentials and server addresses.
 - **A later branch** (17 July 2026) with strategy indicators, research scripts and a fix for newer NautilusTrader
@@ -211,5 +210,4 @@ From the private repository's commit history.
 | 22 Jun 2026 | switch of the live focus to Bybit, MetaTrader 5 path frozen, incremental candle download |
 | 15 Jun – 17 Jul 2026 | commits outside `main`: research strategies and the NautilusTrader fix (not included) |
 
-Code: Mark Klementev with an AI coding assistant, as described in the trading branch's
-[credits](../README.md#credits-and-ai).
+[Project contributions](../README.md#contributions).
