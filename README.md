@@ -1,73 +1,35 @@
 # Web apps for student startup teams
 
-An engineering checker was validated against hand-worked calculations and by comparing its results with a second, more detailed engine on randomised inputs. I set the specifications, chose the designs, defined the checks and reviewed the results; AI coding agents wrote most of the code.
+I worked with student teams on twelve web apps. I set the product requirements, chose the designs and checked the results against worked examples and test cases. The teams own their apps and data.
 
-Across 14 weeks I built 12 web apps for student startup teams: 11 were delivered as live sites and one remained a demo. Separately, 11 of the 12 share a reusable core.
+In the cash-flow app, a company could have enough money at the end of the month and still miss a payment on Friday. The most useful check was to compare the projected balance with a spreadsheet, day by day, after allowing for late receipts.
 
-![stack](https://img.shields.io/badge/stack-Next.js%20%7C%20TypeScript%20%7C%20Supabase-black)
-![code](https://img.shields.io/badge/code-private%2C%20owned%20by%20the%20teams-lightgrey)
+[Case study](https://markklementev01.vercel.app/projects/student-team-apps/) / [Try the inventory rule](https://markklementev01.vercel.app/demos/inventory-rule/) / [Demo source and tests](https://github.com/markkturkk-a11y/inventory-rule-demo) / [Research](https://github.com/markkturkk-a11y/portfolio) / [Trading](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system)
 
-> **Three projects, one per branch:**
-> [Decision Rehearsal Lab](https://github.com/markkturkk-a11y/portfolio/tree/decision-rehearsal-lab) ·
-> [Trading bot system](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system) ·
-> **Web apps for student startup teams** (this branch)
+## The twelve apps
 
-## At a glance
+All twelve apps in the December 2026 portfolio have been deployed. A deployment means the team received a working site. The list includes Mati in place of the earlier sports tracker. The [original test counts](#results-and-validation) cover the earlier set.
 
-I built twelve web apps for early-stage student teams, in health, marketing, finance, education, careers,
-sport, the workplace, engineering and equipment reliability. Most of them stand on one shared foundation that I reused, so each new app needed only its own
-part: its questions, its calculations, its reports and its look. Whenever an app gives a score about a person's
-health or a company's money, fixed and tested rules calculate it, and the AI language model inside the app only
-writes text. I set the specifications (AI agents helped draft them), chose the designs and set the checks; AI coding
-agents wrote most of the code, and the apps belong to the teams, so their names and code are not shown here.
+| App | How it works |
+| --- | --- |
+| Marketing document builder | Turns a team’s answers into a PDF report. |
+| Health self-check | Applies questionnaire scoring rules and keeps help information available if the text service fails. |
+| Mati | Guides children through practical arithmetic, such as calculating change or scaling a recipe, with hints at each step. |
+| Training self-assessment | Lets learners assess their progress in a training program. |
+| [Cash-flow forecast](https://markklementev01.vercel.app/projects/student-team-apps/#cash-flow) | Calculates each counterparty’s median payment delay from planned and actual receipt dates. It shifts projected receipts and reports the date, depth and duration of a cash shortfall. |
+| Career-change planner | Matches existing skills to possible career paths and cites the source of each figure. |
+| Voice-based wellbeing prototype | Compares audio features with a personal baseline. Signal tests used simulated audio. |
+| [Speech practice](https://markklementev01.vercel.app/projects/student-team-apps/#speech) | Aligns expected sounds with a transcript and compares syllable accuracy with the median of the first three sessions. The prototype uses a stand-in recognizer. |
+| Workplace wellness tracker | Shows employees their own trends and employers a department summary. |
+| Employee engagement survey | Converts responses to an index and a PDF report. |
+| Relay protection settings checker | Calculates relay settings and flags cases where the wrong protective device could trip first. |
+| [Equipment failure risk](https://markklementev01.vercel.app/projects/student-team-apps/#equipment) | Fits a Weibull survival curve to 100 simulated engine lifetimes in NASA’s C-MAPSS FD001 training set. |
 
-```mermaid
-flowchart LR
-    C["One shared core<br/>accounts, forms, database,<br/>language-model client, PDF reports"] --> H["Health<br/>4 apps"]
-    C --> M["Finance, workplace,<br/>careers"]
-    C --> E["Education, sport,<br/>marketing"]
-    C --> G["Engineering<br/>checker"]
-    S["Static one-page<br/>reliability model<br/>no shared core"]
-```
-
-**Key results**
-
-- Eleven of the twelve apps share one reusable core; the twelfth (#12) is a static one-page model without it.
-  Eleven were deployed as live sites for their teams, and #9 stayed a demo ([the twelve apps](#the-twelve-apps)).
-- About 2,600 automated test definitions are written for ten of the apps ([results and validation](#results-and-validation)).
-- Scores come from deterministic engines and never from the language model ([why](#why-scores-never-come-from-the-language-model)).
-
-**Try a public example:** [run the synthetic inventory-rule example](https://markklementev01.vercel.app/demos/inventory-rule/) · [view its source](https://github.com/markkturkk-a11y/inventory-rule-demo). This standalone example uses synthetic material and is distinct from the private team products.
-
-**Start here (3 minutes):** [the twelve apps](#the-twelve-apps) · [the shared core](#the-shared-core) ·
-[why scores never come from the model](#why-scores-never-come-from-the-language-model) · [who did what](#credits-and-ai)
-
-## Contents
-
-- [The problem](#the-problem)
-- [The shared core](#the-shared-core)
-- [Why scores never come from the language model](#why-scores-never-come-from-the-language-model)
-- [Engineering methods](#engineering-methods)
-- [The twelve apps](#the-twelve-apps)
-- [Results and validation](#results-and-validation)
-- [How a new app was put together](#how-a-new-app-was-put-together)
-- [How the process changed](#how-the-process-changed)
-- [Reproduce](#reproduce)
-- [Limitations](#limitations)
-- [What is not public, and why](#what-is-not-public-and-why)
-- [Timeline](#timeline)
-- [Credits and AI](#credits-and-ai)
-- [License and how to cite](#license-and-how-to-cite)
+The equipment model asks a conditional question. Given that an engine has lasted `t` cycles, what is the chance it fails within 30 more? The model computes `1 − S(t + 30) / S(t)`, where `S` is the fitted survival probability. The estimate rises from 17.5% at cycle 150 to 46.8% at cycle 200. This is a fleet estimate based on age alone. [Python calculation and plot](https://markklementev01.vercel.app/assets/equipment_life.py).
 
 ## The problem
 
-From August to November 2026, over 14 weeks, I built web products for early-stage student teams: 12 apps, 316
-commits and about 2,600 automated test definitions. The subjects had little in common: clinical questionnaires, audio
-recordings, company spreadsheets, staff surveys, engineering calculations. The products had a lot in common:
-accounts, forms, a database and PDF reports.
-
-Building each one from scratch would have taken too long, and twelve separate code bases would have meant fixing
-the same bug twelve times. So the work split into two layers: a core written once, and a thin layer per app.
+An engineering calculator and a speech exercise need different tests, but both need accounts, forms and reports. I used a shared core so a fix to login handling or PDF generation could reach the other apps. The same choice also let a fault in one form spread across projects.
 
 ## The shared core
 
@@ -92,145 +54,100 @@ flowchart TB
 The stack is Next.js, TypeScript, Tailwind CSS, Supabase (PostgreSQL, authentication and row-level security), a
 language-model API, PDF reports, Vitest for tests and Vercel for hosting.
 
-Some parts of the design, and the reasons for them:
+The applications used these components in different ways.
 
 - **Supabase with row-level security.** Row-level security lets the database itself refuse to return rows the
   signed-in user is not allowed to see, so access control does not depend on every page remembering to check.
-- **One language-model client.** Every app calls the model through the same module in the core. The first app
-  served as the proof that the API could be called reliably from the cloud.
+- **One language-model client.** Apps that need generated text call a common module. The scoring engine runs separately.
 - **One PDF pipeline.** Report generation lives in the core, and each app supplies only its own report templates.
 - **A daily keep-alive job.** The databases ran on a free tier that pauses after a period of inactivity; the job
   kept them awake.
 
-A shared core also spreads bugs. An audit of the health self-check (#2) found a bug in the core that made a form
-submit itself; the bug sat in code that the other apps on the core shared. A second example came from the education app (#4): for a
-visitor with a saved login, the home page hung when the database did not answer. Public pages now skip the login
-session entirely, and on private pages the session refresh gives up after a short timeout.
+A form in the health self-check could submit itself because of a bug in the shared code. In the training app, a saved login could leave the homepage waiting for an unavailable database. Public pages now skip the session check. Private pages stop waiting after a timeout.
 
 ## Why scores never come from the language model
 
-Anything that scores a person's health or a company's money is computed by a deterministic engine, and the
-language model writes text and never produces a score. The reasons are practical:
+A questionnaire has a published scoring rule. I can check the result against a worked example and repeat that test after a change. The language model explains the result separately. If the explanation times out, the score and the health self-check’s help information remain available.
 
-1. A deterministic engine returns the same score for the same answers, so a test can pin the exact value. A
-   language model can answer differently on the next call, and a test cannot pin a value that moves.
-2. Validated clinical questionnaires come with their own scoring rules. Following those rules in code keeps the
-   result tied to the published instrument; a model's paraphrase of them does not.
-3. The model can fail or time out. In the health self-check (#2), the crisis-help block still works when the
-   language model fails, because nothing in it depends on the model.
-
-In the two speech apps (#7 and #8), change is measured against the person's own baseline, and the speech-exercise
-app (#8) assigns no clinical grade.
+The [inventory demo](https://markklementev01.vercel.app/demos/inventory-rule/) illustrates the same separation with synthetic data. Switch off the explanation and change the stock level. The order decision still updates. This is a standalone example, separate from the team products.
 
 ## Engineering methods
 
-These are the checks that recur across the apps, with the app where each one mattered most.
+The following checks and app numbers refer to the August–November engineering record.
 
 | Method | What it means | Where |
 |---|---|---|
-| Deterministic scoring | the score is a function of the inputs, written in code and tested | #2, #7, #8, #10 and every other app that scores |
-| Personal baseline | a reading is compared with the same person's earlier readings, not with a population | #7, #8 |
+| Deterministic scoring | fixed inputs give a testable score | #2, #7, #8, #10 and every other app that scores |
+| Personal baseline | each reading is compared with that person’s earlier readings | #7, #8 |
 | Thresholds set by simulation | textbook alarm thresholds flagged far too many of a calm person's readings as changed, so the thresholds were calibrated on simulated data to a chosen false-alarm rate | #7 |
 | Worked examples as tests | the domain model must reproduce engineering calculations that were worked out by hand | #11 |
 | Two independent engines | a second, more detailed model was run on randomised inputs and had to agree with the first engine | #11 |
-| Sourced figures | every figure shown on the site carries its source; figures that could not be traced were replaced or left out | #6, and every legal rule in #5 is quoted from the law in force |
+| Sourced figures | figures were traced to their sources or removed | #6 and the rules used in #5 |
 | Regression lock | a safety bug, once found, gets a test that fails if it returns | #7 (a crisis-phrase filter that missed dangerous phrasings) |
 | Graceful failure | safety content does not depend on the language model or on a slow database | #2, #4 |
 
-## The twelve apps
-
-| # | Area | What the app does | What made it hard | Tests |
-|---|---|---|---|---|
-| 1 | Marketing | a generator of marketing documents, exported as a PDF | the first version of the shared core, and the proof that the language-model API could be called reliably from the cloud | none |
-| 2 | Health | a self-check scored on validated clinical questionnaires | scores come only from a deterministic engine; the crisis-help block still works when the language model fails; an audit found a bug in the shared core that made a form submit itself | 161 |
-| 3 | Sport | a progress record for athletes | charts and a PDF report | 111 |
-| 4 | Education | a self-assessment tool for a training programme | the home page hung for visitors with a saved login when the database did not answer; public pages now skip the login session, and private pages give up the session refresh after a short timeout | 131 |
-| 5 | Finance | a cash forecast built from a company's own spreadsheets | spreadsheet import; every legal rule the forecast relies on is quoted from the law in force | 128 |
-| 6 | Careers | a skills-matching tool | every figure on the site is shown with its source; figures that could not be traced were replaced or left out | 126 |
-| 7 | Health | a wellbeing check from short audio recordings | its own audio analysis, so far tested only on synthetic signals; change is measured against the person's own baseline; thresholds set by simulation after textbook thresholds raised too many false alarms; a crisis-phrase filter that missed dangerous phrasings was fixed and locked with a test | 627 |
-| 8 | Health | speech exercises scored from recordings | intelligibility is scored by a deterministic engine and compared with the person's own baseline; the app assigns no clinical grade | 254 |
-| 9 | Health | a prevention programme that companies offer their staff | several design directions were rejected because a health product must not frighten the person using it; finished in demo mode and not deployed | 153 |
-| 10 | Workplace | a staff survey summarised as one index | the index is computed by the app, with PDF reports | 94 |
-| 11 | Engineering | a checker for engineering design calculations | a domain model checked against worked engineering calculations; a second, more detailed model agreed with the first engine on randomised inputs | 814 |
-| 12 | Reliability | a failure-risk page | a survival model fitted to public run-to-failure data; a static one-page model that labels its illustrative values | none |
-
-Eleven of the twelve were deployed as live sites for their teams: ten web apps with accounts, a database and PDF reports, and the static
-one-page model (#12). App #9 was finished in demo mode and not deployed. In the two speech apps (#7 and #8) the speech
-recogniser is still a stand-in.
-
 ## Results and validation
 
-Tests are written with Vitest. The Tests column above counts test definitions (`it(` and `test(` calls) in each
-app's source code; a parametrised test counts once. The ten counts add up to 2,599. Apps #1 and #12 have no test
-suite.
+The original 14-week record covered 316 commits. Eleven projects had gone live and the workplace wellness app was still a demo. It has since been deployed. The table keeps the sports tracker at #3 so its 111 tests stay with the right product.
 
-The two largest suites are the engineering checker (#11, 814 tests) and the audio wellbeing check (#7, 627
-tests). Three kinds of test from the methods table are worth naming: hand-worked engineering calculations that the
-domain model must reproduce (#11), agreement between two engines on randomised inputs (#11), and a regression test
-that locks the fixed crisis-phrase filter (#7).
+I counted `it(` and `test(` calls in the Vitest suites. The ten suites contained 2,599 test definitions. A parameterized test counts once even if it runs on many inputs. These counts describe the earlier code, give no measure of coverage and exclude Mati.
+
+<details>
+<summary>Test counts by app, August–November 2026</summary>
+
+| # | App in the original set | Test definitions |
+| ---: | --- | ---: |
+| 1 | Marketing document builder | No suite |
+| 2 | Health self-check | 161 |
+| 3 | Sports tracker | 111 |
+| 4 | Training self-assessment | 131 |
+| 5 | Cash-flow forecast | 128 |
+| 6 | Career-change planner | 126 |
+| 7 | Voice-based wellbeing prototype | 627 |
+| 8 | Speech practice | 254 |
+| 9 | Workplace wellness tracker | 153 |
+| 10 | Employee engagement survey | 94 |
+| 11 | Relay protection settings checker | 814 |
+| 12 | Equipment failure risk | No suite |
+
+</details>
+
+For relay protection, I checked the calculation against worked examples and compared two engines on randomized inputs. The voice prototype had a different failure. Its phrase filter missed some crisis wording. A regression test now covers those cases.
 
 ## How a new app was put together
 
-1. **Specification.** Every product started from a written specification: the users, the scoring rules, the data
-   and the checks.
-2. **Core.** The new app took accounts, forms, the database layer, the language-model client and PDF reports
-   from the core.
-3. **App layer.** The new work was the app's own content, its engine, its report templates and its design.
-4. **Tests and review.** Ten of the apps carry their own test suites. In the second half of the period, screens
-   were also checked at four screen widths before I or the team saw a link (see the next section).
-
-This split is what made 12 apps in 14 weeks practical.
+I specified who would use the app, which inputs it needed and what result would count as correct. The project then added its own calculations, content and report templates to the shared core. The static reliability page runs separately in the browser.
 
 ## How the process changed
 
-From October 2026, after early products had needed too many rounds of rework, I set four rules that the AI agents
-had to follow for the rest:
-
-1. find reference designs before writing code;
-2. build three or four distinct design directions as working pages, then stop until I chose one;
-3. take screenshots at four screen widths before I or the team saw a link;
-4. build the first screen only from a mockup I had approved.
+From October 2026, I reviewed reference designs and chose among three or four working layouts before approving the first screen. The review included screenshots at four widths before the team received a link.
 
 ## Reproduce
 
-The team products are private, so their results cannot be re-run from this branch. A separate [synthetic inventory-rule example](https://markklementev01.vercel.app/demos/inventory-rule/) is runnable, with [source available](https://github.com/markkturkk-a11y/inventory-rule-demo); it is not one of the private team products. The test counts were made by counting `it(` and `test(` calls in each app's source, as described under [Results and validation](#results-and-validation).
+The [public example](https://github.com/markkturkk-a11y/inventory-rule-demo) includes the complete inventory rule, browser interface and Node.js tests. Its tests exercise the order threshold and a failed explanation. It cannot verify results from the private apps.
 
 ## Limitations
 
-- The team products' code is not public, so their test counts and descriptions cannot be independently checked from this page. The separate synthetic example does not validate those private products.
-- Test counts measure test definitions, not coverage or assertions. A parametrised test counts once, which
-  undercounts cases; a trivial test counts the same as a hard one.
-- The audio analysis in #7 has been tested only on synthetic signals, and the speech recogniser in #7 and #8 is a
-  stand-in.
-- App #9 was finished in demo mode and never deployed. App #12 is a static one-page model with illustrative
-  values.
-- The health apps are prototypes built for the teams, not certified medical devices; their questionnaires and
-  crisis-help wording follow published instruments and the teams' material. "Deployed" means the team got a live
-  site.
-- This page reports engineering facts. It makes no claim about how many people used the apps or what happened to
-  the teams' projects.
+The speech recognizers in the two prototypes are stand-ins. The health projects have no clinical validation. The deployment count records delivery to teams. It provides no information about usage, grants awarded to individual teams or subsequent outcomes.
 
 ## What is not public, and why
 
-Each product belongs to the team it was built for, so product names, links, screenshots and code stay private.
-This page is written to show the engineering without revealing any of them. Access to the private code or deployed apps is not offered here.
+The teams retain their code, user data and deployment links. The descriptions here cover the engineering decisions I can discuss publicly. The test counts come from the original project files and cannot be independently recounted from this branch.
 
 ## Timeline
 
-| When | What |
-|---|---|
-| August to November 2026 | 12 apps in 14 weeks, 316 commits, eleven deployed |
-| August 2026 | first app (#1) and the first version of the shared core |
-| October 2026 | four process rules (reference designs, design directions, four screen widths, agreed first screen) |
-| December 2026 | this case-study page |
+| Date | Milestone |
+| --- | --- |
+| August 2026 | First app and initial shared core |
+| October 2026 | Design review and four-width screen checks |
+| November 2026 | End of the 14-week engineering record |
+| December 2026 | Updated portfolio of twelve deployed apps including Mati |
 
-## Credits and AI
+<a id="credits-and-ai"></a>
 
-I directed AI coding agents (Claude Code), which wrote most of the code: 225 of the 316 commits list Claude as a
-co-author. I set the specifications (the agents helped draft them), chose the designs, defined the checks and
-reviewed the results. The four process rules above were mine.
+## Contributions
 
-How I work with AI across all three projects: [credits and AI](https://github.com/markkturkk-a11y/portfolio/blob/decision-rehearsal-lab/docs/credits-and-ai.md).
+I set the specifications, selected designs, defined the acceptance checks and reviewed the results. See the [contribution record](https://github.com/markkturkk-a11y/portfolio/blob/decision-rehearsal-lab/docs/credits-and-ai.md#related-projects) for the division of implementation work.
 
 ## License and how to cite
 
