@@ -1,58 +1,33 @@
 # Decision Rehearsal Lab
 
-Statistical tools that check whether data is strong enough to act on, tested on stock indices, a café question
-and an online shop.
-
 [![tests](https://github.com/markkturkk-a11y/portfolio/actions/workflows/ci.yml/badge.svg?branch=decision-rehearsal-lab)](https://github.com/markkturkk-a11y/portfolio/actions/workflows/ci.yml?query=branch%3Adecision-rehearsal-lab) [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) ![python 3.11 | 3.12](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue)
 
-> **Three projects, one per branch:**
-> **Decision Rehearsal Lab** (this branch) ·
-> [Trading bot system](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system) ·
-> [Web apps for student startup teams](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products)
-
-## At a glance
-
-Decision Rehearsal Lab is a set of statistical tools that try a decision rule on past outcomes and answer one
-question before anyone acts on it: is the evidence strong enough (yes, no, or "not enough data yet")? I built it
-because my own trading research had fooled me more than once, with results that came
-from testing on data a model had already seen or from trying so many ideas that one looked good by luck. The most
-interesting result came from a café question: a staffing rule looked like a clear win after its first two months,
-the tool said "not enough data yet", and with the full record its average gain could not be told apart from zero.
-
-Before each benchmark run I wrote down what I expected, the result each test had to reach to count, and when the
-run would be thrown out, and committed it before the study's data was downloaded; after the first run I added a second
-one on Japanese, German and British stock indices that I had not used in development. When a model of mine showed
-a 71% win rate, I gave it to an AI assistant as if it were someone else's work and asked for an audit; tested only
-on data it had not seen, the model lost money. An AI coding
-assistant (Claude Code) wrote most of the benchmark code, part of the code and tests of the instruments, and much
-of the documentation; it is listed as co-author on 78% of commits.
+Would an extra café shift pay for itself after a warm day? In the first 60 days of a simulation, the shift earned an average of 248 units. With two years of data, that estimate fell to 25. Both intervals included zero.
 
 ![A café rule judged after 60 days, one year and two years: the mean payoff per decision with its 95% interval and the verdict under each point](docs/figures/cafe_rule.png)
 
-*Add a shift tomorrow when today is warmer than the last four weeks? Public bike-rental counts stand in for
-customers; the payoff is made up: 2 money units per extra customer, minus 300 for the shift. Data:
-[`verdicts_small_vs_full.csv`](generalize/results/verdicts_small_vs_full.csv); script:
-[`make_figures.py`](docs/figures/make_figures.py).*
+I used daily bike rentals as a proxy for customers. Each additional customer was worth two simulated units and a shift cost 300. [View the decision records](generalize/results/verdicts_small_vs_full.csv) or [run the notebook in Colab](https://colab.research.google.com/github/markkturkk-a11y/portfolio/blob/decision-rehearsal-lab/notebooks/start_here.ipynb).
 
-**Key results**
+## At a glance
 
-- The café rule looked like a clear win at first, but with two years of records the tool still could not tell
-  whether it makes or loses money ([table](#beyond-markets-the-café-question), [all numbers](generalize/RESULTS.md)).
-- In a test whose rules were written down before the study's data was downloaded, no trading strategy was shown to do
-  better than simply holding the index, once trading costs and the number of strategies tried were counted
-  ([run 1](bench/RUN.md)). Run 2 repeated the design on three other countries' markets, where the comparison with
-  holding the index was only a side check, not a test ([run 2](bench/RUN2.md)).
-- One of my own findings looked like a five-fold effect only because the code could peek slightly into the future.
-  Without the peek it was too small to pass the line I had set in advance
-  ([`h3.csv`](bench/results/run1/run_dr_struct/h3.csv), [chart](#dealing-range-a-finding-i-retracted)).
+I designed the lab to answer two questions. Does a model input still help when I remove information from the future? And if a decision looks profitable, have I seen enough examples to act on it?
 
-**Start here (3 minutes):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/markkturkk-a11y/portfolio/blob/decision-rehearsal-lab/notebooks/start_here.ipynb) ·
-[the café question](#beyond-markets-the-café-question) · [a finding I retracted](#dealing-range-a-finding-i-retracted) ·
-[verify a headline in about a minute](#reproduce)
+| Project | Question | Evidence |
+| --- | --- | --- |
+| [Decision Rehearsal Lab](https://markklementev01.vercel.app/projects/decision-rehearsal-lab/) | How much of a fivefold effect survived a timing correction? | [Original and corrected estimates](#dealing-range-a-finding-i-retracted), [Feature Lab](packages/feature_lab) and [Decision Lab](packages/deal_lab) |
+| [MLOps & Training Pipeline](https://markklementev01.vercel.app/projects/mlops-training-pipeline/) | When should a model be retrained? | [Market benchmark](bench) and [synthetic drift replay](examples/retraining) |
+| [Trading bot system](https://markklementev01.vercel.app/projects/trading-bot-system/) | How did costs and later dates change the rankings? | [Trading branch](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system) |
+| [Student startup apps](https://markklementev01.vercel.app/projects/student-team-apps/) | What happens when a report’s explanation fails? | [Engineering notes](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products) and [public demo](https://markklementev01.vercel.app/demos/inventory-rule/) |
 
-**Mark Klementev** · [my activities list, with proof](docs/activities-evidence.md) ·
-[who did what, including the AI](docs/credits-and-ai.md) · [glossary](docs/glossary.md) ·
-research reports: [markklementev01.vercel.app](https://markklementev01.vercel.app)
+[Project evidence](docs/activities-evidence.md) / [Contributions](#contributions) / [Glossary](docs/glossary.md) / [Reproduction instructions](#reproduce)
+
+## MLOps & Training Pipeline
+
+The [market runs](bench/README.md) covered six price series, 164 annual test windows and 40,766 daily test observations. The [training code](bench/run_ml.py) refit eligible models on a calendar schedule. The [splitter](bench/lib/walkforward.py) left room for the longest forecast horizon and a further 20-session gap. The [saved YAML](bench/results/run1/run_feature_lab/config_run1.yaml) records the horizons, block size and screening thresholds for Feature Lab.
+
+The comparison included seven methods across different targets. Ridge regression, logistic regression, CatBoost and a two-state hidden Markov model were fitted where applicable. Chronos-2 supplied pretrained forecasts. For volatility, I compared heterogeneous autoregression (HAR), ridge and an exponentially weighted average. [Model implementations](bench/lib/models.py) and [recorded scores](bench/results/run1/run_ml).
+
+For a later [retraining experiment](examples/retraining), I used synthetic prices and let a sustained rise in variance trigger a refit. With the default window of 252 rows, all eight models had higher forecast error after retraining. The trigger belongs to that experiment. The historical benchmark kept its annual schedule.
 
 ## Contents
 
@@ -66,26 +41,18 @@ research reports: [markklementev01.vercel.app](https://markklementev01.vercel.ap
 8. [What is not public, and why](#what-is-not-public-and-why)
 9. [Repository map](#repository-map)
 10. [Timeline](#timeline)
-11. [Credits and AI](#credits-and-ai)
+11. [Contributions](#contributions)
 12. [License and how to cite](#license-and-how-to-cite)
 
 ## Motivation
 
-Two mistakes do most of the damage in data analysis. Try enough ideas on the same data and some will look real by
-luck. Let one row of future information slip into the past and a weak idea looks brilliant. Both happened to me
-before Feature Lab and Decision Lab existed:
+Two errors in my own work led me to separate model development from evaluation. I had tried many ideas on the same history, and some inputs contained information I could only have learned later.
 
 - In April 2026 an XGBoost model in my research archive turned a simulated $100,000 into about $3.1 million on the
   same period it had been fitted to. Walk-forward tests of five related configurations, where each model only sees
   earlier data, lost money in all 20 test windows.
-- In July 2026 a model of mine showed a 71% win rate in a backtest that had evaluated it on shuffled, overlapping
-  training data. Tested walk-forward, the win rate fell to about 30% and the strategy lost money. Two days later a
-  deeper bug turned up: after `dropna`, features had been joined to prices by row position, so each one described
-  the market about 20 hourly bars away from the price it traded at. That audit, which an AI assistant ran at my
-  request as if the model were someone else's, is in the
-  [trading bot branch](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/ml-audit).
+- In July 2026 a trading model showed a 71.2% win rate. Its evaluation overlapped the training data. A join by row position also paired prices with features from roughly 20 hours later. In a longer walk-forward test, the filter won 29.8% of its trades, compared with 31.7% for the same signals without the filter. [Model audit](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/ml-audit).
 
-The aim is narrower than it sounds: before a decision is made from data, check whether the data can support it.
 Every part exists to stop one of the two mistakes above before a result reaches a decision.
 
 Financial markets are the main test bed. They are one of the longest public records of human decisions, and every
@@ -182,13 +149,7 @@ to it by that name.
 
 ### leakcheck
 
-[`packages/leakcheck`](packages/leakcheck) matches ten regular-expression patterns, line by line, against Python,
-MQL5 and notebook code. Each pattern stands for a known look-ahead or selection mistake, such as `shift(-1)` or a
-maximum taken over test data. The patterns come from a Claude Code skill in my private research repository,
-committed with the AI assistant as co-author on 19 October 2026; its checklist lists seven errors found in an audit
-of that repository the day before. I packaged the patterns as a tool and evaluated them on the benchmark's injected
-bugs ([`EVAL.md`](packages/leakcheck/EVAL.md)): it flagged 4 of the 8 planted cases (seven errors and one consistency
-check). The misses need the meaning of the code, not its text. A hit is a line for a person to read, not a verdict.
+I packaged ten existing review patterns as [leakcheck](packages/leakcheck). The tool scans Python, MQL5 and notebook code for mistakes such as a forward shift or selection on a test set. In the [evaluation](packages/leakcheck/EVAL.md), it flagged four of seven planted errors. An eighth file checked a reporting convention. The scanner caught a literal `shift(-1)` but missed the row-position join. A reviewer still needs to trace the dates through the code.
 
 ### The pre-registered benchmark
 
@@ -222,7 +183,7 @@ FTSE 100, markets I had never used in development, with its own protocol frozen 
 | H1 | Standard technical features carry no information five or more days ahead. | **not confirmed**: three short-term reversal features passed on SPY, and on QQQ as weak passes (counted under rule [D8](bench/DEVIATIONS.md)) | not tested |
 | H2 | Dealing Range features say nothing about direction. | **not confirmed**: one Feature Lab feature (`dr_eq_position`) passed on SPY; the engine's own Dealing Range features failed at every horizon on every asset | not tested |
 | H3 | A displacement flag at least doubles how often Dealing Range reversals hold. | **not confirmed** with the causal flag: ×1.49, ×1.85, ×1.63. The frozen verdict was scored with the pre-registered flag, which looks ahead, and said "confirmed" (×5.18, ×5.11, ×20.9; deviations [D4 and R11](bench/DEVIATIONS.md)) | R2-H3: **not confirmed, as predicted**: ×1.48, ×1.07, ×1.41 |
-| H4 | Models do not beat naive baselines on direction. | **not confirmed**: a fixed reversal rule is significant; on SPY and QQQ no logistic or CatBoost model beat the base rate on log-loss (the HMM and Chronos-2 were not scored on log-loss; [note U1](bench/DEVIATIONS.md)) | R2-H10, closest to H4 (short-term reversal): confirmed by the frozen statistic, which a later AI review found biased ([S1](bench/DEVIATIONS.md)) |
+| H4 | Models do not beat naive baselines on direction. | **not confirmed**: a fixed reversal rule is significant; on SPY and QQQ no logistic or CatBoost model beat the base rate on log-loss (the HMM and Chronos-2 were not scored on log-loss; [note U1](bench/DEVIATIONS.md)) | R2-H10, closest to H4 (short-term reversal): confirmed by the frozen statistic, which a later review found biased ([S1](bench/DEVIATIONS.md)) |
 | H5 | No strategy beats buy-and-hold after costs. | **not rejected**: over 70 strategy variants per asset, best deflated Sharpe 0.032 (SPY) and 0.009 (QQQ) against 0.95 | secondary reading only, on nominal P&L: no variant above 0.95 |
 | H7 | Known coding errors fake results. | Predicted: errors I1 to I4 and I7 each fake a significant result on both assets. **Not confirmed as predicted**: I1 to I3 faked one on both, I4 only on SPY, and I7 could not be scored as planned ([R4](bench/DEVIATIONS.md)). Errors do fake results, just not in exactly the pattern written down in advance | R2-H7: **not confirmed**: one predicted fake did the opposite and destroyed a real signal on DAX; run 1 had already shown the same on a secondary series, the 1962–1993 S&P 500 (rank IC 0.105 to 0.019, [`bugs.csv`](bench/results/run1/run_bugs/bugs.csv)), and the run 2 prediction did not account for it |
 | H8 | The Chronos-2 forecasting model has no clean edge. | not evaluated by the frozen code ([R3](bench/DEVIATIONS.md)); a later check on one year after the model's release: every interval includes zero | not tested |
@@ -322,11 +283,7 @@ it did to the numbers:
 - Weekly features computed from a week that had not finished: rank IC 0.014 became 0.463.
 - A Dealing Range flag that could use the next two bars: ×5.18 became ×1.49 once the flag was causal.
 - Model selection on the test period: the best of 48 variants on QQQ was trained on random numbers.
-- A test statistic in my pipeline that leaned toward finding reversal: found by an AI review after run 2 and logged
-  as [deviation S1](bench/DEVIATIONS.md), without changing any frozen verdict.
-- My first run 2 write-up overclaimed that reversal "replicates outside the US". An AI review after run 2 found
-  the biased statistic and the overclaim, and I then rewrote the record (with the AI assistant), keeping the frozen
-  verdicts.
+- A review after run 2 found that the reversal statistic favored a positive finding. I corrected my initial claim that reversal replicated outside the US. The revised analysis found the strongest evidence on the FTSE 100, marginal evidence on the DAX and an inconclusive result on the Nikkei. The original verdicts remain in the [run record](bench/RUN2.md) alongside [deviation S1](bench/DEVIATIONS.md).
 
 ### What the results do not mean
 
@@ -364,10 +321,11 @@ it did to the numbers:
 CI also runs ruff on the packages, the tools and the café study code, and a secret scan over every file. The benchmark tests that used the
 unpublished development data run on a committed synthetic fixture.
 
-**What the checks are not.** The AI reviews of the runs recomputed numbers from the same output files with the same
-libraries, so they are not independent verification. No person other than me has checked the runs yet.
+**Scope of verification.** The checks below recompute figures from the saved outputs. Independent replication would also require the original price histories and a separate implementation.
 
 ## Reproduce
+
+For a quick check, run `python3 bench/verify_key_numbers.py` at the repository root. It uses the Python standard library and runs 77 checks against the saved results. The [automatic retraining example](examples/retraining) has its own environment and requires no market data download.
 
 Python 3.11 or 3.12 (the versions CI tests), in a fresh virtual environment, from the root of a git checkout.
 `make verify` and `make figures` compare against the committed files with git.
@@ -381,17 +339,11 @@ make figures       # redraw docs/figures from committed results; fails if a PNG 
 make test          # every pytest suite and the secret scan CI runs (lint: make lint)
 ```
 
-What to expect:
+### What the original rerun showed
 
-- `make verify` takes about 15 seconds including the download. It prints a cell-by-cell comparison with the
-  committed `h3.csv` (576 rows, all within 1e-9; SPY a: 30/139 vs 5/120, ratio 5.18; b: 14/80 vs 21/179, ratio
-  1.49) and then runs [`verify_key_numbers.py`](bench/verify_key_numbers.py): 77 checks, 77 OK. `git diff` may list
-  `h3.csv` and `summary.json` with changes in the last digit of some p-values; `git checkout -- bench/results`
-  restores them.
-- `make verify-bugs` takes about 20 seconds. I3 on SPY: ic_mean 0.013883 clean and 0.462973 with the error, Sharpe 0.147185 and 4.059278,
-  within 0.2% of the committed `bugs.csv`. I7 is skipped because it needs model predictions that are not committed.
-- A fresh Yahoo download has different SHA-256 hashes from [`bench/SNAPSHOT.json`](bench/SNAPSHOT.json), because
-  Yahoo revises old prices a little. H3 counts flips, so it still reproduces exactly.
+- On the recorded download, `make verify` matched all 576 H3 rows within 1e-9. For SPY the original ratio was (30/139) ÷ (5/120) = 5.18. The corrected ratio was (14/80) ÷ (21/179) = 1.49.
+- The rerun of I3 on SPY gave 0.013883 for the clean rank correlation and 0.462973 with the error. The results were within 0.2% of the committed `bugs.csv`. I7 requires unpublished model predictions and is skipped.
+- Yahoo can revise historical prices. Compare the download hashes with [the data snapshot](bench/SNAPSHOT.json). Changed inputs may change either result. Use a clean checkout for full runs because the scripts write to the results directory.
 
 Single steps:
 
@@ -413,7 +365,7 @@ python generalize/fetch_data.py                     # both UCI datasets; records
 python generalize/run_generalize.py bike generalize/data/bike out/bike --dry
 ```
 
-The `--dry` run reproduces every committed café decision row: n, mean, interval and verdict. The full benchmark
+The recorded `--dry` run matched the count, mean, interval and verdict for every saved café decision row. The full benchmark
 run (`bench/run1.sh`) took 3.5 hours on the original Windows machine; see [`bench/README.md`](bench/README.md).
 The data files are not redistributed; compare the hashes the fetchers print with
 [`bench/SNAPSHOT.json`](bench/SNAPSHOT.json) and [`generalize/results/SNAPSHOT.json`](generalize/results/SNAPSHOT.json).
@@ -439,7 +391,7 @@ The data files are not redistributed; compare the hashes the fetchers print with
   direction, and the instrument requires three.
 - **The café study** used bike data already seen in a smoke run, its positive control failed on that data, and the
   shop result counts only products that sold at least once.
-- **AI checks are not independent.** They recomputed numbers from the same output files.
+- **Rechecking saved numbers** cannot detect every error in the original implementation.
 
 ## What is not public, and why
 
@@ -476,7 +428,7 @@ Every change made to files while copying them here is listed in
 | [`dr/`](dr) | the Dealing Range engine used by the benchmark (the structure only; the entry rules built on it stay private) |
 | [`generalize/`](generalize) | the café and online-shop study: protocol, adapter, results, 16 tests |
 | [`notebooks/start_here.ipynb`](notebooks/start_here.ipynb) | the café question and a leakcheck demo, runnable in Colab |
-| [`docs/`](docs) | [timeline](docs/timeline.md), [mistakes log](docs/mistakes-log.md), [evidence and how to verify it](docs/evidence.md), [glossary](docs/glossary.md), [credits and AI](docs/credits-and-ai.md), [activities with proof](docs/activities-evidence.md), figures |
+| [`docs/`](docs) | [timeline](docs/timeline.md), [mistakes log](docs/mistakes-log.md), [evidence and how to verify it](docs/evidence.md), [glossary](docs/glossary.md), [contributions](docs/credits-and-ai.md), [project evidence](docs/activities-evidence.md), figures |
 | [`tools/`](tools) | the secret scanner that runs in CI, 35 tests |
 | [`Makefile`](Makefile) | `install`, `test`, `lint`, `verify`, `verify-bugs`, `figures` |
 
@@ -496,16 +448,11 @@ Every change made to files while copying them here is listed in
 
 The full timeline, with what went wrong at each step: [`docs/timeline.md`](docs/timeline.md).
 
-## Credits and AI
+<a id="credits-and-ai"></a>
 
-Research design, code and analysis: Mark Klementev, with an AI coding assistant (Claude Code), listed as
-co-author on 78% of commits; it wrote most of the benchmark code. I chose the questions, the hypotheses and the
-pass/fail lines, and decided what counted as a failure. The AI's checks recomputed numbers from the same output
-files, so they are not independent verification. The trading strategies, including the Dealing Range rules, were
-described by my older brother, a trader; I turned them into algorithms and tested them. My brother also helped write
-the research site.
+## Contributions
 
-Who decided what, with dates and files: [`docs/credits-and-ai.md`](docs/credits-and-ai.md).
+I chose the research questions, hypotheses, pass criteria and the conditions for retracting a result. My older brother described the trading rules, including Dealing Range, and helped write the research site. I translated his rules into testable algorithms. The [contribution record](docs/credits-and-ai.md) documents the division of implementation work, the reviews and the dated decisions.
 
 ## License and how to cite
 

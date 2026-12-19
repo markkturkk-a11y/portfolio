@@ -78,6 +78,12 @@ and broker data, which is why it stays private. Commit hashes and timestamps of 
 request. The changes made while copying files here are listed in
 [`evidence.md`](evidence.md#changes-made-for-publication).
 
+## Related projects
+
+For the [trading system](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system), Mark specified the research questions, tests and pass criteria. His brother supplied the trading rules. A coding assistant wrote much of the implementation, tests and documentation.
+
+For the [student apps](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products), Mark set the specifications, chose the designs, defined the checks and reviewed the results. Coding agents helped draft specifications and wrote most of the code. In the August–November engineering record, 225 of 316 commits list Claude as a co-author. These counts refer to the original set of projects, which included the sports tracker.
+
 ## Terms in the records
 
 The run records and some code comments use words from the AI sessions:

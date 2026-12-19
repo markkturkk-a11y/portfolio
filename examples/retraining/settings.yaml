@@ -1,0 +1,6 @@
+reference: 800
+window: 40
+ratio: 2.0
+consecutive: 10
+refit_rows: 252
+horizon: 5

@@ -1,9 +1,10 @@
 # Pre-registered benchmark
 
-Two benchmark runs whose hypotheses, data, tests and pass lines were committed before the study's data was
-downloaded, and which then ran exactly once. Run 1: SPY, QQQ and the S&P 500 from 1962 to 1993. Run 2: the Nikkei 225, DAX
-and FTSE 100, markets never used in development. In CI, 138 unit tests pass without any downloaded data and 3 are
-skipped: 2 need the unpublished leakcheck hit list and 1 needs PyTorch for Chronos-2.
+I fixed the hypotheses, data sources and pass criteria before each run. Run 1 covered SPY, QQQ and the 1962–1993 S&P 500 series. Run 2 covered the Nikkei 225, DAX and FTSE 100. The [run 2 record](RUN2.md) includes the correction to the original reversal statistic.
+
+The [training script](run_ml.py) and [walk-forward splits](lib/walkforward.py) use annual evaluation windows. See the [Feature Lab configuration](results/run1/run_feature_lab/config_run1.yaml) for the recorded YAML settings. A later [synthetic retraining example](../examples/retraining) uses a variance alert and has its own data and instructions.
+
+Run `python3 bench/verify_key_numbers.py` from the repository root to check the published numbers against the stored results. It requires no download. The benchmark test suite also runs offline. Two tests need the private leakcheck hit list and one needs PyTorch for Chronos-2.
 
 [Back to the main page](../README.md)
 
@@ -66,9 +67,7 @@ scripts are kept as the runs used them and were not rerun for this copy: `bash b
 hours on the original Windows machine) and `python bench/post/rebuild_report.py` (rebuilds `REPORT.md` from the
 outputs).
 
-A fresh download has different SHA-256 hashes from `SNAPSHOT.json`, because Yahoo revises old prices a little.
-H3 counts flips and reproduces cell for cell (within 1e-9); the bug-injection numbers reproduce within 0.2%
-relative. I7 needs the prediction files of `run_ml.py`, which are not committed.
+Yahoo revises historical prices. On a previous download the hashes differed from `SNAPSHOT.json`, but H3 still matched within 1e-9 and the bug-injection figures within 0.2% relative error. A new download can produce different results. I7 requires prediction files from `run_ml.py` that are absent from this repository.
 
 The Chronos-2 step needs its own environment (PyTorch, `chronos-forecasting`); set `BENCH_CHRONOS_PY` to its
 Python. Absolute paths in the committed logs were replaced with `<repo>` and `<home>` before publication. Runner

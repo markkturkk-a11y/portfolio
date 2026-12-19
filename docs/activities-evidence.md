@@ -1,33 +1,36 @@
-# My activities list, with the proof
+# Project evidence
 
-[Back to the main page](../README.md)
+[Portfolio](https://markklementev01.vercel.app/projects/) / [Research overview](../README.md) / [Contribution record](credits-and-ai.md)
 
-The claims in my activities list and the files that back each one. Links to other branches open the same repository.
+## Decision Rehearsal Lab
 
-| Activity line | Proof |
-|---|---|
-| **Decision Rehearsal Lab:** a system of eight parts, from data loaders to monitoring of demo trading bots, that checks whether data is strong enough to base a decision on | [the eight parts](../README.md#how-it-works) |
-| Its decision instrument answers yes, no, or "not enough data yet" | [Decision Lab](../packages/deal_lab), its [verdict code](../packages/deal_lab/src/deal_lab/audit.py) |
-| Café question (UCI Bike Sharing): after 60 days the shift looked like a win, the answer was "not enough data yet"; two years later the average gain could not be told apart from zero | [café study](../generalize/README.md), [chart](figures/cafe_rule.png), [all numbers](../generalize/RESULTS.md) |
-| Pre-registered benchmark on US data, repeated on Japan, Germany and the UK; rules locked in a dated commit before the download; every later change logged | [order of events and hashes](evidence.md), [benchmark](../bench/README.md), [change log](../bench/DEVIATIONS.md) |
-| Passed its positive control (volatility persistence); no trading strategy shown to beat buy-and-hold after costs and a correction for the number of strategies tried | [verdict table](../README.md#the-benchmark-as-pre-registered), [run 1 record](../bench/RUN.md) |
-| One of my own earlier findings was mostly a look-ahead error | [Dealing Range](../dr/README.md), [h3.csv](../bench/results/run1/run_dr_struct/h3.csv), [chart](figures/dr_flips.png) |
-| **Feature Lab:** rejects inputs that look useful only because they contain future information or fit by chance | [Feature Lab](../packages/feature_lab) |
-| **Decision Lab:** judges a decision rule by its recorded outcomes after costs, with an estimate of how much more data a firm answer needs | [Decision Lab](../packages/deal_lab) |
-| Both correct for the number of ideas tried and test only on later data; Decision Lab also keeps a final hold-out that it opens once and logs | [how they work](../README.md#how-it-works), [glossary](glossary.md) |
-| Calibrated on pure noise and planted effects; off markets, both planted look-ahead features were caught on both datasets and no noise feature passed | [café and shop checks](../generalize/README.md#results-against-the-pre-registered-checks) |
-| **leakcheck:** a scanner that flags code lines that use data from the future; I packaged and evaluated its rules, which came from an AI-co-authored checklist | [leakcheck](../packages/leakcheck), [its evaluation](../packages/leakcheck/EVAL.md) |
-| **Trading bots** that ran unattended on demo accounts, with a watchdog with a kill switch, Telegram reports and statistics rebuilt from broker records; machine-learning layers, including a LightGBM mode switcher in a later gold bot that has not traded yet | [trading branch](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system), [operations layer](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/infra/ops), [watchdog](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/infra/desk), [LightGBM switcher](https://github.com/markkturkk-a11y/portfolio/blob/trading-bot-system/evidence/lightgbm-switcher.md) |
-| Code from my Dealing Range research set position sizes in the later gold bots (from WinBot6 on) | [trading branch, how the lab connects to the bots](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system#approach-and-architecture), [the Dealing Range engine](../dr/README.md) |
-| Decision Lab's audit module was run on the MetaTrader 5 demo bots' trades (20 July to 16 August 2026); its report was not kept, so no result is claimed | [trading branch, how the lab connects to the bots](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system#approach-and-architecture) |
-| Own backtesting platforms, built after my first setup tested models on the period they were trained on | [my first setup](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/early-engine), [the platform that replaced it](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/platform), [research archive](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/archive), [audit of my 71% model](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/ml-audit) |
-| A backtester's defaults (costs, position sizing, random seeds) change the answer | [engine defaults](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/engine-defaults), [costs in the sweep](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/sweep) |
-| MetaTrader 5 adapter tested against a simulated terminal that injects faults; real-money accounts refused by default | [adapter and fake terminal](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/infra/mt5-adapter) |
-| A gold bot's decision code matched the research simulator over 94 million ticks, with zero difference | [parity log](https://github.com/markkturkk-a11y/portfolio/blob/trading-bot-system/evidence/tick-parity/winbot6-parity-excerpt.md) |
-| Automated sweep of 9,000+ strategy backtests across 18 signal types and 32 markets, with trading costs | [sweep code and outputs](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/sweep) |
-| **Market data:** a Moscow Exchange collector that checks every day against the exchange's totals; a silent gap stored as "done, 0 rows" caught | [collector](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/market-data/moex) |
-| US index loaders with hashed snapshots | [fetcher](../bench/fetch_yahoo.py), [snapshot](../bench/SNAPSHOT.json) |
-| **Web apps:** 12 apps for student startup teams in 14 weeks, 11 deployed, 11 on one reusable core | [web-apps branch](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products) |
-| Had an AI assistant audit my own trading model, at my request, as if it were someone else's work: walk-forward testing cut its 71% win rate to 29.8% | [the audit](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/ml-audit) |
+| Question | Result | Where to check |
+| --- | --- | --- |
+| Could a signal have used future information? | On SPY, the reversal ratio fell from 5.18 to 1.49 when I restricted the flag to information available at the time. The threshold was 2. | [Counts](../bench/results/run1/run_dr_struct/h3.csv) and [corrected calculation](../README.md#dealing-range-a-finding-i-retracted) |
+| Could a scanner find the same class of mistake? | I packaged ten review patterns. They found four of seven injected errors and missed the positional join. The eighth file checks a reporting convention. | [leakcheck evaluation](../packages/leakcheck/EVAL.md) |
+| What did the two instruments measure? | Feature Lab screens inputs over chronological folds. Decision Lab evaluates the outcomes of a rule after costs and estimates how much data a firmer answer would need. | [Feature Lab](../packages/feature_lab), [Decision Lab](../packages/deal_lab) and [power calculation](../packages/deal_lab/src/deal_lab/audit.py) |
+| Would a café shift pay for itself? | The first 60 days gave only 26 decisions. After 343 decisions the interval still included zero. Bike rentals stand in for customers. | [Study design](../generalize/README.md) and [decision records](../generalize/results/verdicts_small_vs_full.csv) |
+| Would a new product cover its listing cost? | From 1,014,945 cleaned invoice lines I followed 257 launches. The simulated estimate assumes a 30% margin and omits products with no sales. | [Results and limits](../generalize/RESULTS.md) and [launch records](../generalize/results/retail/launch_record.csv) |
+| Did the market conclusions hold up? | Run 1 showed no strategy beating buy-and-hold after costs and multiple testing. A later review found bias in the second run’s reversal statistic. Evidence was strongest on the FTSE 100, marginal on the DAX and inconclusive on the Nikkei. | [Dated protocols](evidence.md), [run 1](../bench/RUN.md), [run 2](../bench/RUN2.md) and [deviations](../bench/DEVIATIONS.md) |
 
-How the work was split between me and an AI coding assistant: [credits and AI](credits-and-ai.md).
+## MLOps & Training Pipeline
+
+- The [market training script](../bench/run_ml.py) uses [annual splits](../bench/lib/walkforward.py). The [Feature Lab YAML](../bench/results/run1/run_feature_lab/config_run1.yaml) records the settings. The public release contains aggregate results and data hashes. Run `python3 bench/verify_key_numbers.py` from the repository root to check the stored numbers.
+- The [separate Python replay](../examples/retraining) tests automatic retraining on simulated prices. At the default settings, all eight models had higher error after the refit.
+- The same deliberately faulty join raised the SPY score from 0.016 to 0.100 and lowered the DAX score from 0.068 to 0.006. The DAX test also lost 1,471 scored dates. [Alignment experiment](https://markklementev01.vercel.app/projects/mlops-training-pipeline/#alignment).
+
+## Trading bot system
+
+| Test or component | Result and scope | Record |
+| --- | --- | --- |
+| Strategy sweep | 4,664 configurations under two sizing rules yielded 9,328 runs across 18 signal families and 32 markets. Positive Sharpe ratios fell from 4,763 to 3,068 after costs. | [Sweep files](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/sweep) and [engine comparisons](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/engine-defaults) |
+| XGBoost audit | Across the same 25 forward windows, the filter won 29.8% of 1,358 trades against 31.7% of 3,987 unfiltered trades. | [Method and figures](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/research/ml-audit) |
+| Data engineering | Weekly requests feed monthly Parquet files. The changelog records a drop from 22 GB to 1.4 GB for 51 months of EUR/USD data. | [Platform](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/platform) and [changelog](https://github.com/markkturkk-a11y/portfolio/blob/trading-bot-system/platform/CHANGELOG.md#L18) |
+| Model use | MetaTrader 5 and Bybit used demo accounts. The five-timeframe ensemble stayed in research. Later gold bots used Dealing Range code for sizing. | [Model history](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system#trading-models-and-execution) and [LightGBM limits](https://github.com/markkturkk-a11y/portfolio/blob/trading-bot-system/evidence/lightgbm-switcher.md) |
+| Simulator comparison | The WinBot6 replay covered 94,675,136 ticks. The final total and counts matched. The excerpt cannot establish the sequence of individual trades. | [Parity log](https://github.com/markkturkk-a11y/portfolio/blob/trading-bot-system/evidence/tick-parity/winbot6-parity-excerpt.md) |
+| Operations and safety | The demo systems included broker-based reports and an account watchdog. A fake terminal tested error handling. The July–August Decision Lab audit report was not retained. | [Reporting](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/infra/ops), [watchdog](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/infra/desk) and [terminal adapter](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/infra/mt5-adapter) |
+| Market data | A Moscow Exchange collector compared daily counts with exchange totals to find missing records. | [Collector and offline tests](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system/market-data/moex) |
+
+## Student startup apps
+
+The [current twelve apps](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products#the-twelve-apps) include Mati and have all been deployed. The [earlier test counts](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products#results-and-validation) refer to the original 14-week record. The team applications are private. The [public inventory demo](https://github.com/markkturkk-a11y/inventory-rule-demo) uses synthetic inputs and has its own tests.
