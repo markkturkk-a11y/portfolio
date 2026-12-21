@@ -452,7 +452,7 @@ The full timeline, with what went wrong at each step: [`docs/timeline.md`](docs/
 
 ## Contributions
 
-I chose the research questions, hypotheses, pass criteria and the conditions for retracting a result. My older brother described the trading rules, including Dealing Range, and helped write the research site. I translated his rules into testable algorithms. The [contribution record](docs/credits-and-ai.md) documents the division of implementation work, the reviews and the dated decisions.
+I chose the research questions, hypotheses, pass criteria and the conditions for retracting a result. I translated existing trading rules, including Dealing Range, into testable algorithms. The [contribution record](docs/credits-and-ai.md) documents the division of implementation work, the reviews and the dated decisions.
 
 ## License and how to cite
 

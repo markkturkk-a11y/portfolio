@@ -7,9 +7,8 @@
 Research design, code and analysis: Mark Klementev, with an AI coding assistant (Claude Code), listed as
 co-author on 78% of commits; it wrote most of the benchmark code. Mark chose the questions, the hypotheses and
 the pass/fail lines, and decided what counted as a failure. The AI's checks recomputed numbers from the same
-output files, so they are not independent verification. The trading strategies, including the Dealing Range
-rules, were described by Mark's older brother, a trader; Mark turned them into algorithms and tested them. His
-brother also helped write the research site.
+output files, so they are not independent verification. Mark translated existing trading rules, including Dealing Range,
+into algorithms and tested them. He had help writing the research site.
 
 ## Who decided what
 
@@ -80,7 +79,7 @@ request. The changes made while copying files here are listed in
 
 ## Related projects
 
-For the [trading system](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system), Mark specified the research questions, tests and pass criteria. His brother supplied the trading rules. A coding assistant wrote much of the implementation, tests and documentation.
+For the [trading system](https://github.com/markkturkk-a11y/portfolio/tree/trading-bot-system), Mark specified the research questions, tests and pass criteria. A coding assistant wrote much of the implementation, tests and documentation.
 
 For the [student apps](https://github.com/markkturkk-a11y/portfolio/tree/startup-web-products), Mark set the specifications, chose the designs, defined the checks and reviewed the results. Coding agents helped draft specifications and wrote most of the code. In the August–November engineering record, 225 of 316 commits list Claude as a co-author. These counts refer to the original set of projects, which included the sports tracker.
 
