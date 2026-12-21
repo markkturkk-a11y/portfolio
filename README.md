@@ -10,7 +10,7 @@ Each bar counts backtests from 2005–2017. The horizontal axis measures return 
 
 ## At a glance
 
-My older brother described the trading rules. I translated them into algorithms, chose the model inputs and set the checks. I used separate tests to answer three questions.
+I translated trading rules into algorithms, chose the model inputs and set the checks. I used separate tests to answer three questions.
 
 | Question | What the record shows |
 | --- | --- |
@@ -359,7 +359,7 @@ docs/glossary.md      terms used in this branch
 
 ## Contributions
 
-I chose the hypotheses, tests and pass criteria. My older brother supplied the trading rules, including Dealing Range. The [project record](https://github.com/markkturkk-a11y/portfolio/blob/decision-rehearsal-lab/docs/credits-and-ai.md) describes how we divided the research, implementation and review.
+I chose the hypotheses, tests and pass criteria. The [project record](https://github.com/markkturkk-a11y/portfolio/blob/decision-rehearsal-lab/docs/credits-and-ai.md) describes how we divided the research, implementation and review.
 
 Comments, the evidence excerpts and the desk's research log were translated from Russian for publication. The code
 is unchanged except for what each folder's README lists: translated comments and messages, a few shortened comments,
